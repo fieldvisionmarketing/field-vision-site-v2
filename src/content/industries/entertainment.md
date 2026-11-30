@@ -40,7 +40,7 @@ clients:
   - name: "Amazon"
     domain: "amazon.com"
     caseStudy: "/case-studies/amazon-audience-development/"
-    note: "Led audience development across Amazon's entertainment portfolio."
+    note: "Built and led Amazon's first audience development strategy across Prime Video, Amazon Music, Audible and Twitch."
   - name: "MONTREALITY"
     domain: "montreality.com"
     note: "Sharpened brand, media kit, and positioning for an entertainment-media studio."
