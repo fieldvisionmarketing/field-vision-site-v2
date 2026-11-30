@@ -4,6 +4,7 @@
   Rendered to 1200x630 JPEGs by scripts/og/render.mjs from scripts/og/cards.json.
   Headline syntax: wrap the words for the highlight chip in [brackets]; keep trailing
   punctuation inside the brackets (R19).
+  Eyebrow line: case study cards only (R22). Every other card omits "eyebrow".
 -->
 <html><head><meta charset="utf-8">
 <style>
@@ -22,6 +23,7 @@ body{font-family:Archivo,sans-serif;color:var(--ink)}
 .has-photo .body{right:380px}
 .eyebrow{font-weight:700;font-size:20px;letter-spacing:.14em;text-transform:uppercase;color:var(--green-dk)}
 h1{font-size:112px;margin-top:14px;font-weight:400}
+.body>h1:first-child{margin-top:0}
 .chip{display:inline-block;padding:0 18px 4px;background:var(--cream);box-shadow:8px 8px 0 var(--ink);transform:rotate(-1.5deg);margin:8px 0 0}
 .nw{white-space:nowrap}
 h1 sup{font-size:.4em;vertical-align:1.1em;margin-left:2px}
@@ -48,7 +50,7 @@ window.renderCard = (c) => {
   card.className = 'card' + (c.photo ? ' has-photo' : '');
   document.querySelectorAll('.photo').forEach(e => e.remove());
   if (c.photo) { const p = document.createElement('div'); p.className = 'photo'; p.style.backgroundImage = `url(${c.photo})`; card.appendChild(p); }
-  body.innerHTML = `<div class="eyebrow">${esc(c.eyebrow||'')}</div><h1 class="anton">${head}</h1><div class="rule"></div>` +
+  body.innerHTML = (c.eyebrow ? `<div class="eyebrow">${esc(c.eyebrow)}</div>` : '') + `<h1 class="anton">${head}</h1><div class="rule"></div>` +
     (c.creds ? `<div class="creds">${c.creds.map(([t,d])=>`<div><b>${esc(t)}</b>${esc(d)}</div>`).join('')}</div>` : `<div class="sub">${esc(c.sub||'')}</div>`);
   // Shrink the headline until the whole body fits inside the card.
   const h1 = body.querySelector('h1');

@@ -16,7 +16,6 @@ sidebar:
     value: "Hard Rock Bet, Twitch"
   - label: "Location"
     value: "SF Bay Area, nationwide"
-entityEyebrow: "The Field Vision Edge"
 entityHeadline: "Built for Launch Windows"
 entityBlock: "Field Vision provides fractional CMO leadership and go-to-market strategy to gaming companies: sportsbooks and sports betting operators, prediction markets, mobile and casual games, and video game and esports startups. The firm is led by David Hampian, who built Hard Rock Bet from brand inception through six state launches, including the first legal online sportsbook in Florida, exceeding acquisition forecasts by 232% and growing ARPU by 17% against billion-dollar incumbents. At Twitch he built the integrated marketing function that took the platform from gaming into music and sports. David is quoted on prediction markets and engagement-driven design in <a href=\"/press/prediction-markets-teen-gambling-quartz/\">Quartz</a> and on sports betting geolocation in <a href=\"/press/geofencing-college-campuses-ny-sports-betting/\">Ball Is Life</a>. Using the proprietary <a href=\"/guides/abct-framework/\">ABCT®</a> framework, Field Vision helps seed-to-Series D gaming companies win their launch, keep players past the first bet or first session, and transfer the playbook to their team through <a href=\"/services/go-to-market/\">go-to-market strategy</a> and <a href=\"/services/fractional-cmo/\">fractional CMO</a> leadership."
 proofIntro: "Gaming growth is won in compressed launch windows and kept in the first few days after sign-up. Field Vision's leadership has launched a regulated sportsbook state by state and grown one of the world's largest live gaming platforms."
@@ -33,7 +32,6 @@ clients:
     domain: "twitch.tv"
     caseStudy: "/case-studies/twitch-sells-out/"
     note: "Pioneered creator commerce: a $24M livestream weekend."
-problemEyebrow: "Why Generic Marketing Falls Short"
 problemHeadline: "Gaming Runs on Launch Windows and Second Sessions"
 problemIntro: "Sportsbooks, prediction markets, and games share one shape: a short window where attention and acquisition costs peak, then a few days where players either form a habit or leave. Regulation adds state-by-state rules, platform limits, and scrutiny on every ad. A generalist plans an evergreen funnel and arrives after the window has closed."
 oldWayLabel: "A Generalist Marketer"
@@ -49,7 +47,6 @@ newWay:
   - "Creates a repeatable launch playbook localized market by market"
   - "Designs marketing that holds up to regulators, platforms, and the press"
   - "Brings the playbook from Hard Rock Bet and Twitch"
-delEyebrow: "What We Build"
 delHeadline: "What We Do for Gaming Companies"
 deliverables:
   - icon: "🚀"

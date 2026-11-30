@@ -16,7 +16,6 @@ sidebar:
     value: "Pandora, Amazon Music, Twitch"
   - label: "Location"
     value: "SF-based, nationwide"
-entityEyebrow: "The Field Vision Edge"
 entityHeadline: "Subscriber Growth and Retention at Streaming Scale"
 entityBlock: "Field Vision provides fractional CMO and marketing leadership to streaming apps, streaming startups and platforms across audio, video, and live. The firm is led by David Hampian, the first marketer at pre-IPO Pandora, who grew it to over 80 million monthly active users and the #1 streaming service in the United States before Spotify, Apple, and Amazon were in the market. He went on to build creator and live programming at Twitch, Amazon Music, and Prime Video. Field Vision helps seed-to-Series D streaming companies build the systems that decide whether they scale, subscriber acquisition, activation, retention, and monetization, using the proprietary <a href=\"/guides/abct-framework/\">ABCT®</a>, <a href=\"/guides/score-framework/\">SCORE®</a>, and <a href=\"/guides/compound-growth-system/\">CGS®</a> frameworks, delivering senior <a href=\"/services/fractional-cmo/\">fractional CMO</a> leadership."
 proofIntro: "Streaming is won on two systems: how you acquire subscribers and how you keep them. Field Vision's leadership built both at the services that scaled them to tens of millions of listeners and viewers."
@@ -44,7 +43,6 @@ clients:
   - name: "Audible"
     domain: "audible.com"
     note: "Built subscriber growth inside Amazon's spoken-audio streaming portfolio."
-problemEyebrow: "Why Generic Marketing Falls Short"
 problemHeadline: "Streaming Needs a Subscriber System, Not More Tactics"
 problemIntro: "Streaming startups rarely fail for lack of tactics. They fail because acquisition and retention are not built as one connected system. A generalist buys installs and trials without a plan to activate, keep, and monetize the subscribers behind them."
 oldWayLabel: "A Generalist Marketer"
@@ -60,7 +58,6 @@ newWay:
   - "Sequences monetization so free-to-paid and pricing scale with the audience"
   - "Installs the operating system to scale what works and cut what does not"
   - "Brings the playbook from Pandora, Amazon Music, and Twitch at scale"
-delEyebrow: "What We Build"
 delHeadline: "What We Do for Streaming Companies"
 deliverables:
   - icon: "📈"

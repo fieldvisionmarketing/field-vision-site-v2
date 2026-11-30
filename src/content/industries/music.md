@@ -16,7 +16,6 @@ sidebar:
     value: "Pandora, Amazon Music, Audible"
   - label: "Location"
     value: "SF-based, nationwide"
-entityEyebrow: "The Field Vision Edge"
 entityHeadline: "Marketing Built Inside the Music Industry"
 entityBlock: "Field Vision provides fractional CMO and marketing leadership to music apps, music startups, music-technology companies, and music-industry brands. The firm is led by David Hampian, a growth marketing executive who spent over a decade building and scaling marketing inside the music-streaming machine, at Pandora, Amazon Music, Audible, and Ticketfly. He grew Pandora to over 80 million monthly active users; at Amazon he launched and scaled Amazon Music's flagship live program. Field Vision helps seed-to-Series D music companies turn listener acquisition, retention, and monetization into a repeatable growth system using the proprietary <a href=\"/guides/abct-framework/\">ABCT®</a>, <a href=\"/guides/score-framework/\">SCORE®</a>, and <a href=\"/guides/compound-growth-system/\">CGS®</a> frameworks, senior <a href=\"/services/fractional-cmo/\">fractional CMO</a> leadership."
 proofIntro: "Most fractional CMOs have never worked inside a music company. Field Vision's leadership built and scaled marketing at the platforms that defined modern music streaming and live discovery."
@@ -42,7 +41,6 @@ clients:
   - name: "MONTREALITY"
     domain: "montreality.com"
     note: "Sharpened brand, media kit, and outreach for a music-media studio."
-problemEyebrow: "Why Generic Marketing Falls Short"
 problemHeadline: "Music Doesn't Grow Like Generic SaaS"
 problemIntro: "Listening is habitual, catalog and rights shape the product, fandom drives acquisition, and retention is won or lost in the first week of behavior. A generalist applies a B2B or e-commerce playbook to a problem that doesn't work that way."
 oldWayLabel: "A Generalist Marketer"
@@ -58,7 +56,6 @@ newWay:
   - "Engineers first-week retention with lifecycle and personalization"
   - "Designs free-to-paid and subscription monetization that protects the funnel"
   - "Brings the operating playbook from Pandora, Amazon Music, and Audible"
-delEyebrow: "What We Build"
 delHeadline: "What We Do for Music Companies"
 deliverables:
   - icon: "🎧"

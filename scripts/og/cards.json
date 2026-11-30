@@ -1,11 +1,11 @@
 [
-  { "out": "public/og-default.jpg", "eyebrow": "Fractional CMO", "headline": "Growth Without [Guesswork.]",
+  { "out": "public/og-default.jpg", "headline": "Growth Without [Guesswork.]",
     "sub": "Fractional CMO and go-to-market strategy for fandom brands in music, sports, and gaming." },
-  { "out": "public/og-about.jpg", "eyebrow": "Fractional CMO", "headline": "David [Hampian]", "size": 92,
+  { "out": "public/og-about.jpg", "headline": "David [Hampian]", "size": 92,
     "photo": "public/headshot-david-hampian.jpg",
     "creds": [["Pandora", "First marketer at pre-IPO Pandora"], ["Twitch", "Built the first integrated marketing department"],
               ["Hard Rock Bet", "Launched Florida's first legal online sportsbook"], ["Amazon", "Built the first audience development strategy"]] },
-  { "out": "public/og-teardown.jpg", "eyebrow": "Free Marketing Teardown", "headline": "Get a Free Marketing [Teardown.]",
+  { "out": "public/og-teardown.jpg", "headline": "Get a Free Marketing [Teardown.]",
     "sub": "See where your growth is leaking, and what to fix first." },
 
   { "out": "public/og/case-studies/amazon-audience-development.jpg", "eyebrow": "Case Study: Amazon", "headline": "Reversing Slowing Growth at [Amazon]",
@@ -35,10 +35,10 @@
   { "out": "public/og/case-studies/twitch.jpg", "eyebrow": "Case Study: Twitch", "headline": "Expanding Beyond [Gaming]",
     "sub": "Music and sports footholds that drove +305% growth contribution and +143% YoY MAU." },
 
-  { "out": "public/og/blog/creator-economy-superstar-tilt.jpg", "eyebrow": "Growth Strategy", "headline": "The Superstar [Tilt]",
+  { "out": "public/og/blog/creator-economy-superstar-tilt.jpg", "headline": "The Superstar [Tilt]",
     "sub": "Why the creator economy rewards so few, and where the value actually hides." },
-  { "out": "public/og/blog/kidult-economy-nostalgia-marketing.jpg", "eyebrow": "Growth Strategy", "headline": "The Kidult [Economy]",
+  { "out": "public/og/blog/kidult-economy-nostalgia-marketing.jpg", "headline": "The Kidult [Economy]",
     "sub": "Why fandom doesn't grow up anymore." },
-  { "out": "public/og/blog/mehdian-ai-average-marketing.jpg", "eyebrow": "Growth Strategy", "headline": "Meet the [Mehdian™]",
+  { "out": "public/og/blog/mehdian-ai-average-marketing.jpg", "headline": "Meet the [Mehdian™]",
     "sub": "Why AI regresses your positioning to the median, and how to get it back off." }
 ]

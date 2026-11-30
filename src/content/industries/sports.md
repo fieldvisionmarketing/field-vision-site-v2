@@ -16,7 +16,6 @@ sidebar:
     value: "Prime Video NFL, Twitch, StreamU"
   - label: "Location"
     value: "SF-based, nationwide"
-entityEyebrow: "The Field Vision Edge"
 entityHeadline: "Built for the Fan Economy"
 entityBlock: "Field Vision provides fractional CMO and marketing leadership to sports apps, sports startups, sports-technology companies, and fan-economy brands. The firm is led by David Hampian, a marketing executive who built marketing for sports at platform scale, inventing creator-led NFL broadcasting on Prime Video, launching Twitch's sports vertical including NFL co-streaming, and standing up a sportsbook from scratch at Hard Rock. Field Vision is currently helping StreamU build what its co-founder calls \"a first-of-its-kind go-to-market strategy that will change college sports forever.\" Using the proprietary <a href=\"/guides/abct-framework/\">ABCT®</a>, <a href=\"/guides/score-framework/\">SCORE®</a>, and <a href=\"/guides/compound-growth-system/\">CGS®</a> frameworks, Field Vision helps seed-to-Series D sports companies turn fans into a repeatable growth engine, senior <a href=\"/services/fractional-cmo/\">fractional CMO</a> leadership."
 proofIntro: "Sports growth is event-driven and fan-powered, not subscription-default. Field Vision's leadership built marketing for sports at the platforms inventing how fans watch, bet, and engage."
@@ -40,7 +39,6 @@ clients:
   - name: "Arena"
     domain: "arenatalent.com"
     note: "Lifecycle and referral systems bringing fans and members back."
-problemEyebrow: "Why Generic Marketing Falls Short"
 problemHeadline: "Sports Isn't a Subscription Playbook"
 problemIntro: "Sports demand spikes around games, seasons, and moments, and fans are driven by identity and community, not a steady SaaS funnel. A generalist optimizes for evergreen acquisition and misses the event-native systems that actually grow a fan base."
 oldWayLabel: "A Generalist Marketer"
@@ -56,7 +54,6 @@ newWay:
   - "Captures peak-moment attention into year-round engagement"
   - "Sequences acquisition, retention, and monetization for the fan economy"
   - "Brings the playbook from Prime Video NFL, Twitch, and Hard Rock Bet"
-delEyebrow: "What We Build"
 delHeadline: "What We Do for Sports Companies"
 deliverables:
   - icon: "🏟️"
