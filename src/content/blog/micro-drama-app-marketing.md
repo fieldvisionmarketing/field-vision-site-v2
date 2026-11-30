@@ -19,7 +19,7 @@ Every week another micro-drama app shows up in my feed. A new studio raises a se
 
 Most of the coverage is about the content: the billionaire romances, the werewolf CEOs, the cliffhanger every 90 seconds. The part that decides which of these apps survive gets far less attention. That's the marketing engine, and right now most of the category runs the same one.
 
-I spent my career on that engine. I was the first marketer at Pandora, where we built the lifecycle program that helped grow it to over 80 million monthly active users. At Amazon, I led audience development across Music, Audible, Twitch, and Prime Video. Micro-drama looks new. The growth problem underneath it is one I've seen before.
+I spent my career on that engine. I was the first marketing hire at Pandora, where we built the lifecycle program that helped grow it to over 80 million monthly active users. At Amazon, I led audience development across Music, Audible, Twitch, and Prime Video. Micro-drama looks new. The growth problem underneath it is one I've seen before.
 
 ## What Is a Micro-Drama App?
 

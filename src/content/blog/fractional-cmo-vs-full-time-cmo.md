@@ -19,7 +19,7 @@ Searches for "fractional CMO vs. full-time CMO" were up 900% year over year in G
 
 Most comparisons I read focus on the wrong variables. The answer I trust depends on one thing: what job marketing leadership needs to do for your company over the next 12 months.
 
-I've been on both sides of this. I was a full-time marketing leader for over a decade: Pandora's first marketer, then building integrated marketing at Twitch, launching Hard Rock Bet, and starting Audience Development at Amazon as a team of one and growing it into a 30+ person global org. Now I'm a fractional CMO for music, sports, and gaming startups. Here's how I'd make the call.
+I've been on both sides of this. I was a full-time marketing leader for over a decade: Pandora's first marketing hire, then building integrated marketing at Twitch, launching Hard Rock Bet, and starting Audience Development at Amazon as a team of one and growing it into a 30+ person global org. Now I'm a fractional CMO for music, sports, and gaming startups. Here's how I'd make the call.
 
 ## What Is a Fractional CMO?
 
