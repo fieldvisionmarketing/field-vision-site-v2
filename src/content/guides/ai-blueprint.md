@@ -41,8 +41,6 @@ The AI Marketing Blueprint is a structured implementation plan developed by Davi
   </div>
 </div>
 
-<blockquote>"The biggest mistake marketing teams make with AI isn't using the wrong tools, it's not having a framework for deciding which problems to solve first. The AI Blueprint forces you to start with friction, not features.", David Hampian, Founder, Field Vision</blockquote>
-
 ## The Three Parts
 
 <div class="overview-grid">

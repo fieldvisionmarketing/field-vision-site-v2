@@ -38,8 +38,6 @@ Companies using integrated multi-channel marketing see 300% higher ROI than sing
   </div>
 </div>
 
-<blockquote>"Growth doesn't come from optimizing one funnel stage, it comes from connecting all four. When Catch feeds Convert, Convert feeds Cultivate, and Cultivate creates Champions, you get compound growth that accelerates over time.", David Hampian, Founder, Field Vision</blockquote>
-
 ## The 4 Phases at a Glance
 
 <div class="overview-grid">
