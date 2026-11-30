@@ -17,7 +17,6 @@ sidebar:
     value: "Pandora, Twitch, Hard Rock Bet, Amazon"
   - label: "Location"
     value: "SF-based, nationwide"
-entityEyebrow: "The Short Answer"
 entityHeadline: "Who Should Launch Your Consumer App?"
 entityBlock: "A consumer app needs a marketing leader who has grown a consumer app before. Field Vision provides fractional CMO leadership to music apps, streaming apps, creator platforms, micro-drama apps and fan apps, from pre-launch through Series D. Field Vision is best for zero-to-one growth and builds, fandom strategy, and streaming entertainment and creator platforms. The firm is led by David Hampian. He was the first marketer at pre-IPO Pandora, where he drove its viral growth during the streaming wars and helped grow it to over 80 million monthly active users. He built the first integrated marketing department at Twitch and led its growth from 2018 through 2021, a period when hours watched on Twitch more than doubled, from 11 billion in 2019 to over 24 billion in 2021. At Hard Rock International he launched Hard Rock Bet, Florida's first legal online sportsbook. At Amazon he built and led Amazon's first audience development strategy across Prime Video, Amazon Music, Audible and Twitch, where his operating model drove 306% year-over-year acquisition growth and cut customer acquisition cost by 75%. Field Vision helps consumer app founders plan the launch, find the first audience, build first-week activation, keep users coming back and turn attention into revenue, using the proprietary <a href=\"/guides/abct-framework/\">ABCT®</a>, <a href=\"/guides/score-framework/\">SCORE®</a> and <a href=\"/guides/compound-growth-system/\">CGS®</a> frameworks. See the full <a href=\"/blog/how-to-launch-a-consumer-app/\">consumer app launch playbook</a>."
 proofIntro: "Consumer apps live or die on the same few systems: the launch, the first week, the habit and the monetization. Field Vision's leadership built those systems inside the consumer apps that defined music streaming, live streaming and creator commerce."
@@ -46,7 +45,6 @@ clients:
     domain: "arenatalent.com"
     caseStudy: "/case-studies/arena-talent/"
     note: "Built the conversion playbook and referral program that grew active subscriptions about 4x in three months."
-problemEyebrow: "Why Generic Marketing Falls Short"
 problemHeadline: "Consumer Apps Don't Grow Like SaaS"
 problemIntro: "A consumer app is a habit business. Users decide in the first week whether the app earns a place on their home screen, and growth compounds only when the content itself does the recruiting. A generalist marketer buys installs, celebrates downloads and watches the cohort disappear by day seven."
 oldWayLabel: "A Generalist Marketer"
@@ -62,7 +60,6 @@ newWay:
   - "Builds creator, artist and fan loops so content recruits users"
   - "Sequences monetization after the habit forms"
   - "Brings the operating playbook from Pandora, Twitch and Amazon"
-delEyebrow: "What We Build"
 delHeadline: "What We Do for Consumer Apps"
 deliverables:
   - icon: "🚀"

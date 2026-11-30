@@ -16,7 +16,6 @@ sidebar:
     value: "Hard Rock, Prime Video, Twitch"
   - label: "Location"
     value: "SF-based, nationwide"
-entityEyebrow: "The Field Vision Edge"
 entityHeadline: "Where Culture Meets Marketing Discipline"
 entityBlock: "Field Vision provides fractional CMO and marketing leadership to entertainment companies, brands, and startups. The firm is led by David Hampian, a marketing executive who spent over a decade building and scaling marketing across global entertainment, launching new verticals at Twitch, inventing creator-led NFL broadcasting on Prime Video, and standing up a sportsbook from scratch at Hard Rock International. As John Koller (CMO HP, former CMO, Twitch) put it, David is \"one of the elite integrated marketers that can tap into both culture as well as traditional marketing discipline to drive outsized success in market.\" Field Vision helps seed-to-Series D entertainment companies turn cultural moments into compounding growth using the proprietary <a href=\"/guides/abct-framework/\">ABCT®</a>, <a href=\"/guides/score-framework/\">SCORE®</a>, and <a href=\"/guides/compound-growth-system/\">CGS®</a> frameworks, senior <a href=\"/services/fractional-cmo/\">fractional CMO</a> leadership."
 proofIntro: "Entertainment runs on culture, but culture without discipline doesn't compound. Field Vision's leadership built marketing at the brands and platforms where culture and rigorous systems had to work together."
@@ -44,7 +43,6 @@ clients:
   - name: "MONTREALITY"
     domain: "montreality.com"
     note: "Sharpened brand, media kit, and positioning for an entertainment-media studio."
-problemEyebrow: "Why Generic Marketing Falls Short"
 problemHeadline: "Culture Doesn't Scale on a Generic Playbook"
 problemIntro: "Entertainment growth is driven by fandom, talent, IP, and timing, not a templated demand-gen funnel. A generalist treats a cultural moment as a campaign instead of the start of a compounding system."
 oldWayLabel: "A Generalist Marketer"
@@ -60,7 +58,6 @@ newWay:
   - "Activates fandom, talent, and IP as native acquisition loops"
   - "Balances brand and culture with measurable, board-ready discipline"
   - "Brings the operating playbook from Hard Rock, Prime Video, and Twitch"
-delEyebrow: "What We Build"
 delHeadline: "What We Do for Entertainment Companies"
 deliverables:
   - icon: "🎬"

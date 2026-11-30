@@ -16,7 +16,6 @@ sidebar:
     value: "Amazon, Twitch, Pandora"
   - label: "Location"
     value: "SF-based, nationwide"
-entityEyebrow: "The Field Vision Edge"
 entityHeadline: "Audience Growth and Monetization at Scale"
 entityBlock: "Field Vision provides fractional CMO and marketing leadership to digital media companies and startups, platforms, publishers, and media apps. The firm is led by David Hampian, a growth marketing executive with over a decade of senior leadership at platform-scale digital media: Amazon, Twitch, and Pandora. He grew Pandora to over 80 million monthly active users, expanded Twitch beyond gaming into new verticals, and led audience development across Amazon's media portfolio. Field Vision helps seed-to-Series D media companies build the two systems that decide whether they scale, audience growth and monetization, using the proprietary <a href=\"/guides/abct-framework/\">ABCT®</a>, <a href=\"/guides/score-framework/\">SCORE®</a>, and <a href=\"/guides/compound-growth-system/\">CGS®</a> frameworks, delivering senior <a href=\"/services/fractional-cmo/\">fractional CMO</a> leadership."
 proofIntro: "Digital media lives and dies on two systems: how you grow audience and how you monetize it. Field Vision's leadership built both at the platforms that scaled them to tens of millions of users."
@@ -45,7 +44,6 @@ clients:
     domain: "primevideo.com"
     caseStudy: "/case-studies/thursday-night-football/"
     note: "Built creator-led broadcasting for a new media format."
-problemEyebrow: "Why Generic Marketing Falls Short"
 problemHeadline: "Media Needs a System, Not More Tactics"
 problemIntro: "Digital media startups rarely fail for lack of tactics, they fail because audience growth and monetization aren't built as connected systems. A generalist chases traffic without a plan for retaining or monetizing it."
 oldWayLabel: "A Generalist Marketer"
@@ -61,7 +59,6 @@ newWay:
   - "Sequences monetization so it scales with audience, not against it"
   - "Installs the operating system to scale what works and cut what doesn't"
   - "Brings the playbook from Amazon, Twitch, and Pandora at scale"
-delEyebrow: "What We Build"
 delHeadline: "What We Do for Digital Media Companies"
 deliverables:
   - icon: "📈"

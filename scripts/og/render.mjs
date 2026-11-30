@@ -2,7 +2,7 @@
 // Local tool only; not part of the Netlify build. Needs Playwright with Chromium:
 //   node scripts/og/render.mjs            render every card
 //   node scripts/og/render.mjs about      render cards whose out path contains "about"
-// Each card: { out, eyebrow, headline ("[chip words]"), sub | creds, photo?, size? }
+// Each card: { out, eyebrow? (case studies only, R22), headline ("[chip words]"), sub | creds, photo?, size? }
 import { readFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';

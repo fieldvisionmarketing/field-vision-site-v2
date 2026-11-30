@@ -16,7 +16,6 @@ sidebar:
     value: "Pandora, Amazon, Twitch"
   - label: "Location"
     value: "SF-based, nationwide"
-entityEyebrow: "The Field Vision Edge"
 entityHeadline: "Retention and Growth for Micro-Drama Apps"
 entityBlock: "Field Vision provides fractional CMO and growth leadership to micro-drama apps, vertical drama platforms, and short-form streaming startups. A micro-drama app streams scripted, serialized stories shot vertically for phones, with one to two minute episodes unlocked through coins, subscriptions, or ads. The category is projected to reach up to $14 billion in global revenue in 2026, and most apps grow almost entirely through paid installs. Field Vision is led by David Hampian, the first marketer at pre-IPO Pandora, who built the lifecycle program that helped grow it to over 80 million monthly active users, and the former Global Head of Audience Development at Amazon, where his operating model drove +306% acquisition growth and cut CAC by 75%. Field Vision helps micro-drama founders build the system that decides whether they scale: audience focus, first-week activation, series-to-series retention, monetization, and discovery beyond the ad auction, using the proprietary <a href=\"/guides/abct-framework/\">ABCT®</a>, <a href=\"/guides/score-framework/\">SCORE®</a>, and <a href=\"/guides/compound-growth-system/\">CGS®</a> frameworks. Read the full <a href=\"/blog/micro-drama-app-marketing/\">micro-drama app marketing playbook</a>."
 proofIntro: "Micro-drama apps win on two systems: how they acquire viewers and how they keep them paying from one series to the next. Field Vision's leadership built both at streaming and entertainment services that scaled to tens of millions of users."
@@ -44,7 +43,6 @@ clients:
   - name: "Audible"
     domain: "audible.com"
     note: "Built subscriber growth inside Amazon's audiobook and spoken-audio business."
-problemEyebrow: "Why Generic Marketing Falls Short"
 problemHeadline: "Micro-Drama Needs a Retention System Behind the Ad Spend"
 problemIntro: "Most micro-drama apps grow by buying installs with cliffhanger trailers. With more than 300 apps bidding for the same viewers, that engine gets more expensive every quarter. The apps that last connect every install to activation, series-to-series retention, and monetization as one system."
 oldWayLabel: "A Paid-Install Playbook"
@@ -60,7 +58,6 @@ newWay:
   - "Designs every series ending to start the next story"
   - "Builds creator, search, and social discovery outside the ad auction"
   - "Builds characters and IP that viewers follow across seasons"
-delEyebrow: "What We Build"
 delHeadline: "What We Do for Micro-Drama Apps"
 deliverables:
   - icon: "🎯"
