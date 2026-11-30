@@ -29,8 +29,6 @@ Story-driven content generates 3x more engagement than feature-led messaging ([C
   <div class="stat-item"><span class="stat-number">1</span><span class="stat-label">INVESTMENT CASE</span></div>
 </div>
 
-<blockquote>"CFOs don't care about impressions. They care about pipeline and revenue. PLOT exists because the biggest reason marketing budgets get cut is that marketers can't speak Finance's language.", David Hampian, Founder, Field Vision</blockquote>
-
 ## The Four Steps
 
 <div class="overview-grid">
