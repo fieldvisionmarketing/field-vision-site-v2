@@ -30,8 +30,6 @@ Companies that align messaging to buyer psychology see 2.3x higher conversion ra
 <div class="stat-item"><span class="stat-number">1</span><span class="stat-label">PLAYBOOK</span></div>
 </div>
 
-<blockquote>"Most B2C companies skip the Situation step entirely. They jump straight to pitching features. But if your prospect doesn't see themselves in your narrative, nothing else lands.", David Hampian, Founder, Field Vision</blockquote>
-
 ## The Five Steps
 
 <div class="overview-grid">
