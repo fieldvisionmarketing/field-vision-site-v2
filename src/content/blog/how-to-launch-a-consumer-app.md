@@ -17,7 +17,7 @@ schemaJson: |
 
 Most consumer app launches I see follow the same script. The product is good. The founders raise a round. They line up a launch week, buy a burst of installs, post the download chart on LinkedIn, and then watch the day-7 curve fall off a cliff.
 
-I've been on the other side of this problem my whole career. I was the first marketing hire at Pandora, where we built the lifecycle program that helped grow it to over 80 million monthly active users. At Twitch, I led the expansion into music and sports. At Amazon, I ran audience development across Amazon Music, Audible, Twitch and Prime Video. Every one of those is a consumer app, and every one of them lived or died on the same thing: did people come back?
+I've been on the other side of this problem my whole career. I was the first marketer at pre-IPO Pandora, where we built the lifecycle program that helped grow it to over 80 million monthly active users. At Twitch, I led the expansion into music and sports. At Amazon, I ran audience development across Amazon Music, Audible, Twitch and Prime Video. Every one of those is a consumer app, and every one of them lived or died on the same thing: did people come back?
 
 Here's the 90-day playbook I use with founders launching music, streaming, creator, micro-drama and fan apps.
 
