@@ -55,7 +55,7 @@ This is where prediction markets win or lose, and it's the same lesson I learned
 
 At Pandora, we discovered that two early actions, creating more than one station and giving more than five thumbs in the first week, predicted whether a listener would stay for years. We built the whole lifecycle program around them.
 
-At Hard Rock Bet, the equivalent behaviors were a second bet within 48 hours, betting on more than one sport, and live in-play wagering. We built campaigns to drive each one, and ARPU came in 17% above target.
+At Hard Rock Bet, the equivalent behaviors were a second bet within 48 hours, betting on more than one sport, and live in-play wagering. We built campaigns to drive each one, and we grew ARPU by 17%.
 
 Find your version. For a prediction market, the candidates look like:
 
@@ -101,7 +101,7 @@ So assume every ad, every creator post, and every onboarding screen will be read
 
 You're competing with Kalshi and Polymarket. You're also competing with the sportsbooks, because DraftKings and FanDuel now run standalone prediction apps alongside their sportsbooks ([DeFi Rate](https://defirate.com/news/kalshi-polymarket-three-quarters-betting-app-downloads-during-world-cup-surge/)).
 
-The incumbents have brand awareness and budgets you can't match. What a new market can have is focus: a specific audience, a sharper product for them, and a retention system that keeps them after the spike. We were the challenger at Hard Rock Bet too, up against DraftKings and FanDuel. Concentrated launch campaigns beat our acquisition forecasts by 232%, and the engagement programs behind them pushed ARPU 17% above target.
+The incumbents have brand awareness and budgets you can't match. What a new market can have is focus: a specific audience, a sharper product for them, and a retention system that keeps them after the spike. We were the challenger at Hard Rock Bet too, up against DraftKings and FanDuel. Concentrated launch campaigns beat our acquisition forecasts by 232%, and the engagement programs behind them grew ARPU by 17%.
 
 ## A 90-Day Go-to-Market Plan for a New Prediction Market
 
