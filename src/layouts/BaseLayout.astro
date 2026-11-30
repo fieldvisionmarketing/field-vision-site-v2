@@ -6,6 +6,7 @@ interface Props {
   title: string;
   description?: string;
   ogImage?: string;
+  ogImageAlt?: string;
   canonicalURL?: string;
   noindex?: boolean;
   ogType?: "website" | "article";
@@ -15,7 +16,8 @@ interface Props {
 const {
   title,
   description = 'Fractional CMO for zero-to-one growth, fandom strategy, and streaming entertainment and creator platforms, led by David Hampian (Pandora, Twitch, Hard Rock Bet, Amazon). Based in the San Francisco Bay Area.',
-  ogImage = 'https://fieldvisiongroup.com/og-default.jpg',
+  ogImage: ogImageProp,
+  ogImageAlt: ogImageAltProp,
   canonicalURL = Astro.url.href,
   noindex = false,
   ogType = "website",
@@ -25,6 +27,14 @@ const {
 const siteName = 'Field Vision';
 const siteUrl = 'https://fieldvisiongroup.com';
 const fullTitle = title === siteName ? title : `${title} | ${siteName}`;
+
+// Share image (og:image / twitter:image). Always emitted as an absolute URL.
+// Field Vision cards are rendered by scripts/og/render.mjs at 1200x630.
+const defaultOgImage = `${siteUrl}/og-default.jpg`;
+const defaultOgImageAlt = 'Field Vision: Growth Without Guesswork. Fractional CMO and go-to-market strategy for fandom brands in music, sports, and gaming.';
+const ogImage = ogImageProp ? new URL(ogImageProp, siteUrl).href : defaultOgImage;
+const ogImageAlt = ogImageAltProp ?? (ogImage === defaultOgImage ? defaultOgImageAlt : fullTitle);
+const ogImageIsCard = /^https:\/\/fieldvisiongroup\.com\/og[-\/]/.test(ogImage);
 ---
 
 <!DOCTYPE html>
@@ -42,6 +52,13 @@ const fullTitle = title === siteName ? title : `${title} | ${siteName}`;
   <meta property="og:title" content={fullTitle} />
   <meta property="og:description" content={description} />
   <meta property="og:image" content={ogImage} />
+  <meta property="og:image:alt" content={ogImageAlt} />
+  {ogImageIsCard && (
+    <>
+      <meta property="og:image:width" content="1200" />
+      <meta property="og:image:height" content="630" />
+    </>
+  )}
   <meta property="og:url" content={canonicalURL} />
   <meta property="og:site_name" content={siteName} />
 
@@ -57,6 +74,7 @@ const fullTitle = title === siteName ? title : `${title} | ${siteName}`;
   <meta name="twitter:title" content={fullTitle} />
   <meta name="twitter:description" content={description} />
   <meta name="twitter:image" content={ogImage} />
+  <meta name="twitter:image:alt" content={ogImageAlt} />
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />

@@ -38,9 +38,13 @@ import RelatedIndustry from '@/components/RelatedIndustry.astro';
 import CaseStudyTestimonial from '@/components/CaseStudyTestimonial.astro';
 ---
 
+<!-- Share image: add a card for {{SLUG}} to scripts/og/cards.json and run
+     `node scripts/og/render.mjs {{SLUG}}` (see scripts/og/README.md). -->
 <BaseLayout
   title="{{SEO_TITLE}} | Field Vision"
   description="{{META_DESCRIPTION}}"
+  ogImage="https://fieldvisiongroup.com/og/case-studies/{{SLUG}}.jpg"
+  ogImageAlt="Case Study: {{CLIENT}}. {{SHARE_HEADLINE}}. {{SHARE_RESULT}}"
 >
   <Header slot="header" />
 

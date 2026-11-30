@@ -1,0 +1,62 @@
+<!doctype html>
+<!--
+  Field Vision share image template (Option B "brutalist card", approved Nov 30 2026).
+  Rendered to 1200x630 JPEGs by scripts/og/render.mjs from scripts/og/cards.json.
+  Headline syntax: wrap the words for the highlight chip in [brackets]; keep trailing
+  punctuation inside the brackets (R19).
+-->
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Anton;src:url(fonts/anton.woff2)}
+@font-face{font-family:Archivo;src:url(fonts/archivo.woff2);font-weight:100 900}
+:root{--ink:#213621;--paper:#fff;--lime:#A5DB5D;--green-dk:#8BBF43;--cream:#efead3;--warm:#f7f7f5;--muted:#4a5e4a}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1200px;height:630px;overflow:hidden;background:var(--warm)}
+body{font-family:Archivo,sans-serif;color:var(--ink)}
+.anton{font-family:Anton;text-transform:uppercase;letter-spacing:.01em;line-height:1.02}
+.card{position:absolute;left:44px;top:40px;right:52px;bottom:52px;background:var(--paper);border:4px solid var(--ink);box-shadow:12px 12px 0 var(--ink);overflow:hidden}
+.bar{height:74px;background:var(--ink);display:flex;align-items:center;justify-content:space-between;padding:0 36px;color:var(--cream)}
+.bar .anton{font-size:40px;letter-spacing:.03em}
+.bar .u{font-weight:700;font-size:18px;letter-spacing:.14em;text-transform:uppercase;color:var(--lime)}
+.body{position:absolute;left:40px;top:112px;right:40px;bottom:36px;display:flex;flex-direction:column;justify-content:center}
+.has-photo .body{right:380px}
+.eyebrow{font-weight:700;font-size:20px;letter-spacing:.14em;text-transform:uppercase;color:var(--green-dk)}
+h1{font-size:112px;margin-top:14px;font-weight:400}
+.chip{display:inline-block;padding:0 18px 4px;background:var(--cream);box-shadow:8px 8px 0 var(--ink);transform:rotate(-1.5deg);margin:8px 0 0}
+.nw{white-space:nowrap}
+h1 sup{font-size:.4em;vertical-align:1.1em;margin-left:2px}
+.rule{height:4px;background:var(--ink);width:120px;margin:28px 0 20px;flex:none}
+.sub{font-size:25px;font-weight:500;line-height:1.35;color:var(--muted);max-width:900px}
+.photo{position:absolute;right:40px;top:110px;width:300px;height:362px;border:4px solid var(--ink);box-shadow:8px 8px 0 var(--ink);background:center 30%/cover}
+.creds{display:grid;grid-template-columns:1fr 1fr;gap:12px 14px;margin-top:2px}
+.creds div{border:4px solid var(--ink);padding:9px 14px;font-size:16px;font-weight:600;line-height:1.2;background:var(--cream)}
+.creds b{display:block;font-family:Anton;font-weight:400;text-transform:uppercase;font-size:22px;letter-spacing:.02em;margin-bottom:2px}
+</style></head>
+<body>
+<div class="card" id="card">
+  <div class="bar"><div class="anton">Field Vision</div><div class="u">fieldvisiongroup.com</div></div>
+  <div class="body" id="body"></div>
+</div>
+<script>
+window.renderCard = (c) => {
+  const esc = s => s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+  const head = esc(c.headline)
+    .replace(/([A-Za-z0-9]+-[A-Za-z0-9]+)/g,'<span class="nw">$1</span>')
+    .replace(/™/g,'<sup>™</sup>')
+    .replace(/\[([^\]]+)\]/g,'<span class="chip">$1</span>');
+  const card = document.getElementById('card'), body = document.getElementById('body');
+  card.className = 'card' + (c.photo ? ' has-photo' : '');
+  document.querySelectorAll('.photo').forEach(e => e.remove());
+  if (c.photo) { const p = document.createElement('div'); p.className = 'photo'; p.style.backgroundImage = `url(${c.photo})`; card.appendChild(p); }
+  body.innerHTML = `<div class="eyebrow">${esc(c.eyebrow||'')}</div><h1 class="anton">${head}</h1><div class="rule"></div>` +
+    (c.creds ? `<div class="creds">${c.creds.map(([t,d])=>`<div><b>${esc(t)}</b>${esc(d)}</div>`).join('')}</div>` : `<div class="sub">${esc(c.sub||'')}</div>`);
+  // Shrink the headline until the whole body fits inside the card.
+  const h1 = body.querySelector('h1');
+  let size = c.size || 112;
+  const fits = () => body.scrollHeight <= body.clientHeight && h1.scrollWidth <= h1.clientWidth + 2;
+  h1.style.fontSize = size + 'px';
+  while (!fits() && size > 48) { size -= 2; h1.style.fontSize = size + 'px'; }
+  return size;
+};
+</script>
+</body></html>
