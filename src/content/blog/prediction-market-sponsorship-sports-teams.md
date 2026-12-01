@@ -13,28 +13,32 @@ schemaJson: |
 ---
 
 <div class="key-takeaway">
-<strong>Key Takeaway:</strong> A prediction market sponsorship is no longer a fringe deal. The NBA, the NHL, five MLB teams and now the Lakers have all signed one. Before your team signs, answer seven questions about what the partner is really buying, who your fans are, where the product shows up, and what happens if the legal ground shifts. The check is the easy part. The fan trust you put up as collateral is the real price.
+<strong>Key Takeaway:</strong> Prediction market sponsorships went mainstream in 2026, from the NHL and NBA to the Dodgers and now the Lakers. Before your team signs one, answer seven questions about what the partner is really buying, who your fans are, where the product shows up and what happens if the legal ground moves. The fee gets negotiated once. The fan trust you put up as collateral is on the line every game.
 </div>
 
-On November 24, the Los Angeles Lakers named Kalshi their Official Prediction Market Sponsor ([Lakers.com](https://www.nba.com/lakers/news/los-angeles-lakers-announce-partnership-with-kalshi)).
+Someone is about to pitch your team a prediction market deal. If they haven't already.
 
-The announcement was short. Lakers president Lon Rosen said the team wants to "explore innovative ways to engage fans and strengthen their connection to the game." Fortune noted the team "offered few details on what it will entail" ([Fortune](https://fortune.com/2026/11/25/la-lakers-announce-deal-with-kalshi-signaling-sports-leagues-growing-embrace-of-prediction-markets/)).
+On November 24, the Lakers named Kalshi their Official Prediction Market Sponsor ([Lakers.com](https://www.nba.com/lakers/news/los-angeles-lakers-announce-partnership-with-kalshi)).
 
-That's the part that should make every team marketer sit up. The most valuable brand in the NBA signed a deal in a brand-new category, and nobody outside the room knows yet what the fans will actually see.
+The announcement was short. Lakers president Lon Rosen said the team wants to "explore innovative ways to engage fans and strengthen their connection to the game." Fortune's read was that the team "offered few details on what it will entail" ([Fortune](https://fortune.com/2026/11/25/la-lakers-announce-deal-with-kalshi-signaling-sports-leagues-growing-embrace-of-prediction-markets/)).
 
-If you run marketing or partnerships for a team, a league or a venue, someone is going to pitch you this deal soon. Maybe they already have. Here's how to decide.
+Translation: the most valuable brand in the NBA just signed a deal in a brand-new category, and nobody outside the room knows what fans will actually see.
 
-Quick note before we start: this is a marketing and fan-experience playbook. The legal status of prediction markets is moving fast, and you need specialized counsel for that side.
+I would have paid good money to be in that room.
+
+I've been in a version of it. I launched Hard Rock Bet, Florida's first legal online sportsbook, and took it into six states against DraftKings and FanDuel. Before that I was at Twitch, where we jammed prediction features into creator co-streams of Thursday Night Football. So when sports and prediction collide, I get a little too excited. And a little nervous.
+
+Quick note before we go: I'm a marketer, not your lawyer. The legal side of this is moving fast. Get real counsel.
 
 ## What Is a Prediction Market Sponsorship?
 
-A prediction market sponsorship is a partnership in which a team or league grants a prediction market exchange, such as Kalshi, Polymarket or Novig, the right to market itself as the official prediction market of that property. Depending on the deal, that can include category exclusivity, logos and signage, branded content, broadcast advertising and access to official league data.
+A prediction market sponsorship is a deal where a team or league names an exchange like Kalshi, Polymarket or Novig its official prediction market. Depending on the deal, that can mean category exclusivity, logos and signage, branded content, broadcast ads and access to official league data.
 
-The key difference from a sportsbook deal is regulatory. Prediction markets operate as federally regulated exchanges where users trade contracts on outcomes, while sportsbooks are licensed state by state. That difference is exactly what is being fought over right now.
+The big difference from a sportsbook deal is regulation. Prediction markets operate as federally regulated exchanges where people trade contracts on outcomes. Sportsbooks get licensed state by state. That gap is exactly what everyone is fighting about right now.
 
-## How Fast This Category Moved
+## How Fast This Happened
 
-In about a year, prediction markets went from one league deal to a standard sponsorship category. Here is where it stands at the end of 2026:
+In about a year, this went from "wait, is that even legal?" to a standard sponsorship category:
 
 | Property | Deal | When |
 | --- | --- | --- |
@@ -45,86 +49,89 @@ In about a year, prediction markets went from one league deal to a standard spon
 | Seven NHL teams | Marketing deals with Novig | Mid-November 2026 |
 | Los Angeles Lakers | Kalshi as Official Prediction Market Sponsor | November 24, 2026 |
 
-Sources: [Fortune](https://fortune.com/2026/11/25/la-lakers-announce-deal-with-kalshi-signaling-sports-leagues-growing-embrace-of-prediction-markets/), [Yahoo Sports](https://sports.yahoo.com/sports-business/articles/lakers-become-latest-franchise-land-215927900.html), [Lakers.com](https://www.nba.com/lakers/news/los-angeles-lakers-announce-partnership-with-kalshi). Fortune also reports deals across MLS and UFC.
+Sources: [Fortune](https://fortune.com/2026/11/25/la-lakers-announce-deal-with-kalshi-signaling-sports-leagues-growing-embrace-of-prediction-markets/), [Yahoo Sports](https://sports.yahoo.com/sports-business/articles/lakers-become-latest-franchise-land-215927900.html), [Lakers.com](https://www.nba.com/lakers/news/los-angeles-lakers-announce-partnership-with-kalshi). Fortune also reports deals in MLS and UFC.
 
-The demand behind it is real. DraftKings added more than a million prediction market customers in its third quarter, even as it cut its 2026 revenue guidance ([The 4th Quarter via Yahoo](https://sports.yahoo.com/articles/weekly-sports-business-173716127.html)). The money is moving toward this category, and the companies chasing it need distribution. You are the distribution.
+Meanwhile, DraftKings added more than a million prediction market customers in its third quarter. In the same quarter it cut its 2026 revenue guidance ([The 4th Quarter via Yahoo](https://sports.yahoo.com/articles/weekly-sports-business-173716127.html)).
 
-## Why This Isn't Just Another Sportsbook Deal
+Read that one twice.
 
-I launched Hard Rock Bet, Florida's first legal online sportsbook, and took it across six states against DraftKings and FanDuel ([case study](/case-studies/hard-rock-bet/)). Here's what sportsbook marketing drills into you: in a regulated category, your creative, your partnerships and your audience targeting all get read by people who are not your customers. Regulators. Journalists. Parents.
+The money is sprinting toward this category. And everyone sprinting needs distribution. That's you.
 
-Prediction markets add a layer of uncertainty on top of that. The core legal question is whether these contracts are financial products under federal oversight or bets subject to state gambling law. The NFL filed a brief in October urging the Supreme Court to side with state regulators, citing concerns about cheating, insider trading, consumer protection and risks to younger users. If the states win, platforms could face new limits in places like California, where voters rejected sports betting legalization in 2022 ([Fortune](https://fortune.com/2026/11/25/la-lakers-announce-deal-with-kalshi-signaling-sports-leagues-growing-embrace-of-prediction-markets/)).
+## Why This Deal Is Weirder Than a Sportsbook Deal
 
-So the real question is what this partnership says to your fans, and whether you can live with it if the rules change mid-contract.
+Here's what sportsbook marketing drills into you: everything you make gets read by people who are not your customers. Regulators. Journalists. Somebody's mom.
 
-## The 7-Question Checklist Before You Sign
+Prediction markets stack a big pile of uncertainty on top of that. The core legal question is whether these contracts are financial products under federal oversight or bets that belong under state gambling law. In October, the NFL filed a brief urging the Supreme Court to side with the states, citing cheating, insider trading, consumer protection and risks to younger users. If the states win, platforms could face new limits in places like California, where voters rejected sports betting in 2022 ([Fortune](https://fortune.com/2026/11/25/la-lakers-announce-deal-with-kalshi-signaling-sports-leagues-growing-embrace-of-prediction-markets/)).
+
+So the real question is what this partnership says to your fans. And whether you can live with it if the rules flip halfway through the contract.
+
+## The 7 Questions to Answer Before You Sign
 
 ### 1. What is the partner actually buying?
 
-Write it down in plain language before you look at the term sheet. Category exclusivity? Logo placement? In-game content? Official data? Access to your owned channels and your fan database?
+Write it down in plain English before you ever look at the term sheet. Category exclusivity? A logo on the backdrop? In-game content? League data? Access to your app and your fan database?
 
-Each of those carries a different level of fan exposure. A logo on a backdrop is a sponsorship. A "make your prediction" prompt inside your official app is a product integration, and your brand is now part of the experience of trading.
+Each one carries a different level of fan exposure. A logo on a step-and-repeat is a sponsorship. A "make your prediction" button inside your official app means your brand is now part of the experience of trading.
 
 ### 2. Who are your fans, and how old are they?
 
-Some prediction platforms allow users as young as 18, according to Fortune, while sportsbooks in most states require 21. Look at your actual audience data, especially social. If a meaningful share of your followers are under 21, your creative rules need to be stricter than the partner's.
+Fortune reports some prediction platforms let people trade as young as 18. Sportsbooks in most states require 21.
 
-Build an age and audience check that every piece of partner creative has to pass before it runs, and put it in the contract.
+Go pull your actual audience data. Especially social. If a real chunk of your followers are under 21, your creative rules need to be stricter than your partner's. Build an age and audience check every piece of partner creative has to pass before it runs, and write it into the contract.
 
-### 3. Where will the product show up in the fan experience?
+### 3. Where does it show up in the fan experience?
 
-This is where the upside lives. Prediction mechanics, done well, make watching more fun. When I was at Twitch, we built prediction extensions into creator co-streams of Thursday Night Football. Audience interaction rates hit 70 to 74%, across 21 creators and 200+ streams ([case study](/case-studies/thursday-night-football/)).
+This is where the upside lives. Prediction mechanics, done right, make watching more fun.
 
-That worked because the predictions were part of the entertainment and had no money on them. Decide early whether your activation is a free-to-play game that sits inside the content, or a funnel that pushes fans to a real-money trade. Those are very different deals, and your fans will notice which one you chose.
+At Twitch, we built prediction extensions into creator co-streams of Thursday Night Football. Audience interaction hit 70 to 74% across 21 creators and 200+ streams ([case study](/case-studies/thursday-night-football/)). Nobody had money on the line. It was bragging rights, and chat absolutely lost its mind.
+
+So decide early. Is this a free-to-play game that lives inside your content? Or a funnel that shoves fans toward a real-money trade? Those are two very different deals, and your fans will know which one you picked.
 
 ### 4. What happens if the legal ground moves?
 
-Build the exit before you need it. Your agreement should spell out what happens if a court ruling, federal legislation or a state action restricts the partner in your market. Pause rights, makegoods and termination triggers belong in the first draft, not the renewal.
+Build the exit before you need it. Your agreement should spell out what happens if a court ruling, a federal bill or a state action restricts your partner in your market. Pause rights, makegoods and termination triggers go in the first draft. Not the renewal.
 
-Your legal team owns the language. Your job as the marketer is to make sure the fan-facing plan has a version that can be switched off overnight without leaving a hole in your broadcast or your app.
+Legal owns the language. Your job is making sure the fan-facing plan can be switched off overnight without leaving a hole in your broadcast or your app.
 
 ### 5. Does it collide with partners you already have?
 
-If you already have a sportsbook partner, define the categories precisely. Is a prediction market a betting partner? A financial services partner? A data partner? Vague category language is how two sponsors end up in the same broadcast segment, and how a renewal conversation turns sour.
+Already have a sportsbook partner? Define the categories like your renewal depends on it (it does). Is a prediction market a betting partner? Financial services? Data? Fuzzy category language is how two sponsors end up in the same broadcast segment, and how a friendly renewal call gets real awkward, real fast.
 
 ### 6. Have you talked to the people on the court?
 
-Player and integrity concerns are the reason the NBA framed its preferred exchanges as part of an "integrity collaboration." Before you run a single piece of content, know how team-specific and player-specific markets will be handled, and brief the players and staff. A sponsorship that makes your own locker room uncomfortable will leak.
+There's a reason the NBA framed its preferred exchanges as part of an "integrity collaboration." Before you run anything, know how team-specific and player-specific markets get handled, and brief your players and staff.
+
+A sponsorship that makes your own locker room uncomfortable will leak. Probably on a podcast.
 
 ### 7. How will you measure it beyond the check?
 
-Fee is the obvious number. It's the wrong one to stop at. Agree up front on the fan metrics: engagement with the activation, new fans reached, sentiment in your own comments and community, and what data, if any, flows back to you.
+The fee is the obvious number. It's a terrible place to stop.
 
-If the partnership makes the game more engaging, those numbers will show it. If it makes your fans feel sold, they will show that too, usually first in the replies.
+Agree up front on fan metrics: engagement with the activation, new fans reached, sentiment in your own comments and community, and what data (if any) flows back to you. If the partnership makes the game more fun, those numbers will show it. If fans feel sold, they'll tell you too. Usually in the replies. Usually in all caps.
 
 ## Green Lights and Red Flags
 
 | Green light | Red flag |
 | --- | --- |
 | The partner wants free-to-play predictions built into your content | The partner mainly wants your fan database and push notifications |
-| Clear age and creative standards written into the contract | "We'll figure out the activation after signing" |
+| Clear age and creative standards written into the contract | "We'll figure out the activation after we sign" |
 | Exit and pause rights tied to legal changes | Multi-year exclusivity with no regulatory escape hatch |
 | Defined category language next to your sportsbook partner | Overlapping categories with an existing betting sponsor |
 | Fan metrics agreed before launch | Success measured only in fee and impressions |
 
-## Where This Is Heading
+## If I Was a Team CMO Right Now
 
-My read: prediction markets are becoming a permanent sponsorship category, the same way sportsbooks did after 2018. The early deals will set fan expectations for what "official prediction market partner" means. The teams that design the fan experience first, and the money second, will set the standard everyone else gets measured against.
+My bet: prediction markets become a permanent sponsorship category, the same way sportsbooks did after 2018. The early deals will decide what "official prediction market partner" means to fans. The teams that design the fan experience first and count the money second will set the bar everyone else gets judged against.
 
-The Lakers have the brand equity to figure it out in public. Most teams don't. Do the work before the press release.
+Try this: before you touch the term sheet, mock up the three things a fan will actually see. The in-game graphic. The app screen. The social post. Show them to five season ticket holders. If they wince, so will your comments section.
 
-If you're building the other side of these deals, we've also written about [how to start a prediction market](/blog/how-to-start-a-prediction-market-go-to-market/) and [how to launch a sportsbook in a new state](/blog/how-to-launch-a-sportsbook-in-a-new-state/).
+The Lakers have enough brand equity to figure this out in public. Most teams don't.
 
-## Takeaways
+If you're on the other side of these deals, I've also written about [how to start a prediction market](/blog/how-to-start-a-prediction-market-go-to-market/) and [how to launch a sportsbook in a new state](/blog/how-to-launch-a-sportsbook-in-a-new-state/). And if a prediction market deal is sitting on your desk right now, Field Vision works with [sports teams and leagues](/industries/sports/) and [gaming and prediction market companies](/industries/gaming/) on exactly this. [Let's talk it through](/contact/).
 
-- **Prediction market sponsorships are now mainstream** across the NBA, NHL, MLB, MLS and UFC.
-- **Define what the partner is buying** in plain language before negotiating price.
-- **Set creative and age standards stricter than the partner's** if your audience skews young.
-- **Build activations that make watching more fun** for fans who never place a trade.
-- **Write exit and pause rights tied to legal changes** into the first draft.
-- **Measure fan outcomes,** not just the check.
+The check clears once. Your fans' trust is on the table every single game.
 
-Field Vision works with [sports teams, leagues](/industries/sports/) and [gaming and prediction market companies](/industries/gaming/) on exactly this kind of partnership strategy. If a prediction market deal is on your desk, [let's talk it through](/contact/).
+So what are you willing to bet?
 
 ## Frequently Asked Questions
 

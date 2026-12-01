@@ -13,40 +13,48 @@ schemaJson: |
 ---
 
 <div class="key-takeaway">
-<strong>Key Takeaway:</strong> TIDAL's ban on fully AI-generated music, starting December 9, 2026, shows the gap between AI supply and fan demand: 43% of new uploads were fully AI, and 96% of those tracks got zero streams. Fans attach to people, which makes human-made music a fandom moat. Music brands should make their humans visible, use AI behind the scenes, and protect their artists from impersonation.
+<strong>Key Takeaway:</strong> TIDAL will remove fully AI-generated music starting December 9, 2026, and its data shows why fans won't miss it: 43% of new uploads were fully AI, and 96% of those tracks got zero streams. Fans attach to people, which makes human-made music a fandom moat. Music brands should put their humans front and center, keep AI behind the curtain and protect their artists from impersonation.
 </div>
 
-In 2025 I wrote that AI would flood the world with disposable music, and that the music people actually love would become more valuable because a human made it ([Is AI Killing Music?](/blog/ai-killing-music/)).
+I called this one. I'm going to be insufferable about it for at least a week.
 
-On November 24, 2026, TIDAL put numbers on that bet.
+Last year I wrote that AI would flood the world with disposable music, and that the music people actually love would get more valuable because a human made it ([Is AI Killing Music?](/blog/ai-killing-music/)).
 
-The streaming service announced it will reject and remove fully AI-generated tracks starting December 9 ([Music Business Worldwide](https://www.musicbusinessworldwide.com/tidal-bans-fully-ai-generated-music-from-its-platform/)). It's the first major on-demand streaming service to do it. And the data TIDAL released alongside the ban should be required reading for anyone marketing music.
+On November 24, TIDAL put numbers on it.
+
+Here's what happened:
+
+TIDAL announced it will reject and remove fully AI-generated tracks starting December 9 ([Music Business Worldwide](https://www.musicbusinessworldwide.com/tidal-bans-fully-ai-generated-music-from-its-platform/)). It's the first major on-demand streaming service to do it.
+
+The ban is a big deal. The data they released alongside it is a bigger one.
 
 ## What TIDAL Actually Banned
 
-TIDAL's AI music ban rejects any track that was generated solely by AI tools. Tracks made with AI assistance, where AI is not the sole output, are still allowed. Distributors are barred from delivering fully AI tracks, and TIDAL screens uploads with audio detection from Ircam Amplify plus metadata checks ([Music Business Worldwide](https://www.musicbusinessworldwide.com/tidal-bans-fully-ai-generated-music-from-its-platform/), [Digital Music News](https://www.digitalmusicnews.com/2026/11/24/tidal-bans-ai-generated-music/)).
+TIDAL's AI music ban rejects any track generated solely by AI tools. Music made with AI assistance, where AI isn't the sole output, is still allowed. Distributors can't deliver fully AI tracks, and TIDAL screens uploads with audio detection from Ircam Amplify plus metadata checks ([Music Business Worldwide](https://www.musicbusinessworldwide.com/tidal-bans-fully-ai-generated-music-from-its-platform/), [Digital Music News](https://www.digitalmusicnews.com/2026/11/24/tidal-bans-ai-generated-music/)).
 
-This builds on a policy TIDAL introduced in mid-2026 that tagged fully AI tracks and blocked their royalties. The tagging is what produced the numbers.
+It builds on a policy from earlier in 2026 that tagged fully AI tracks and cut off their royalties. That tagging is where the numbers came from.
 
 ## The Numbers Behind the Ban
 
-According to TIDAL's own figures, reported by Music Business Worldwide and Digital Music News:
+According to TIDAL, as reported by Music Business Worldwide and Digital Music News:
 
-- **43%** of tracks delivered in the past 90 days were detected as fully AI-generated.
-- **Over 60%** of deliveries on a single day, November 6, were fully AI.
-- **About 27 million tracks**, or 6.3% of the catalog, have been tagged as AI.
-- **96%** of those AI-tagged tracks had **zero streams** in the last three months.
-- **Over 65,000 tracks** were removed for suspected impersonation of real artists' names.
+- **43%** of tracks delivered in the last 90 days were fully AI-generated.
+- **Over 60%** of deliveries on a single day (November 6) were fully AI.
+- **About 27 million tracks**, 6.3% of the whole catalog, have been tagged as AI.
+- **96%** of those AI-tagged tracks got **zero streams** in the last three months.
+- **65,000+ tracks** were pulled for impersonating real artists.
 
-Sit with the fourth one.
+Sit with that fourth one for a second.
 
-Nearly half of everything arriving at the platform was AI, and almost nobody listened to it. AI solved the supply side of music and left demand exactly where it was.
+Nearly half of everything showing up at the front door was AI. And almost nobody pressed play. Zero streams. ZERO.
 
-That's the whole story of fandom in one data point. Volume doesn't create attachment. People do.
+AI cracked the supply side of music. Demand didn't budge.
+
+Volume doesn't create attachment. People do.
 
 ## How Other Platforms Are Handling AI Music
 
-TIDAL is the hardest line so far, but every major platform is drawing one somewhere:
+TIDAL drew the hardest line so far. But everyone is drawing one somewhere:
 
 | Platform | Approach to fully AI-generated music |
 | --- | --- |
@@ -59,49 +67,47 @@ TIDAL is the hardest line so far, but every major platform is drawing one somewh
 
 Sources: [Music Business Worldwide](https://www.musicbusinessworldwide.com/tidal-bans-fully-ai-generated-music-from-its-platform/), [PPC Land](https://ppc.land/tidal-bans-fully-ai-made-songs-as-they-hit-43-of-new-uploads/).
 
-Notice the pattern. Even the platforms that allow AI music are keeping it out of the places where discovery happens. Recommendations and playlists are where fans get made, and the platforms are reserving that real estate for humans.
+Notice the pattern. Even the platforms letting AI music in are keeping it away from recommendations and playlists. That's where fans get made. And the platforms are quietly saving that real estate for humans.
 
 ## Why Human-Made Is a Fandom Moat
 
-When I was at Pandora, the breakthrough came when we stopped trying to out-automate the automated playlists and leaned into curators, the voices only a real person could provide ([case study](/case-studies/pandora/)). What listeners wanted was someone they trusted to choose.
+At Pandora, the breakthrough came when we stopped trying to out-automate the automated playlists and leaned into curators – the voices only a real person could bring ([case study](/case-studies/pandora/)). Listeners wanted someone they trusted to pick.
 
-Fandom works the same way, at a bigger scale. What a fan loves is the person behind the song: the story, the struggle, the live show, the interview where they said something real, the album they bought at a gig with their friends. That attachment is what turns a listener into someone who buys the vinyl, the ticket and the hoodie. We've written before about [how music brands turn listeners into superfans](/blog/music-superfans-ownership-fan-engagement/), and every one of those plays depends on a human at the center.
+Fandom runs on the same thing, just louder.
 
-There is precedent for this. When industrial machines made goods cheap to mass-produce in the late 1800s, "handmade" became a premium label. Today, Etsy is a marketplace built on that idea. AI is doing to music what the factory did to furniture: making the generic version nearly free, and the human version more valuable.
+My old pal Durkheim (yes, I'm bringing a dead French sociologist into a blog about streaming) had a word for what fans gather around: the totem. The song is the artifact. The artist is the totem. The story, the struggle, the live show, the interview where they said something real. That's what turns a listener into someone who buys the vinyl, the ticket and the overpriced hoodie. I've written about [how music brands turn listeners into superfans](/blog/music-superfans-ownership-fan-engagement/), and every one of those plays has a human at the center.
 
-The moat is the human you can attach to.
+We've seen this movie before, too. When factories made furniture cheap in the late 1800s, "handmade" became a premium label. Today Etsy is a whole marketplace built on that idea. AI is doing to music what the factory did to the dining chair: making the generic version basically free, and the human version worth more.
 
 ## What Music Brands Should Do Now
 
-### 1. Make your humans visible
+### 1. Put your humans front and center
 
-If human-made is the value, prove it. Show the process: studio sessions, voice memos, rough demos, songwriting credits, the producer's story. Process content is now provenance.
+If human-made is the value, prove it. Show the process. Studio sessions, voice memos, ugly first demos, songwriting credits, the producer's backstory. Process content used to be filler. Now it's provenance.
 
-### 2. Clean up your metadata and your distributor relationships
+### 2. Clean up your metadata before a robot does it for you
 
-Detection systems will make mistakes. Ircam Amplify's CEO said it plainly: "A false positive can cast doubt on the authenticity of an artist's work" ([Music Business Worldwide](https://www.musicbusinessworldwide.com/tidal-bans-fully-ai-generated-music-from-its-platform/)). Make sure your AI disclosures are accurate, your credits are complete, and you know exactly how your distributor handles a flagged track. Have an appeals process mapped out before you need it.
+Detection will make mistakes. Ircam Amplify's own CEO said it: "A false positive can cast doubt on the authenticity of an artist's work" ([Music Business Worldwide](https://www.musicbusinessworldwide.com/tidal-bans-fully-ai-generated-music-from-its-platform/)). Get your AI disclosures right, complete your credits and know exactly how your distributor handles a flagged track. Have the appeal mapped out before you need it.
 
 ### 3. Keep AI behind the curtain
 
-AI is genuinely useful for the back office: research, ad variations, localization, scheduling, first drafts of copy. Keep it there. The moment AI becomes the face, voice or songwriter, you're trading the one thing fans pay for.
+AI is great for the back office. Research, ad variations, localization, scheduling, first drafts. Keep it there. The second AI becomes the face, the voice or the songwriter, you're trading away the one thing fans actually pay for.
 
 ### 4. Protect your artists from impersonation
 
-Over 65,000 tracks were pulled from TIDAL alone for impersonating real artist names. If your artist has any momentum, someone is uploading fake versions of them right now. Monitor DSPs for name lookalikes, register artist profiles properly, and make takedowns part of your release plan.
+TIDAL alone pulled 65,000+ tracks for impersonating real artists. If your artist has any momentum, someone is uploading fake versions of them right now. Monitor DSPs for lookalike names, lock down artist profiles and make takedowns part of every release plan.
 
 ### 5. Build superfan products around the person
 
-Signed physical goods, live access, behind-the-scenes communities and artist-led content all carry value that AI can't copy, because the value is the relationship. Price and package them like it.
+Signed physical goods, real access, behind-the-scenes communities, artist-led content. All of it carries value AI can't copy, because the value is the relationship. Price and package it like you believe that.
 
-## Takeaways
+Try this: pull your last ten social posts for an artist and count how many show an actual human doing an actual human thing. If it's under half, you've got your next content plan.
 
-- **TIDAL bans fully AI-generated music from December 9, 2026.** AI-assisted music is still allowed.
-- **The data shows a supply and demand gap:** 43% of new uploads were fully AI, and 96% of AI-tagged tracks got zero streams.
-- **Platforms are reserving discovery for humans,** even where AI music is allowed.
-- **Human connection is the fandom moat.** Make it visible, document it and protect it.
-- **Use AI in the back office,** and keep humans as the face of the music.
+Field Vision works with [music companies and music-tech startups](/industries/music/) on fan growth and [brand strategy and positioning](/services/brand-strategy-positioning/). If you're figuring out how your artists stand out in an AI-flooded market, [let's talk](/contact/).
 
-Field Vision works with [music companies and music-tech startups](/industries/music/) on fan growth and [brand strategy and positioning](/services/brand-strategy-positioning/). If you're rethinking how your artists show up in an AI-flooded market, [let's talk](/contact/).
+AI can make a million songs a day now.
+
+Who's going to love them?
 
 ## Frequently Asked Questions
 
