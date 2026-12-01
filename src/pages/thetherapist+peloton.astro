@@ -1,0 +1,21 @@
+---
+/* Private pitch: The Therapist x Peloton. Unlisted, DM only. */
+import PitchPage from '@/components/PitchPage.astro';
+
+const base = '/pitch/thetherapist-peloton';
+const deck = '/pitch/thetherapist'; // shared, brand-neutral deck
+const slides = Array.from({ length: 19 }, (_, i) => `${deck}/slides/slide-${String(i + 1).padStart(2, '0')}.webp`);
+---
+
+<PitchPage
+  pageTitle="The Therapist x Peloton"
+  brand="Peloton"
+  show="The Therapist"
+  subhead="A Season 2 partnership built for Peloton. Watch the sizzle, then open the deck."
+  video={`${base}/pitch.mp4`}
+  poster={`${base}/poster.jpg`}
+  slides={slides}
+  pdf={`${deck}/The-Therapist-Sponsorship-Deck.pdf`}
+  ogImage={`${base}/og.jpg`}
+  theme={{ bg: '#F5F5F5', surface: '#FFFFFF', ink: '#181A1D', muted: '#4A4D52', accent: '#DF1C2F', accentDk: '#B5121F', onAccent: '#FFFFFF' }}
+/>

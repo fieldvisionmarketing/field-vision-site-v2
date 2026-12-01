@@ -1,0 +1,24 @@
+---
+/* Private pitch: LAYERS Season 2 x CapCut. Unlisted, DM only. */
+import PitchPage from '@/components/PitchPage.astro';
+
+const base = '/pitch/layers-capcut';
+const deck = '/pitch/layers'; // shared LAYERS one-pager (portrait, letter)
+const slides = [`${deck}/slides/slide-01.webp`];
+---
+
+<PitchPage
+  pageTitle="LAYERS x CapCut"
+  brand="CapCut"
+  show="LAYERS"
+  subhead="A Season 2 partnership built for CapCut. Watch the sizzle, then open the one-pager."
+  video={`${base}/pitch.mp4`}
+  poster={`${base}/poster.jpg`}
+  slides={slides}
+  slideLinks={['https://www.youtube.com/watch?v=tVz2IAAxttE&t=2s']}
+  slideAspect="612 / 792"
+  pdf={`${deck}/LAYERS-One-Pager.pdf`}
+  ogImage={`${base}/og.jpg`}
+  hideNav
+  theme={{ bg: '#F4F4F5', surface: '#FFFFFF', ink: '#0A0A0A', muted: '#4A4A50', accent: '#0A0A0A', accentDk: '#333338', onAccent: '#FFFFFF' }}
+/>

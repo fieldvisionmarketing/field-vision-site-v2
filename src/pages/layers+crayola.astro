@@ -1,0 +1,24 @@
+---
+/* Private pitch: LAYERS Season 2 x Crayola. Unlisted, DM only. */
+import PitchPage from '@/components/PitchPage.astro';
+
+const base = '/pitch/layers-crayola';
+const deck = '/pitch/layers'; // shared LAYERS one-pager (portrait, letter)
+const slides = [`${deck}/slides/slide-01.webp`];
+---
+
+<PitchPage
+  pageTitle="LAYERS x Crayola"
+  brand="Crayola"
+  show="LAYERS"
+  subhead="A Season 2 partnership built for Crayola. Watch the sizzle, then open the one-pager."
+  video={`${base}/pitch.mp4`}
+  poster={`${base}/poster.jpg`}
+  slides={slides}
+  slideLinks={['https://www.youtube.com/watch?v=tVz2IAAxttE&t=2s']}
+  slideAspect="612 / 792"
+  pdf={`${deck}/LAYERS-One-Pager.pdf`}
+  ogImage={`${base}/og.jpg`}
+  hideNav
+  theme={{ bg: '#FFFBEF', surface: '#FFFFFF', ink: '#14301F', muted: '#4A5A4F', accent: '#FFC72C', accentDk: '#E0A800' }}
+/>
