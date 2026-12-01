@@ -40,5 +40,9 @@
   { "out": "public/og/blog/kidult-economy-nostalgia-marketing.jpg", "eyebrow": "Growth Strategy", "headline": "The Kidult [Economy]",
     "sub": "Why fandom doesn't grow up anymore." },
   { "out": "public/og/blog/mehdian-ai-average-marketing.jpg", "eyebrow": "Growth Strategy", "headline": "Meet the [Mehdian™]",
-    "sub": "Why AI regresses your positioning to the median, and how to get it back off." }
+    "sub": "Why AI regresses your positioning to the median, and how to get it back off." },
+  { "out": "public/og/blog/prediction-market-sponsorship-sports-teams.jpg", "eyebrow": "Go-to-Market", "headline": "Should Your Team Sign a Prediction Market [Deal?]",
+    "sub": "Seven questions to answer before your team signs with Kalshi or Polymarket." },
+  { "out": "public/og/blog/tidal-ai-music-ban-human-made-fandom.jpg", "eyebrow": "Culture & Marketing", "headline": "TIDAL Banned AI [Music.]",
+    "sub": "96% of AI tracks got zero streams. Why human-made music wins fans." }
 ]
