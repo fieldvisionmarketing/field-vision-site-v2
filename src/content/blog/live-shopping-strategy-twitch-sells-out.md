@@ -11,7 +11,7 @@ schemaJson: |
 ---
 
 <div class="key-takeaway">
-<strong>Key Takeaway:</strong> Live shopping works when two things are true: the audience likes and trusts the person selling, and the show is genuinely fun to watch. Get both right and price stops running the buying decision. That is how Twitch Sells Out drove $24M in sales over 36 hours in 2019, four years before TikTok Shop, and it is the same engine behind Whatnot and TikTok Shop today.
+<strong>Key Takeaway:</strong> Live shopping works when two things are true: the audience likes and trusts the person selling, and the show is genuinely fun to watch. Get both right and price stops running the buying decision. That is how Twitch Sells Out drove $24M in incremental revenue over 36 hours in 2019, four years before TikTok Shop, and it is the same engine behind Whatnot and TikTok Shop today.
 </div>
 
 Four years before TikTok Shop, there was Twitch Sells Out.
