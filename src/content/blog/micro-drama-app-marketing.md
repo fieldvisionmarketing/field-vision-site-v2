@@ -99,7 +99,7 @@ Brands are starting to see it too: Crocs partnered with CAA and ReelShort on an 
 
 ## Proof: Why Retention Beats a Bigger Budget
 
-At Amazon, I built the audience development function for Amazon Music and then scaled it across the entertainment portfolio. The operating model drove +306% acquisition growth, cut CAC by 75%, and improved retention by 45% ([case study](/case-studies/amazon-audience-development/)). The gains came from a system that connected acquisition to what happened after the install.
+At Amazon, I built the audience development function for Amazon Music and then scaled it across the entertainment portfolio. The operating model tripled new customer acquisition, cut CAC by 75%, and lifted new-customer retention 64% ([case study](/case-studies/amazon-audience-development/)). The gains came from a system that connected acquisition to what happened after the install.
 
 That's the same shift micro-drama is about to go through. The category's first phase proved people will pay for one-minute episodes. The next phase rewards the apps that can keep them.
 

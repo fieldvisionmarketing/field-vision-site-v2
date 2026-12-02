@@ -32,7 +32,7 @@ clients:
   - name: "Twitch Sells Out"
     domain: "twitch.tv"
     caseStudy: "/case-studies/twitch-sells-out/"
-    note: "Pioneered creator commerce: a $24M livestream weekend."
+    note: "Pioneered creator commerce: a livestream weekend that drove $24M in incremental revenue."
 problemEyebrow: "Why Generic Marketing Falls Short"
 problemHeadline: "Gaming Runs on Launch Windows and Second Sessions"
 problemIntro: "Sportsbooks, prediction markets, and games share one shape: a short window where attention and acquisition costs peak, then a few days where players either form a habit or leave. Regulation adds state-by-state rules, platform limits, and scrutiny on every ad. A generalist plans an evergreen funnel and arrives after the window has closed."

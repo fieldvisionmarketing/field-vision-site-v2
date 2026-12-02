@@ -66,7 +66,7 @@ We tested every lifecycle touchpoint continuously: subject lines, send times, se
 
 ## Applying the Pandora Playbook to Your App
 
-The same system scaled with me to Twitch, where I led the expansion into music and sports, and to Amazon, where I ran audience development across Amazon Music, Audible, Twitch and Prime Video and the operating model drove 306% year-over-year acquisition growth.
+The same system scaled with me to Twitch, where I led the expansion into music and sports, and to Amazon, where I ran audience development across Amazon Music, Audible, Twitch and Prime Video and the operating model tripled new customer acquisition.
 
 If you're building a consumer app and want a fractional CMO who has run this playbook at scale, see how Field Vision works with [consumer, music and streaming apps](/fractional-cmo-consumer-apps/), read the [consumer app launch playbook](/blog/how-to-launch-a-consumer-app/), or [book a discovery call](/contact/).
 
