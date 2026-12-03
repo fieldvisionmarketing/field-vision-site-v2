@@ -144,4 +144,4 @@ Give fans something to own and show off, add meaningful friction that makes buyi
 
 ---
 
-**Building a music or fandom brand and want deeper engagement than streams can give you?** [Book a strategy call](https://www.fieldvisiongroup.com/contact) and we'll look at where your fans can own, show, and hunt. As a [fractional CMO](/services/fractional-cmo/) for [music](/industries/music/) and entertainment brands, I help teams turn listeners into fans who stick. For the longer read on how creator and fandom markets concentrate, see [The Superstar Tilt](/blog/creator-economy-superstar-tilt/).
+**Building a music or fandom brand and want deeper engagement than streams can give you?** [Book a strategy call](https://www.fieldvisiongroup.com/contact) and we'll look at where your fans can own, show, and hunt. As a [fractional CMO](/services/fractional-cmo/) for [music](/industries/music/) and entertainment brands, I help teams turn listeners into fans who stick.

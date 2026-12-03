@@ -81,7 +81,7 @@ Fanatics Fest was full of shared, multi-generational passion. When a parent's no
 
 I spent a decade-plus building audiences at Amazon Music, Twitch, and Pandora, where I grew Pandora to over 80 million monthly active users. Across all of it, the pattern was the same: the brands that win don't treat fans like a demographic to interrupt. They treat fandom like an asset to build on.
 
-The kidult is the purest version of that fan. Their attachment doesn't fade, because the technology that used to force it to fade is gone. That's the same undercurrent I wrote about in [the economics of the creator economy](https://fieldvisiongroup.com/blog/creator-economy-superstar-tilt/): reach and trust behave differently, and the value hides where the attention is genuine rather than rented. Kidults are attention you don't have to rent. They already showed up. They already care. The only question is whether your [brand positioning](https://fieldvisiongroup.com/services/brand-strategy-positioning/) gives them a reason to bring you into the thing they already love.
+The kidult is the purest version of that fan. Their attachment doesn't fade, because the technology that used to force it to fade is gone. Reach and trust behave differently, and the value hides where the attention is genuine rather than rented. Kidults are attention you don't have to rent. They already showed up. They already care. The only question is whether your [brand positioning](https://fieldvisiongroup.com/services/brand-strategy-positioning/) gives them a reason to bring you into the thing they already love.
 
 ## Read the Original Essay
 
