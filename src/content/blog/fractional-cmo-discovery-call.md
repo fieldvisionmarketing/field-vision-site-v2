@@ -1,7 +1,7 @@
 ---
 title: "Why I Never Answer \"What Would You Do to Drive Growth for Us?\""
-seoTitle: "The Fractional CMO Discovery Call Question I Won't Answer"
-description: "On a fractional CMO discovery call, founders ask what I'd do to drive growth. Here's why there's no generic answer, and the reverse-engineering approach I use instead."
+seoTitle: "Fractional CMO Discovery Call: The Question I Skip"
+description: "Founders ask what I would do to drive growth on a discovery call. Why there is no generic answer, and the reverse-engineering approach I use instead."
 category: "Growth Strategy"
 date: 2026-06-15
 author: "David Hampian"

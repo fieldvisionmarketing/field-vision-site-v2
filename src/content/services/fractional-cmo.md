@@ -1,6 +1,6 @@
 ---
 title: "Fractional CMO for Startups"
-description: "Senior marketing leadership embedded in your team: strategy, systems, positioning, and the executive judgment that turns scattered activity into a growth engine. Led by David Hampian for seed to Series D startups and consumer apps in music, streaming, sports, gaming and the creator economy."
+description: "Senior marketing leadership embedded in your team: strategy, systems, positioning and executive judgment, led by David Hampian for seed to Series D startups."
 icon: "🎯"
 order: 1
 sidebar:

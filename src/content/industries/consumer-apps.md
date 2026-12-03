@@ -1,6 +1,6 @@
 ---
 title: "Fractional CMO for Consumer, Music and Streaming Apps"
-description: "Fractional CMO for consumer apps, streaming entertainment and creator platforms. Zero-to-one launch and growth from David Hampian, the first marketer at pre-IPO Pandora, who built the first integrated marketing department at Twitch and launched Hard Rock Bet."
+description: "Fractional CMO for consumer apps, streaming entertainment and creator platforms, from David Hampian, first marketer at pre-IPO Pandora."
 h1: "Fractional CMO for Consumer Apps"
 subtitle: "Zero-to-one growth and fandom strategy for streaming entertainment, creator and fan apps, from the first marketer at pre-IPO Pandora, who drove its viral growth during the streaming wars and built the first integrated marketing department at Twitch."
 targetKeyword: "Fractional CMO for Consumer Apps"

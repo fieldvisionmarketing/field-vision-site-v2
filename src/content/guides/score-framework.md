@@ -1,6 +1,6 @@
 ---
 title: "SCORE® Framework: Complete Guide"
-description: "Step-by-step implementation guide for the SCORE® Framework, Field Vision's five-step integrated marketing playbook. Learn how to Set the Foundation, Create the Hypothesis, Outline the Experiment Plan, Run the Play, and Evolve and Improve."
+description: "Step-by-step guide to SCORE®: Set the Foundation, Create the Hypothesis, Outline the Experiment Plan, Run the Play, and Evolve and Improve."
 framework: "SCORE®"
 gated: true
 mailerliteGroupId: "181508100922017560"

@@ -1,12 +1,13 @@
 ---
 title: "Prediction Markets and Teen Gambling: David Hampian on Engagement-Driven Design"
+seoTitle: "Quartz: David Hampian on Prediction Markets"
 publication: "Quartz"
 publicationUrl: "https://qz.com"
 articleUrl: "https://qz.com/prediction-markets-teenage-gambling"
 date: 2026-03-08
 author: "Brian O'Connell"
 topic: "Prediction Markets & Responsible Gaming"
-description: "Quartz features David Hampian, founder of Field Vision and former VP of marketing at Hard Rock Bet and Twitch, on why prediction markets like Kalshi are luring younger users, explaining how engagement loops, social validation, and low-friction onboarding blur the line between entertainment and gambling."
+description: "Quartz quotes David Hampian on why prediction markets like Kalshi draw younger users: engagement loops, social validation, and low-friction onboarding."
 davidRole: "Founder of Field Vision and former VP of marketing at Hard Rock Bet and Twitch"
 tags: ["prediction markets", "responsible gaming", "sports betting", "kalshi", "hard rock bet", "twitch", "creator economy", "product design"]
 featured: true

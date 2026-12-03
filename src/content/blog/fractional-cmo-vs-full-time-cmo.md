@@ -1,7 +1,7 @@
 ---
 title: "Fractional CMO vs. Full-Time CMO: Which a Consumer Startup Needs First"
-seoTitle: "Fractional CMO vs. Full-Time CMO: Which Do You Need First?"
-description: "How to choose between a fractional and a full-time CMO: the job marketing leadership has to do next, how fast you need senior judgment, and who keeps the playbook."
+seoTitle: "Fractional CMO vs. Full-Time CMO: Which First?"
+description: "Fractional or full-time CMO? Decide by the job marketing has to do next, how fast you need senior judgment, and who keeps the playbook."
 category: "Marketing Leadership"
 date: 2026-11-02
 updated: 2026-11-02

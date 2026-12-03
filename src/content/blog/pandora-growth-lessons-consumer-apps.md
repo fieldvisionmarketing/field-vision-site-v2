@@ -1,7 +1,7 @@
 ---
 title: "How Pandora Grew to 80 Million Users: 5 Lessons for Consumer Apps"
 seoTitle: "How Pandora Grew to 80 Million Users: Lessons for Apps"
-description: "Five growth lessons from Pandora's rise to over 80 million monthly active users, from the first marketer at pre-IPO Pandora, and how today's music, streaming and creator apps can use them."
+description: "Five growth lessons from Pandora's rise to over 80 million monthly active users, from its first marketer, for today's music, streaming and creator apps."
 category: "Growth Strategy"
 date: 2026-11-18
 updated: 2026-11-18

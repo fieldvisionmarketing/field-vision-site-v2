@@ -1,6 +1,6 @@
 ---
 title: "Fractional CMO for Music Apps and Music Startups"
-description: "Fractional CMO and marketing leadership for music apps, music startups, music-tech, and music-industry brands, led by an exec who scaled marketing at Pandora, Amazon Music, and Audible."
+description: "Fractional CMO for music apps, music-tech, and music-industry brands, from an exec who scaled marketing at Pandora, Amazon Music, and Audible."
 h1: "Fractional CMO for Music Apps and Startups"
 subtitle: "Senior marketing leadership for music-tech and music-industry companies, from a leader who grew Pandora to over 80 million monthly active users and launched Amazon Music's flagship live program."
 targetKeyword: "Fractional CMO for Music Apps"

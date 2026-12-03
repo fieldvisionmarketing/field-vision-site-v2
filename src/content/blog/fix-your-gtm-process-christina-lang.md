@@ -1,6 +1,7 @@
 ---
 title: "Fix Your GTM Process: Lessons From Twitch, Meta & Mozilla"
-description: "Christina Lang (ex-VP Global Marketing at Mozilla, Twitch, and Meta) breaks down the exact go-to-market process she used to fix cross-functional chaos at some of the biggest platforms in tech."
+seoTitle: "Fix Your GTM Process: Lessons From Twitch and Meta"
+description: "Christina Lang, former VP of Global Marketing at Mozilla, Twitch, and Meta, on the go-to-market process she used to fix cross-functional chaos."
 category: "Run The Play"
 date: 2026-05-06
 author: "David Hampian"

@@ -1,6 +1,6 @@
 ---
 title: "AI Blueprint Framework"
-description: "Stop experimenting with AI. Start deploying it systematically. A three-part framework to Audit Friction, Build a Blueprint, and Set Guardrails for every AI workflow."
+description: "A three-part framework to deploy AI in marketing systematically: Audit Friction, Build a Blueprint, and Set Guardrails for every AI workflow."
 framework: "AI Blueprint"
 gated: true
 mailerliteGroupId: ""

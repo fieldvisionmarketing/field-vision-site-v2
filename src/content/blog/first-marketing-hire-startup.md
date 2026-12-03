@@ -1,6 +1,7 @@
 ---
 title: "Why Your Startup's First Marketing Hire Is Probably Wrong"
-description: "Most startups hire the wrong first marketer. Here's what each funding stage actually needs, and the one interview question that reveals whether a candidate is a builder or a scaler."
+seoTitle: "Why Your Startup's First Marketing Hire Is Wrong"
+description: "Most startups hire the wrong first marketer. What each funding stage needs, and the interview question that shows if a candidate is a builder or a scaler."
 category: "Growth Strategy"
 date: 2026-04-12
 author: "David Hampian"

@@ -1,6 +1,6 @@
 ---
 title: "Fractional CMO for Gaming, Sportsbook & Prediction Market Startups"
-description: "Fractional CMO and go-to-market strategy for sportsbooks, prediction markets, mobile games, and gaming startups, led by the marketer who launched Hard Rock Bet across six states."
+description: "Fractional CMO and go-to-market for sportsbooks, prediction markets, and gaming startups, from the marketer who launched Hard Rock Bet in six states."
 h1: "Fractional CMO for Gaming Startups"
 subtitle: "Go-to-market and growth leadership for sportsbooks, prediction markets, mobile games, and esports, from the leader who launched Florida's first legal online sportsbook and helped grow Twitch beyond gaming."
 targetKeyword: "Fractional CMO for Gaming Startups"

@@ -1,12 +1,13 @@
 ---
 title: "A Cultural Connection: David Hampian on Global-Local Brand Expansion"
+seoTitle: "CIM Catalyst: David Hampian on Global Brands"
 publication: "CIM Catalyst"
 publicationUrl: "https://www.cim.co.uk"
 articleUrl: "/downloads/cim-catalyst-april-2026-a-cultural-connection.pdf"
 date: 2026-04-01
 author: "Lucy Handley"
 topic: "Global Brand Strategy & Market Expansion"
-description: "The Chartered Institute of Marketing's Catalyst magazine features David Hampian in its April 2026 cover story on how brands expand internationally without 'lift and shift', drawing on his work as former global head of audience development at Amazon and his time at Hard Rock International to argue that the framework should travel, not the execution."
+description: "CIM's Catalyst magazine features David Hampian in its April 2026 cover story on global brand expansion: the framework should travel, the execution adapts."
 davidRole: "Fractional CMO and former global head of audience development at Amazon"
 tags: ["global brand strategy", "market expansion", "localisation", "amazon", "hard rock", "audience development", "go-to-market"]
 featured: true

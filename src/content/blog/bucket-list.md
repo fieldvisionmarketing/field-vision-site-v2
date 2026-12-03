@@ -1,6 +1,6 @@
 ---
 title: "Relationships Over Networks in Business"
-description: "The best opportunities in your career won't come from your network. They'll come from your relationships. Lessons from two decades building marketing teams at Amazon, Twitch, Pandora, and Hard Rock."
+description: "Your best career opportunities come from relationships. Lessons from two decades building marketing teams at Amazon, Twitch, Pandora, and Hard Rock."
 category: "Career & Leadership"
 date: 2025-11-11
 updated: 2026-03-03

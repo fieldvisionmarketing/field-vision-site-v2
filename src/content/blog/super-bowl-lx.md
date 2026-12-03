@@ -1,6 +1,6 @@
 ---
 title: "Super Bowl LX Marketing Playbook"
-description: "What Super Bowl LX ads teach us about creative effectiveness, brand strategy, and applying big-brand thinking at any scale. Analysis of what worked, what didn't, and why."
+description: "What Super Bowl LX ads teach about creative effectiveness and brand strategy, and how to apply big-brand thinking at any budget. What worked and why."
 category: "Events"
 date: 2026-02-07
 updated: 2026-03-03
@@ -22,7 +22,7 @@ Super Bowl ads succeed or fail based on a few fundamental principles: the same p
 
 **Celebrity as amplifier, not substitute.** The best celebrity-driven spots used famous faces to amplify a clear brand message. The worst ones relied on celebrity recognition as the entire concept, memorable for the star, forgettable for the brand. This is the difference between strategy and spectacle.
 
-**Narrative structure matters.** The 30-second ads that told complete stories, with a setup, tension, and resolution, dramatically outperformed the ones that were essentially animated product demos. Story-driven content generates significantly higher engagement at every budget level, which is the core thesis of the [PLOT Framework](/guides/plot-framework/).
+**Narrative structure matters.** The 30-second ads that told complete stories, with a setup, tension, and resolution, dramatically outperformed the ones that were essentially animated product demos. Story-driven content generates significantly higher engagement at every budget level, which is the core thesis of the [PLOT Framework](/blog/the-plot-framework/).
 
 ### The Ads That Missed: And What Went Wrong
 

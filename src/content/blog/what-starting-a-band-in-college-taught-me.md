@@ -1,6 +1,6 @@
 ---
 title: "What Starting a Band Taught Me"
-description: "I thought starting a band in college would be about music. It turned out to be about marketing. How finding your audience and building brand compounds over time."
+description: "Starting a band in college turned out to be a marketing lesson. How finding your audience and building a brand compounds over time."
 category: "Career & Leadership"
 date: 2025-08-19
 updated: 2026-02-23
@@ -10,7 +10,7 @@ tags: ["personal story", "brand building", "marketing lessons", "career", "music
 
 I thought starting a band in college would be about music. It turned out to be about marketing.
 
-Back then, the fear wasn't missing growth targets. It was stepping on stage and realizing nobody cared (seriously though, nobody). To push through, we had to find our audience. Not the crowd we wished would show up, but the ones who actually did. It was never everyone, but it was enough. Enough to build around, create momentum, and roll into the next show. This is exactly what [content creator marketing](/services/content-creator-marketing/) teaches: focus on the audience that resonates with your core message, not the mythical "everyone."
+Back then, the fear wasn't missing growth targets. It was stepping on stage and realizing nobody cared (seriously though, nobody). To push through, we had to find our audience. Not the crowd we wished would show up, but the ones who actually did. It was never everyone, but it was enough. Enough to build around, create momentum, and roll into the next show. This is exactly what [content creator marketing](/services/go-to-market/) teaches: focus on the audience that resonates with your core message, not the mythical "everyone."
 
 That's when I learned the real job isn't trying to be everything to everyone. It's finding YOUR audience, building around them, and giving them reasons to stick around.
 

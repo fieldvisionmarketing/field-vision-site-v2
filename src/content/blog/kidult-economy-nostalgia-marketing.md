@@ -75,7 +75,7 @@ Here's an example. You know what has almost zero fandom? Insurance. So why would
 
 We tend to think about audiences in tidy boxes. Parents. Kids. Young adults. The real magic happens at the intersection.
 
-Fanatics Fest was full of shared, multi-generational passion. When a parent's nostalgia lines up with a child's current obsession, you unlock one of the most powerful monetization mechanisms in marketing. We're not all Disney, but it's worth asking what that overlap looks like for your product. This is the kind of audience thinking that runs through our [content and creator marketing](https://fieldvisiongroup.com/services/content-creator-marketing/) work, and it's exactly where fandom turns into durable revenue.
+Fanatics Fest was full of shared, multi-generational passion. When a parent's nostalgia lines up with a child's current obsession, you unlock one of the most powerful monetization mechanisms in marketing. We're not all Disney, but it's worth asking what that overlap looks like for your product. This is the kind of audience thinking that runs through our [content and creator marketing](/services/go-to-market/) work, and it's exactly where fandom turns into durable revenue.
 
 ## Why This Is a Fandom Story, Not a Toy Story
 

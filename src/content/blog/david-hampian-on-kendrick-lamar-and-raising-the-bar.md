@@ -1,6 +1,6 @@
 ---
 title: "Kendrick Lamar's Marketing Masterclass"
-description: "Field Vision breaks down how Kendrick Lamar turns songs into cultural events, builds trust through subtraction, and why raising the bar pushes the entire culture forward."
+description: "How Kendrick Lamar turns songs into cultural events, builds trust through subtraction, and why raising the bar pushes the whole culture forward."
 category: "Culture & Marketing"
 date: 2026-02-21
 updated: 2026-03-03
@@ -10,7 +10,7 @@ tags: ["kendrick lamar", "culture", "marketing", "artist branding", "music marke
 
 *From David's interview with Covers:*
 
-Field Vision was responsible for shaping and leading the marketing strategy for The Pop Out, in close collaboration with Amazon Music's artist teams and pgLang. This work exemplified the kind of [content creator marketing](/services/content-creator-marketing/) that transforms live moments into cultural phenomena.
+Field Vision was responsible for shaping and leading the marketing strategy for The Pop Out, in close collaboration with Amazon Music's artist teams and pgLang. This work exemplified the kind of [content creator marketing](/services/go-to-market/) that transforms live moments into cultural phenomena.
 
 The event marked Lamar's first hometown performance of "Not Like Us" and became one of the most talked-about live moments of the year, a moment that would later be recognized during [Kendrick Lamar's record-breaking night at the Grammys](/press/grammys-2026-kendrick-lamar-record-breaking-night/).
 
@@ -20,7 +20,7 @@ Hampian explained that while huge moments like The Pop Out may appear inevitable
 
 ## Turning a song into a cultural moment
 
-The first live performance of "Not Like Us" instantly turned a diss track into a global cultural event. And Hampian told us that's largely down to Kendrick's ability to read the cultural context of the moment, a skill central to the [PLOT framework](/guides/plot-framework/) that guides how brands craft moments that matter.
+The first live performance of "Not Like Us" instantly turned a diss track into a global cultural event. And Hampian told us that's largely down to Kendrick's ability to read the cultural context of the moment, a skill central to the [PLOT framework](/blog/the-plot-framework/) that guides how brands craft moments that matter.
 
 > "A song becomes a moment when an artist has a deep understanding of the cultural context. What's happening in the world? How are people feeling about it? How are they expressing it? Great artists are able to tap into that in ways most people just can't."
 

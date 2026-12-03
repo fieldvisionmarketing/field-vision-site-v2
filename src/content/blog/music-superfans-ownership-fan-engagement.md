@@ -1,7 +1,7 @@
 ---
 title: "How Music Brands Turn Listeners Into Superfans"
 seoTitle: "Music Superfans: Why Fan Engagement Needs Ownership"
-description: "Streaming optimized for listeners and lost the fans. A former Pandora and Twitch marketer on why superfans want ownership, and three fan engagement plays for music brands."
+description: "Streaming optimized for listeners and lost the fans. Why superfans want ownership, and three fan engagement plays for music brands."
 category: "Culture & Marketing"
 date: 2026-10-09
 author: "David Hampian"

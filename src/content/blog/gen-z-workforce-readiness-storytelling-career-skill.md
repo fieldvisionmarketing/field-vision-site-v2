@@ -11,7 +11,7 @@ tags: ["gen z", "career skills", "storytelling", "employer branding", "podcast",
 
 That gap isn't a Gen Z problem. It's a system failure. And two people we deeply respect are doing something about it.
 
-On this episode of Run The Play, Field Vision sat down with Marta Riggins and Cam Moore, two of the sharpest employer brand and talent strategy leaders in the game, to talk about what's actually going on with Gen Z in the workforce, and what companies, hiring managers, and young professionals can do about it. This conversation sits at the intersection of [org process design](/services/org-process-design/) and workforce readiness.
+On this episode of Run The Play, Field Vision sat down with Marta Riggins and Cam Moore, two of the sharpest employer brand and talent strategy leaders in the game, to talk about what's actually going on with Gen Z in the workforce, and what companies, hiring managers, and young professionals can do about it. This conversation sits at the intersection of [org process design](/services/fractional-cmo/) and workforce readiness.
 
 The skills that move careers forward (networking, personal storytelling, knowing how to show up) live in a gap that almost nobody is filling. Colleges don't teach them. Most employers don't develop them. And then the world has the audacity to call an entire generation unprepared.
 
@@ -19,7 +19,7 @@ Marta and Cam are building the bridge.
 
 ## The story that got a 25-year-old the job
 
-One moment from the conversation captures everything. Cam shared the story of a 25-year-old who walked into a job interview and almost didn't realize that playing college sports had given him the exact skills the role required: loyalty, resilience, determination, the ability to perform under pressure. It wasn't on his resume. It wasn't in his cover letter. It took a hiring manager to point it out mid-interview. This is exactly what the [PLOT framework](/guides/plot-framework/) teaches: how to structure a narrative that reveals your value.
+One moment from the conversation captures everything. Cam shared the story of a 25-year-old who walked into a job interview and almost didn't realize that playing college sports had given him the exact skills the role required: loyalty, resilience, determination, the ability to perform under pressure. It wasn't on his resume. It wasn't in his cover letter. It took a hiring manager to point it out mid-interview. This is exactly what the [PLOT framework](/blog/the-plot-framework/) teaches: how to structure a narrative that reveals your value.
 
 His story got him the job. Not his resume.
 

@@ -1,7 +1,7 @@
 ---
 title: "Hiring a Fractional CMO for a Music App: What to Look For"
 seoTitle: "Fractional CMO for a Music App: What to Look For"
-description: "What to look for when hiring a fractional CMO for a music app or music-tech startup, the questions to ask, and the red flags. From a marketer who grew Pandora to over 80 million monthly active users."
+description: "What to look for in a fractional CMO for a music app or music-tech startup: questions to ask and red flags, from the first marketer at pre-IPO Pandora."
 category: "Growth Strategy"
 date: 2026-11-18
 updated: 2026-11-18

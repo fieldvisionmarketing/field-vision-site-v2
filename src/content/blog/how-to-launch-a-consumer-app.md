@@ -1,7 +1,7 @@
 ---
 title: "How to Launch a Consumer App: The First 90 Days"
 seoTitle: "How to Launch a Consumer App: A 90-Day Playbook"
-description: "A 90-day launch playbook for music, streaming, creator and fan apps: pick a beachhead audience, seed supply, engineer the first week, then scale. From the first growth hire at Pandora."
+description: "A 90-day launch playbook for music, streaming, creator and fan apps, from the first marketer at pre-IPO Pandora. Pick a beachhead, seed supply, then scale."
 category: "Growth Strategy"
 date: 2026-11-18
 updated: 2026-11-18

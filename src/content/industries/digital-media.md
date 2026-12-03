@@ -1,6 +1,6 @@
 ---
 title: "Fractional CMO for Digital Media Companies"
-description: "Fractional CMO and marketing leadership for digital media companies and startups, from a leader who scaled audience and monetization at Amazon, Twitch, and Pandora."
+description: "Fractional CMO for digital media companies and startups, from a leader who scaled audience and monetization at Amazon, Twitch, and Pandora."
 h1: "Fractional CMO for Digital Media Companies"
 subtitle: "Senior marketing leadership for digital media platforms and startups, from a leader who scaled audience growth and monetization at Amazon, Twitch, and Pandora."
 targetKeyword: "Fractional CMO for Digital Media Companies"

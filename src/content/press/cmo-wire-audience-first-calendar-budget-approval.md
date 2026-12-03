@@ -1,12 +1,13 @@
 ---
 title: "Audience-First Brands Keep Budget Open: David Hampian on the Calendar, Budget, and Approval Tests"
+seoTitle: "The CMO Wire: Three Audience-First Tests"
 publication: "The CMO Wire"
 publicationUrl: "https://www.thecmowire.com"
 articleUrl: "https://www.thecmowire.com/news/david-hampian-field-vision-calendar-budget-veto-audience"
 date: 2026-10-04
 author: "The CMO Wire News Team"
 topic: "Audience-First Marketing & Organizational Design"
-description: "The CMO Wire profiles David Hampian, Founder of Field Vision, on three tests that show whether a brand is truly audience first: how its calendar is built, whether its budget leaves room for moments that have not happened yet, and who holds the authority to approve spend."
+description: "The CMO Wire profiles David Hampian on three tests of an audience-first brand: how the calendar is built, open budget, and who approves spend."
 davidRole: "Founder of Field Vision and former senior marketing leader at Pandora, Twitch, and Hard Rock International"
 tags: ["audience-first marketing", "marketing budget", "marketing calendar", "approval chains", "creator marketing", "community", "twitch", "marketing org design"]
 featured: true

@@ -1,7 +1,7 @@
 ---
 title: "How to Choose a Marketing Agency for a Fandom-Economy Brand"
 seoTitle: "How to Choose a Marketing Agency for a Fandom Brand"
-description: "A buyer's guide for sports, music, entertainment, and creator brands: why generic agencies miss the fandom economy, the criteria that matter, and the models compared."
+description: "A buyer's guide for sports, music, entertainment, and creator brands: where generic agencies miss the fandom economy, and the criteria that matter."
 category: "Growth Strategy"
 date: 2026-07-22
 author: "David Hampian"
@@ -64,7 +64,7 @@ Take these into every pitch. Who specifically will lead our account, and what ha
 
 ## Where Field Vision fits
 
-Field Vision is built for exactly this: fractional marketing leadership and growth systems for brands in the economies of fandom. Founder David Hampian has built fan audiences across the whole category, creating creator-led NFL broadcasting and scaling new verticals at Twitch, growing Pandora past 80 million monthly active users and building industry marketing for live music, launching Hard Rock's mobile sportsbook, and leading audience development across Amazon's entertainment portfolio. Field Vision sets the strategy, directs execution, and uses [integrated marketing](/services/integrated-marketing/) to make the pieces work as one system, then transfers ownership so you are not dependent on any one partner. If your brand grows through fandom and you are missing the strategy layer, that is the gap we fill.
+Field Vision is built for exactly this: fractional marketing leadership and growth systems for brands in the economies of fandom. Founder David Hampian has built fan audiences across the whole category, creating creator-led NFL broadcasting and scaling new verticals at Twitch, growing Pandora past 80 million monthly active users and building industry marketing for live music, launching Hard Rock's mobile sportsbook, and leading audience development across Amazon's entertainment portfolio. Field Vision sets the strategy, directs execution, and uses [integrated marketing](/services/) to make the pieces work as one system, then transfers ownership so you are not dependent on any one partner. If your brand grows through fandom and you are missing the strategy layer, that is the gap we fill.
 
 Explore how this maps to your world on our [sports](/industries/sports/), [music](/industries/music/), and [entertainment](/industries/entertainment/) pages.
 

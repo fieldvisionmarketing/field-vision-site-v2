@@ -1,12 +1,13 @@
 ---
 title: "Grammys 2026: David Hampian on Kendrick Lamar's Record-Breaking Night"
+seoTitle: "Grammys 2026: David Hampian on Kendrick Lamar"
 publication: "Covers"
 publicationUrl: "https://www.covers.com"
 articleUrl: "https://www.covers.com/entertainment/grammy-predictions-kendrick-lamar"
 date: 2026-02-02
 author: "Alexandra Griffiths"
 topic: "Music Industry & Entertainment Marketing"
-description: "David Hampian provides expert commentary on Kendrick Lamar's historic Grammy sweep, drawing on his firsthand experience shaping the marketing strategy behind The Pop Out, the culture-defining concert event produced with Amazon Music and pgLang."
+description: "David Hampian on Kendrick Lamar's Grammy sweep, drawing on his work shaping the marketing behind The Pop Out with Amazon Music and pgLang."
 davidRole: "Music industry marketing strategist who helped shape the marketing strategy for The Pop Out, Kendrick Lamar's landmark concert event with Amazon Music and pgLang"
 tags: ["music industry", "grammy awards", "kendrick lamar", "entertainment marketing", "the pop out", "amazon music"]
 featured: true

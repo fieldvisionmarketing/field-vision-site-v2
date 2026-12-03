@@ -1,12 +1,13 @@
 ---
 title: "NY Campus Geofencing Proposal: David Hampian on the Operational Realities of Sports Betting Geolocation"
+seoTitle: "Ball Is Life: Geofencing NY Campuses From Betting"
 publication: "Ball Is Life"
 publicationUrl: "https://ballislife.com"
 articleUrl: "https://ballislife.com/betting/play/new-york-legislators-have-proposed-geofencing-college-campuses-out-of-states-online-sports-betting-system-but-would-such-a-system-actually-work/"
 date: 2026-05-29
 author: "Derek Helling"
 topic: "Sports Betting & Regulatory Technology"
-description: "David Hampian, Founder of Field Vision, provides expert analysis to Ball Is Life on a New York proposal to geofence college campuses out of the state's online sports betting system, drawing on his work launching Hard Rock Bet in Florida to explain why campus-level geolocation is technically feasible but operationally messy."
+description: "David Hampian tells Ball Is Life why geofencing NY college campuses out of online sports betting is technically feasible but operationally messy."
 davidRole: "Founder of Field Vision who worked with Hard Rock Bet on its online launch in Florida"
 tags: ["sports betting", "geofencing", "geolocation", "regulatory technology", "hard rock bet", "digital operations", "new york"]
 featured: true

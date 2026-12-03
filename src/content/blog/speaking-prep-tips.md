@@ -1,6 +1,6 @@
 ---
 title: "5 Public Speaking Prep Tips"
-description: "Field Vision keynoted BrightonSEO in front of thousands. Here are the 5 preparation tips that made the biggest difference, and none of them involve slide design."
+description: "David Hampian keynoted BrightonSEO in front of thousands. The five preparation tips that made the biggest difference, and none involve slide design."
 category: "Career & Leadership"
 date: 2025-09-24
 updated: 2026-02-23
@@ -14,7 +14,7 @@ Public speaking is a skill, not a talent. And like any skill, it has a preparati
 
 ## 1. Write it out word for word first
 
-Most speakers outline their talk and then wing it from bullet points. That works if you're already experienced. If you want to be great, write the entire talk as a script first. Not to memorize it, but to find your argument. Writing forces clarity. It exposes the gaps in your logic, the transitions that don't work, and the sections that sound good in your head but fall flat on paper. This is similar to the [PLOT framework](/guides/plot-framework/): by committing to a structure, you're forced to clarify your positioning and ensure every element supports the core narrative.
+Most speakers outline their talk and then wing it from bullet points. That works if you're already experienced. If you want to be great, write the entire talk as a script first. Not to memorize it, but to find your argument. Writing forces clarity. It exposes the gaps in your logic, the transitions that don't work, and the sections that sound good in your head but fall flat on paper. This is similar to the [PLOT framework](/blog/the-plot-framework/): by committing to a structure, you're forced to clarify your positioning and ensure every element supports the core narrative.
 
 ## 2. Record yourself and watch it back
 

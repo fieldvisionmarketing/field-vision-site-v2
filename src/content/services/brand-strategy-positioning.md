@@ -1,6 +1,6 @@
 ---
 title: "Brand Strategy & Positioning for Startups"
-description: "Sharp positioning and a story your whole company can tell, so a media, entertainment, or creator-economy startup sounds like no one else in its category. Fractional CMO leadership for brand strategy."
+description: "Sharp positioning and a story your whole company can tell, so your media, entertainment, or creator startup sounds like no one else in its category."
 icon: "✏️"
 order: 5
 sidebar:

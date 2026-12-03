@@ -1,12 +1,13 @@
 ---
 title: "How the Grammy Awards Have Changed: David Hampian on Music Industry Evolution"
+seoTitle: "How the Grammys Changed: David Hampian"
 publication: "Daily Express US"
 publicationUrl: "https://www.the-express.com"
 articleUrl: "https://www.the-express.com/entertainment/music/197578/Grammy-Awards-changed-voting-categories"
 date: 2026-01-28
 author: "Hannah Alani"
 topic: "Music Industry & Awards Culture"
-description: "David Hampian, Managing Director at Field Vision with 15 years as a music industry executive, provides expert analysis on how the Grammy Awards have evolved, from voting reforms to category changes, and what it means for the industry's cultural authority."
+description: "David Hampian, founder of Field Vision, on how the Grammy Awards have evolved, from voting reforms to new categories, and what it means for the industry."
 davidRole: "Managing Director at Field Vision with 15 years of experience as a music industry executive"
 tags: ["music industry", "grammy awards", "awards culture", "industry politics", "cultural authority"]
 featured: true
