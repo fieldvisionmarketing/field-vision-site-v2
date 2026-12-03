@@ -1,6 +1,6 @@
 ---
 title: "Is AI Killing Music?"
-description: "AI isn't killing music. It's killing cheap, disposable music. Why the stuff that touches our souls will still belong to humans, and we'll pay more for it, not less."
+description: "AI will flood the market with cheap, disposable music. The songs that move us will still come from people, and fans will pay more for them."
 category: "Culture & Marketing"
 date: 2025-08-08
 updated: 2026-02-23

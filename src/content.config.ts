@@ -80,6 +80,7 @@ const press = defineCollection({
   type: 'content',
   schema: z.object({
     title: z.string(),
+    seoTitle: z.string().optional(),
     publication: z.string(),
     publicationUrl: z.string(),
     articleUrl: z.string(),

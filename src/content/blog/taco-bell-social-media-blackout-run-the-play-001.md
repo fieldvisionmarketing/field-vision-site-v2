@@ -1,6 +1,6 @@
 ---
 title: "Taco Bell's Viral Social Media Blackout"
-description: "Taco Bell deleted every social media post across every platform. The result? The #1 app in the App Store and over 2 billion impressions. Larisa Johnson breaks it down."
+description: "Taco Bell deleted every social post on every platform. The result: the #1 app in the App Store and 2 billion impressions. Larisa Johnson breaks it down."
 category: "Run The Play"
 date: 2025-09-24
 updated: 2026-03-03

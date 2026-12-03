@@ -1,6 +1,6 @@
 ---
 title: "Super Bowl LX Marketing Playbook"
-description: "What Super Bowl LX ads teach us about creative effectiveness, brand strategy, and applying big-brand thinking at any scale. Analysis of what worked, what didn't, and why."
+description: "What Super Bowl LX ads teach about creative effectiveness and brand strategy, and how to apply big-brand thinking at any budget. What worked and why."
 category: "Events"
 date: 2026-02-07
 updated: 2026-03-03

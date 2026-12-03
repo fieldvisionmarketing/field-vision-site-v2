@@ -1,12 +1,13 @@
 ---
 title: "US Sports Market Expansion: David Hampian on Rugby, NRL, and Broadcast Strategy"
+seoTitle: "AFR: David Hampian on the NRL and US Sports"
 publication: "Australian Financial Review"
 publicationUrl: "https://www.afr.com"
 articleUrl: "https://www.afr.com/world/north-america/rugby-what-charts-show-nrl-s-vegas-bet-is-struggling-20260226-p5o5kc"
 date: 2026-02-27
 author: "Jessica Gardner"
 topic: "Sports Marketing & US Market Entry"
-description: "David Hampian provides expert analysis to the Australian Financial Review on the challenges facing international sports leagues entering the US market, drawing on his experience launching Hard Rock Bet and leading Twitch's expansion into sports broadcasting."
+description: "David Hampian tells the Australian Financial Review what international sports leagues like the NRL face entering the US market."
 davidRole: "Marketing consultant and US sports market expert who launched Hard Rock Bet and led Twitch's expansion into sports broadcasting"
 tags: ["sports marketing", "US market entry", "NRL", "rugby", "broadcast strategy", "sports betting", "hard rock bet", "twitch"]
 featured: true

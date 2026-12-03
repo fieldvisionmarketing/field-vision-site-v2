@@ -1,7 +1,7 @@
 ---
 title: "What to Look For in a Marketing Leader for a Sports Brand"
 seoTitle: "Marketing Leader for a Sports Brand: What to Look For"
-description: "The judgment a sports brand needs from a marketing leader: fan acquisition, partnerships, betting and NIL, and whether to hire a fractional CMO, agency, or full-time."
+description: "What a sports brand needs from a marketing leader: fan acquisition, partnerships, betting and NIL, and when to hire fractional, agency, or full-time."
 category: "Growth Strategy"
 date: 2026-06-25
 author: "David Hampian"

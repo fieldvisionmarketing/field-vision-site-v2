@@ -1,6 +1,6 @@
 ---
 title: "Twitch x Raiders: Stadium Brand Build"
-description: "The story of how Twitch built a permanent brand experience inside Allegiant Stadium, home of the Las Vegas Raiders, and what it taught about physical-digital integration."
+description: "How Twitch built a permanent brand experience inside Allegiant Stadium, home of the Las Vegas Raiders, and what it taught about physical and digital."
 category: "Case Study"
 date: 2025-09-10
 updated: 2026-03-03

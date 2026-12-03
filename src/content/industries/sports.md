@@ -1,6 +1,6 @@
 ---
 title: "Fractional CMO for Sports Apps and Sports Startups"
-description: "Fractional CMO and marketing leadership for sports apps, sports startups, sports-tech, and sports marketing, from a leader who built NFL broadcasting on Prime Video and new verticals at Twitch."
+description: "Fractional CMO for sports apps, sports-tech, and sports brands, from the leader who pioneered creator-led NFL co-streams and new verticals at Twitch."
 h1: "Fractional CMO for Sports Apps and Startups"
 subtitle: "Senior marketing leadership for sports-tech and fan-economy companies, from a leader who invented creator-led NFL broadcasting on Prime Video and launched Twitch's sports vertical."
 targetKeyword: "Fractional CMO for Sports Apps"

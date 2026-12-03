@@ -1,6 +1,6 @@
 ---
 title: "Content as a Growth System"
-description: "Most content strategies fail because they treat content as a deliverable instead of a growth system. Field Vision breaks down the framework built across Pandora, Twitch, and Amazon."
+description: "Most content strategies treat content as a deliverable. How to build content into a growth system, from the framework used at Pandora, Twitch and Amazon."
 category: "Growth Strategy"
 date: 2025-09-29
 updated: 2026-03-03

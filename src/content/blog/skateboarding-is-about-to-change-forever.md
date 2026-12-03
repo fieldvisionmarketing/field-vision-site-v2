@@ -1,6 +1,6 @@
 ---
 title: "Skateboarding's Pro Future: The SBA Bet"
-description: "Gary Payton II is launching a professional skateboarding league. The biggest question isn't whether it will work. It's whether skateboarding can go corporate without losing what makes it skateboarding."
+description: "Gary Payton II is launching a pro skateboarding league. The real question: can skateboarding go corporate and keep what makes it skateboarding?"
 category: "Culture & Marketing"
 date: 2025-09-02
 updated: 2026-02-23

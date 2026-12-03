@@ -1,7 +1,7 @@
 ---
 title: "Is Your Brand Actually Audience First? Three Tests"
 seoTitle: "Audience-First Marketing: 3 Tests for Your Brand"
-description: "Every brand says it is audience first. Your calendar, your budget, and who can approve spend show whether it's true. David Hampian's three tests, as featured in The CMO Wire."
+description: "Every brand says it is audience first. Your calendar, your budget, and who approves spend tell the truth. Three tests from David Hampian."
 category: "Culture & Marketing"
 date: 2026-10-07
 author: "David Hampian"

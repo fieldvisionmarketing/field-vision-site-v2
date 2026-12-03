@@ -1,6 +1,6 @@
 ---
 title: "Starting a Creative Agency From Scratch"
-description: "Most people daydream about starting their own agency. Shachar Aylon actually did it. In this episode of Run The Play, we break down how he walked away from big tech to build something of his own."
+description: "Shachar Aylon left big tech to start his own creative agency. On Run The Play, he breaks down how he made the jump and built it from scratch."
 category: "Run The Play"
 date: 2025-12-10
 updated: 2026-03-03

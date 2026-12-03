@@ -7,8 +7,8 @@ import Footer from '../../components/Footer.astro';
 const allPress = (await getCollection('press'))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 
-const title = "Press & Media, Field Vision | Field Vision";
-const description = "Field Vision has been featured as an expert source in The CMO Wire, the Australian Financial Review, Covers, Daily Express, Birch, and other leading publications. Read David Hampian's expert commentary on marketing strategy, entertainment, sports, and performance marketing.";
+const title = "Press & Media";
+const description = "David Hampian's expert commentary in Quartz, the Australian Financial Review, CIM Catalyst, The CMO Wire, Covers, and more, on marketing, sports, and music.";
 ---
 <BaseLayout title={title} description={description}>
   <Header slot="header" />

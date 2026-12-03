@@ -1,6 +1,6 @@
 ---
 title: "Fractional CMO for Streaming Apps and Subscription Companies"
-description: "Fractional CMO and marketing leadership for streaming apps, streaming startups and platforms, from the first marketer at pre-IPO Pandora who scaled it to the #1 US streaming service and built live and creator programming at Amazon and Twitch."
+description: "Fractional CMO for streaming apps and subscription platforms, from David Hampian, the first marketer at pre-IPO Pandora."
 h1: "Fractional CMO for Streaming Apps and Subscription Companies"
 subtitle: "Senior marketing leadership for streaming platforms and startups, from the leader who grew Pandora to over 80 million monthly active users and built live and creator programming at Amazon Music, Prime Video, and Twitch."
 targetKeyword: "Fractional CMO for Streaming Apps"

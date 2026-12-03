@@ -1,6 +1,6 @@
 ---
 title: "What is a Fractional CMO? Everything You Need to Know"
-description: "A fractional CMO is a senior marketing executive who works with companies on a part-time or contract basis. Learn how fractional CMOs work, what they cost, and when to hire one."
+description: "A fractional CMO is a senior marketing executive who works part-time or on contract. How fractional CMOs work, what they do, and when to hire one."
 category: "Growth Strategy"
 date: 2026-03-14
 author: "David Hampian"

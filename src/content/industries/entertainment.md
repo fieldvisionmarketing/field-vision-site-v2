@@ -1,6 +1,6 @@
 ---
 title: "Fractional CMO for Entertainment Companies"
-description: "Fractional CMO and marketing leadership for entertainment companies, brands, and startups, from a leader who scaled marketing at Hard Rock, Prime Video, and Twitch."
+description: "Fractional CMO for entertainment companies, brands, and startups, from a leader who scaled marketing at Hard Rock, Prime Video, and Twitch."
 h1: "Fractional CMO for Entertainment Companies"
 subtitle: "Senior marketing leadership for entertainment brands and startups, from a leader who launched new verticals at Twitch, NFL broadcasting on Prime Video, and a sportsbook at Hard Rock."
 targetKeyword: "Fractional CMO for Entertainment Companies"

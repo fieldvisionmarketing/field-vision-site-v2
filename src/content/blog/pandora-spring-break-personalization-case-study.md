@@ -1,6 +1,7 @@
 ---
 title: "How Pandora Broke Its Listening Record Without Spending a Dime"
-description: "How a personalized spring break campaign at Pandora reactivated millions of lapsed listeners and set the company's all-time listening record, without a single discount."
+seoTitle: "How Pandora Broke Its Listening Record"
+description: "How a personalized spring break campaign reactivated millions of lapsed Pandora listeners and set its all-time listening record with zero discounts."
 category: "Case Study"
 date: 2026-03-25
 author: "David Hampian"

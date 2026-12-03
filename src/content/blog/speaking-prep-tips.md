@@ -1,6 +1,6 @@
 ---
 title: "5 Public Speaking Prep Tips"
-description: "Field Vision keynoted BrightonSEO in front of thousands. Here are the 5 preparation tips that made the biggest difference, and none of them involve slide design."
+description: "David Hampian keynoted BrightonSEO in front of thousands. The five preparation tips that made the biggest difference, and none involve slide design."
 category: "Career & Leadership"
 date: 2025-09-24
 updated: 2026-02-23

@@ -1,7 +1,7 @@
 ---
 title: "How to Choose a Marketing Agency for a Fandom-Economy Brand"
 seoTitle: "How to Choose a Marketing Agency for a Fandom Brand"
-description: "A buyer's guide for sports, music, entertainment, and creator brands: why generic agencies miss the fandom economy, the criteria that matter, and the models compared."
+description: "A buyer's guide for sports, music, entertainment, and creator brands: where generic agencies miss the fandom economy, and the criteria that matter."
 category: "Growth Strategy"
 date: 2026-07-22
 author: "David Hampian"

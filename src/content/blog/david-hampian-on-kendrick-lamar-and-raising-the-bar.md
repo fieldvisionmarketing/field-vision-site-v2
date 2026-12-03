@@ -1,6 +1,6 @@
 ---
 title: "Kendrick Lamar's Marketing Masterclass"
-description: "Field Vision breaks down how Kendrick Lamar turns songs into cultural events, builds trust through subtraction, and why raising the bar pushes the entire culture forward."
+description: "How Kendrick Lamar turns songs into cultural events, builds trust through subtraction, and why raising the bar pushes the whole culture forward."
 category: "Culture & Marketing"
 date: 2026-02-21
 updated: 2026-03-03

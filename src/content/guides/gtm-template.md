@@ -1,6 +1,6 @@
 ---
 title: "Go-To-Market Template: Complete Guide"
-description: "The exact GTM template used to launch Kendrick Lamar's The Pop Out, the first legal sportsbook in Florida, and Thursday Night Football. Four sections that turn chaos into a repeatable launch playbook."
+description: "The GTM template behind The Pop Out, Florida's first legal sportsbook, and Thursday Night Football on Twitch. Four sections for a repeatable launch."
 framework: "GTM Template"
 gated: true
 mailerliteGroupId: "181508100922017560"

@@ -1,6 +1,7 @@
 ---
 title: "Why Startup Marketing Fails in the First 90 Days (And the Architecture Fix)"
-description: "Most startup marketing failures stem from architecture problems, not execution problems. Learn the four diagnostic questions and 90-day audit framework that separate durable growth engines from expensive false starts."
+seoTitle: "Why Startup Marketing Fails in the First 90 Days"
+description: "Most early startup marketing fails on architecture. Four diagnostic questions and a 90-day audit that separate durable growth engines from false starts."
 category: "Growth Strategy"
 date: 2026-04-20
 author: "David Hampian"

@@ -1,12 +1,13 @@
 ---
 title: "Scaling Creative Testing: David Hampian on Moving from Manual to Automated Performance Marketing"
+seoTitle: "David Hampian on Automated Creative Testing"
 publication: "Birch"
 publicationUrl: "https://bir.ch"
 articleUrl: "https://bir.ch/blog/manual-creative-testing"
 date: 2026-02-13
 author: "Sara Alimehmeti"
 topic: "Performance Marketing & Creative Optimization"
-description: "David Hampian shares his experience leading performance marketing teams through the transition from manual to automated creative testing, explaining how automation transformed creative testing from episodic reviews into continuous, data-driven optimization."
+description: "David Hampian on leading performance marketing teams from manual to automated creative testing, and turning reviews into continuous optimization."
 davidRole: "Performance and integrated marketing leader who has led creative testing transformation across large organizations, and currently heads Field Vision"
 tags: ["performance marketing", "creative testing", "marketing automation", "ad optimization", "digital advertising"]
 featured: false

@@ -1,7 +1,7 @@
 ---
 title: "Live Shopping Strategy: Lessons From a $24M Livestream"
 seoTitle: "Live Shopping Strategy: Lessons From $24M in 36 Hours"
-description: "Four years before TikTok Shop, Twitch Sells Out drove $24M in 36 hours of live shopping. The two conditions that make live commerce work, and how founders can apply them."
+description: "Four years before TikTok Shop, Twitch Sells Out drove $24M in 36 hours of live shopping. The two conditions that make live commerce work."
 category: "Growth Strategy"
 date: 2026-10-09
 author: "David Hampian"

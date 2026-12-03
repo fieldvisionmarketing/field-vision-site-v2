@@ -1,6 +1,6 @@
 ---
 title: "What Starting a Band Taught Me"
-description: "I thought starting a band in college would be about music. It turned out to be about marketing. How finding your audience and building brand compounds over time."
+description: "Starting a band in college turned out to be a marketing lesson. How finding your audience and building a brand compounds over time."
 category: "Career & Leadership"
 date: 2025-08-19
 updated: 2026-02-23

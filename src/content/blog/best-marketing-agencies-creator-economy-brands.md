@@ -1,7 +1,7 @@
 ---
 title: "Best Marketing Agencies for Creator-Economy Brands (and How to Choose One)"
 seoTitle: "Best Marketing Agencies for Creator-Economy Brands"
-description: "How to choose the best marketing agency for a creator-economy brand: the seven criteria that matter, a model comparison, and the questions to ask before you sign."
+description: "How to choose a marketing agency for a creator-economy brand: seven criteria that matter, the models compared, and questions to ask before you sign."
 category: "Growth Strategy"
 date: 2026-07-15
 author: "David Hampian"

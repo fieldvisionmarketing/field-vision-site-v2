@@ -1,6 +1,6 @@
 ---
 title: "The 3 Worst Rebrands in History"
-description: "Netflix Qwikster. Olive Garden's breadstick rebrand. The London 2012 Olympics logo. Three of the worst rebrands in marketing history, and they all broke the same rule."
+description: "Netflix Qwikster, Olive Garden, and the London 2012 logo. Three of the worst rebrands in marketing history, and the one rule they all broke."
 category: "Culture & Marketing"
 date: 2025-08-25
 updated: 2026-03-03
