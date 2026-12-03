@@ -10,7 +10,7 @@ tags: ["leadership", "management", "career advice", "workplace culture"]
 
 The #1 reason people don't want to be managers has nothing to do with stress.
 
-I mean, I get it. It definitely comes with extra responsibility, and sometimes an awkward social situation or two. But the bigger issue is simpler: we don't actually teach leadership skills at work. This is especially true in organizations that don't invest in [organizational process design](/services/org-process-design/). Without clear frameworks for how teams operate, managers are left improvising on the fly.
+I mean, I get it. It definitely comes with extra responsibility, and sometimes an awkward social situation or two. But the bigger issue is simpler: we don't actually teach leadership skills at work. This is especially true in organizations that don't invest in [organizational process design](/services/fractional-cmo/). Without clear frameworks for how teams operate, managers are left improvising on the fly.
 
 It's like we assume you show up at your first job already knowing how to handle every personality, every conflict, and every situation you'll ever run into. By 25, you're apparently supposed to be part therapist, part mind reader, and part hostage negotiator. The role of a [fractional CMO](/services/fractional-cmo/) is similar in this way. You're expected to understand and lead across multiple functions, manage personalities, and navigate complexity without much formal training.
 

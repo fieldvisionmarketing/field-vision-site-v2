@@ -10,7 +10,7 @@ tags: ["rebranding", "marketing failures", "brand strategy", "Netflix", "case st
 
 Netflix Qwikster. Olive Garden's breadstick rebrand. The London 2012 Olympics logo. Three of the worst rebrands in marketing history, and they all broke the same rule.
 
-Rebranding is one of the highest-risk, highest-reward moves a company can make. Get it right and you redefine your market position. Get it wrong and you become a cautionary tale in every marketing class for the next decade. This is where [integrated marketing](/services/integrated-marketing/) strategy (thinking across all customer touchpoints) becomes critical to success.
+Rebranding is one of the highest-risk, highest-reward moves a company can make. Get it right and you redefine your market position. Get it wrong and you become a cautionary tale in every marketing class for the next decade. This is where [integrated marketing](/services/) strategy (thinking across all customer touchpoints) becomes critical to success.
 
 ## The #1 rule every failed rebrand breaks
 
@@ -22,7 +22,7 @@ In 2011, Netflix split its DVD and streaming services into two separate brands: 
 
 ## Why rebrands fail: the inside-out trap
 
-Most failed rebrands are driven by internal logic (org chart changes, executive vision, board pressure) rather than customer need. The company looks inward, sees a strategic rationale, and assumes the market will follow. But brands live in the customer's mind, not the boardroom. Any rebrand that prioritizes internal clarity over customer value is a rebrand built on a fault line. The [PLOT framework](/guides/plot-framework/) helps navigate this by keeping customer narrative at the center of any brand transformation.
+Most failed rebrands are driven by internal logic (org chart changes, executive vision, board pressure) rather than customer need. The company looks inward, sees a strategic rationale, and assumes the market will follow. But brands live in the customer's mind, not the boardroom. Any rebrand that prioritizes internal clarity over customer value is a rebrand built on a fault line. The [PLOT framework](/blog/the-plot-framework/) helps navigate this by keeping customer narrative at the center of any brand transformation.
 
 ## What you'll learn from these rebrand failures:
 

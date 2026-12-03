@@ -12,7 +12,7 @@ export default defineConfig({
   integrations: [
     mdx(),
     sitemap({
-      filter: (page) => !page.includes('/thank-you') && !page.includes('/empty-party') && !PRIVATE_ROUTES.some((r) => page.includes(r)),
+      filter: (page) => !page.includes('/thank-you') && !page.includes('/empty-party') && !page.includes('/privacy') && !page.includes('/fanaticsfest') && !PRIVATE_ROUTES.some((r) => page.includes(r)),
       serialize(item) {
         const url = item.url;
         let priority = 0.5;

@@ -14,7 +14,7 @@ The Skate Board Association (SBA) is attempting something that's been tried and 
 
 ## The authenticity paradox in scaling culture
 
-Skateboarding's identity is built on rebellion, independence, and anti-establishment values. Those are the exact qualities that make it culturally powerful, and the exact qualities that professional leagues tend to sand down in the pursuit of broadcast deals and sponsor-friendly packaging. The SBA's challenge is essentially a brand positioning problem: how do you scale distribution without diluting the core identity that makes the product valuable in the first place? It's exactly why [content creator marketing](/services/content-creator-marketing/) requires authenticity over volume. The moment you sacrifice what makes your voice unique for reach, you lose the audience that actually matters.
+Skateboarding's identity is built on rebellion, independence, and anti-establishment values. Those are the exact qualities that make it culturally powerful, and the exact qualities that professional leagues tend to sand down in the pursuit of broadcast deals and sponsor-friendly packaging. The SBA's challenge is essentially a brand positioning problem: how do you scale distribution without diluting the core identity that makes the product valuable in the first place? It's exactly why [content creator marketing](/services/go-to-market/) requires authenticity over volume. The moment you sacrifice what makes your voice unique for reach, you lose the audience that actually matters.
 
 ## What the SBA can learn from esports and MMA
 

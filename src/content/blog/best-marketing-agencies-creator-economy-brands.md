@@ -64,7 +64,7 @@ Who specifically will be leading our account, and what have they personally buil
 
 Field Vision is not an influencer-buying shop. It is fractional marketing leadership plus growth systems, built for brands in the economies of fandom, including the creator economy. Founder David Hampian scaled the creator and new-verticals business at Twitch, ran TwitchCon to bring the creator community together in person, and built audience development across Amazon's entertainment portfolio. The model is designed to install a strategy and a system and then hand it off, so you are not dependent on any one partner forever. If you already have execution capacity and are missing the strategy layer, that is exactly the gap Field Vision fills. If you need pure campaign execution and already have a strategy, an execution agency may be the better call, and we will tell you so.
 
-See our approach to [creator and content marketing](/services/content-creator-marketing/).
+See our approach to [creator and content marketing](/services/go-to-market/).
 
 ## Frequently Asked Questions
 

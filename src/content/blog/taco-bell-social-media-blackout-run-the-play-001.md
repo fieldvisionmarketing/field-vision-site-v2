@@ -12,11 +12,11 @@ Taco Bell deleted every single social media post across every platform. No warni
 
 The result? The #1 app in the App Store. Over 2 billion impressions. And a viral marketing campaign that's still studied a decade later.
 
-In the very first episode of Run The Play, Field Vision sits down with Larisa Johnson (who has led marketing at Credit Karma, the NBA, Lyft, Twitch, and Pandora) to break down exactly how Taco Bell pulled off one of the most audacious product launch strategies in fast food history. This case demonstrates the power of [integrated marketing](/services/integrated-marketing/) combined with [go-to-market strategy](/services/go-to-market/) that prioritizes bold thinking.
+In the very first episode of Run The Play, Field Vision sits down with Larisa Johnson (who has led marketing at Credit Karma, the NBA, Lyft, Twitch, and Pandora) to break down exactly how Taco Bell pulled off one of the most audacious product launch strategies in fast food history. This case demonstrates the power of [integrated marketing](/services/) combined with [go-to-market strategy](/services/go-to-market/) that prioritizes bold thinking.
 
 ## Why Taco Bell's social media blackout worked
 
-In a world where every brand is fighting for attention by posting more, Taco Bell did the opposite. They went dark. The strategy was counterintuitive but psychologically brilliant: when something familiar suddenly disappears, it creates a curiosity gap that demands resolution. This approach reflects the [PLOT framework](/guides/plot-framework/) in action, using narrative tension to build engagement.
+In a world where every brand is fighting for attention by posting more, Taco Bell did the opposite. They went dark. The strategy was counterintuitive but psychologically brilliant: when something familiar suddenly disappears, it creates a curiosity gap that demands resolution. This approach reflects the [PLOT framework](/blog/the-plot-framework/) in action, using narrative tension to build engagement.
 
 Larisa breaks down how the team navigated the internal politics of convincing leadership to delete millions of dollars worth of social content, and why the risk was actually more calculated than it appeared.
 

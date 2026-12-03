@@ -10,7 +10,7 @@ tags: ["twitch", "brand experience", "NFL", "experiential marketing", "Las Vegas
 
 26,000 square feet. Inside an NFL stadium. A permanent Twitch brand experience that redefined what physical-digital integration looks like for a tech brand.
 
-This is the story of how we built the Twitch Lounge inside Allegiant Stadium, the home of the Las Vegas Raiders, and what it taught me about building brand experiences that actually serve a business purpose. This project demonstrates the power of [integrated marketing](/services/integrated-marketing/) combined with [content creator marketing](/services/content-creator-marketing/) at scale.
+This is the story of how we built the Twitch Lounge inside Allegiant Stadium, the home of the Las Vegas Raiders, and what it taught me about building brand experiences that actually serve a business purpose. This project demonstrates the power of [integrated marketing](/services/) combined with [content creator marketing](/services/go-to-market/) at scale.
 
 ## Why a streaming platform built a physical brand experience
 

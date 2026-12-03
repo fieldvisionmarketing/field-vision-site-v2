@@ -74,16 +74,16 @@
 /go-to-market-strategy                                 /services/go-to-market/                       301
 /go-to-market                                          /services/go-to-market/                       301
 /growth-marketing                                      /services/growth-marketing/                   301
-/content-strategy                                      /services/content-creator-marketing/           301
-/content-creator-marketing                             /services/content-creator-marketing/           301
-/integrated-marketing                                  /services/integrated-marketing/               301
-/ai-growth-systems                                     /services/ai-growth-systems/                  301
-/org-and-process                                       /services/org-process-design/                 301
-/org-process-design                                    /services/org-process-design/                 301
+/content-strategy                                      /services/go-to-market/           301
+/content-creator-marketing                             /services/go-to-market/           301
+/integrated-marketing                                  /services/               301
+/ai-growth-systems                                     /services/                  301
+/org-and-process                                       /services/fractional-cmo/                 301
+/org-process-design                                    /services/fractional-cmo/                 301
 
 # ── Wix guide pages ──
 /score-framework                                       /guides/score-framework/                      301
-/plot-framework                                        /guides/plot-framework/                       301
+/plot-framework                                        /guides/score-framework/                       301
 /abct-framework                                        /guides/abct-framework/                       301
 /ai-blueprint                                          /guides/ai-blueprint/                         301
 /compound-growth-system                                /guides/compound-growth-system/               301

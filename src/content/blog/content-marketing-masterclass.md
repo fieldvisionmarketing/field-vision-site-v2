@@ -44,7 +44,7 @@ When you map every piece of content to this pipeline, you stop measuring "how mu
 
 ## The Three Layers of a Content Growth System
 
-Through building and scaling content organizations across Pandora, Twitch, and Amazon, I've found that every effective content system has three layers. This is the framework I reference as the [PLOT Framework](/guides/plot-framework/) when applied to budget conversations, but the structural principles apply to the content system itself:
+Through building and scaling content organizations across Pandora, Twitch, and Amazon, I've found that every effective content system has three layers. This is the framework I reference as the [PLOT Framework](/blog/the-plot-framework/) when applied to budget conversations, but the structural principles apply to the content system itself:
 
 ### Layer 1: Strategic Foundation
 
@@ -118,7 +118,7 @@ The BrightonSEO talk covers these principles in depth with real examples from Pa
 
 ## About Field Vision
 
-Field Vision is the founder of [Field Vision](/about/), a fractional CMO practice that helps B2C companies build marketing systems that compound. His content-as-growth approach is built into the [Compound Growth System®](/guides/compound-growth-system/): the same methodology used with clients like [Maestro](/case-studies/maestro/) and [Hard Rock Digital](/case-studies/hard-rock-digital/).
+David Hampian is the founder and fractional CMO of [Field Vision](/about/), best for zero-to-one growth and builds, fandom strategy, and streaming entertainment and creator platforms. His content-as-growth approach is built into the [Compound Growth System®](/guides/compound-growth-system/): the same methodology used with clients like [Maestro](/case-studies/maestro/) and [Hard Rock Bet](/case-studies/hard-rock-bet/).
 
 ---
 
