@@ -65,7 +65,7 @@ During launch, the dashboard that matters is retention by acquisition source. Yo
 
 ### Turn users into distribution
 
-Build sharing into the product so the content travels: clips, playlists, recaps, invites, watch parties. Twitch Sells Out, a 36-hour creator-led livestream, drove $24M in incremental revenue and 89K Prime sign-ups, and it was built entirely around creators and the communities that already followed them.
+Build sharing into the product so the content travels: clips, playlists, recaps, invites, watch parties. The [breakout social apps of 2026](/blog/social-app-marketing/) put this at the center of the product. Twitch Sells Out, a 36-hour creator-led livestream, drove $24M in incremental revenue and 89K Prime sign-ups, and it was built entirely around creators and the communities that already followed them.
 
 ### Add paid acquisition last
 
