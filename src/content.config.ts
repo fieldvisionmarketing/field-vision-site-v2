@@ -84,6 +84,7 @@ const press = defineCollection({
     publication: z.string(),
     publicationUrl: z.string(),
     articleUrl: z.string(),
+    articleHeadline: z.string().optional(),
     date: z.coerce.date(),
     author: z.string(),
     topic: z.string(),
