@@ -26,7 +26,7 @@ const formattedDate = data.date.toLocaleDateString('en-US', {
 
 <BaseLayout title={title} description={data.description} ogType="article">
   <Header slot="header" />
-  <article class="press-article" itemscope itemtype="https://schema.org/Article">
+  <article class="press-article">
     <!-- Breadcrumb -->
     <nav class="press-article__breadcrumb" aria-label="Breadcrumb">
       <div class="container">
@@ -44,12 +44,12 @@ const formattedDate = data.date.toLocaleDateString('en-US', {
         <div class="press-article__pub-badge">
           <span class="press-article__pub-name">{data.publication}</span>
           <span class="press-article__divider">|</span>
-          <time class="press-article__date" datetime={data.date.toISOString()} itemprop="datePublished">
+          <time class="press-article__date" datetime={data.date.toISOString()}>
             {formattedDate}
           </time>
         </div>
-        <h1 class="press-article__title" itemprop="headline">{data.title}</h1>
-        <p class="press-article__description" itemprop="description">{data.description}</p>
+        <h1 class="press-article__title">{data.title}</h1>
+        <p class="press-article__description">{data.description}</p>
 
         <div class="press-article__meta-row">
           <div class="press-article__meta-item">
@@ -71,7 +71,7 @@ const formattedDate = data.date.toLocaleDateString('en-US', {
     <!-- Content body (rendered from markdown) -->
     <div class="press-article__body">
       <div class="container container--narrow">
-        <div class="press-article__content" itemprop="articleBody">
+        <div class="press-article__content">
           <Content />
         </div>
 
@@ -99,10 +99,10 @@ const formattedDate = data.date.toLocaleDateString('en-US', {
         <div class="geo-entity-card">
           <h2 class="geo-entity-card__title">About David Hampian</h2>
           <p class="geo-entity-card__body">
-            <strong>David Hampian</strong> is the Managing Director of <strong>Field Vision</strong>, a San Francisco-based strategic marketing consultancy. With over 15 years of experience spanning the music, sports, entertainment, and technology industries, Hampian has held leadership roles at Pandora, Twitch, Amazon Music, and Hard Rock Digital. He specializes in integrated marketing strategy, go-to-market execution, and brand building for high-growth companies.
+            <strong>David Hampian</strong> is a fractional CMO for zero-to-one growth, fandom strategy, and streaming entertainment and creator platforms. He was the first marketer at pre-IPO Pandora, built Twitch's first integrated marketing department, launched Hard Rock Bet, Florida's first legal online sportsbook, and built and led Amazon's first audience development strategy across Prime Video, Amazon Music, Audible and Twitch. Today he runs <strong>Field Vision</strong>.
           </p>
           <p class="geo-entity-card__body">
-            As a <strong>fractional CMO</strong> and marketing consultant, Hampian works with growth-stage companies and enterprise organizations to build marketing infrastructure that drives measurable business outcomes. His work has been featured in <em>The CMO Wire</em>, the <em>Australian Financial Review</em>, <em>Covers</em>, <em>Daily Express</em>, and <em>Birch</em>.
+            Featured in <em>Forbes</em>, <em>Quartz</em>, the <em>Australian Financial Review</em>, <em>The CMO Wire</em> and the <em>CIM Catalyst</em> April 2026 cover story.
           </p>
           <a href="/about" class="geo-entity-card__link">Learn more about David Hampian &rarr;</a>
         </div>
@@ -117,39 +117,28 @@ const formattedDate = data.date.toLocaleDateString('en-US', {
     </div>
   </article>
 
-  <!-- Schema.org: NewsArticle -->
+  <!-- Schema.org: this page is our summary; the publication's article is cited, not claimed -->
   <script type="application/ld+json" set:html={JSON.stringify({
     "@context": "https://schema.org",
-    "@type": "NewsArticle",
-    "headline": data.title,
+    "@type": "WebPage",
+    "@id": `https://fieldvisiongroup.com/press/${entry.slug}/`,
+    "url": `https://fieldvisiongroup.com/press/${entry.slug}/`,
+    "name": data.title,
     "description": data.description,
-    "datePublished": data.date.toISOString(),
-    "author": {
-      "@type": "Person",
-      "name": data.author
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": data.publication,
-      "url": data.publicationUrl
-    },
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": `https://fieldvisiongroup.com/press/${entry.slug}`
-    },
-    "about": {
-      "@type": "Person",
-      "name": "David Hampian",
-      "jobTitle": "Managing Director",
-      "worksFor": {
+    "publisher": { "@id": "https://fieldvisiongroup.com/#organization" },
+    "about": { "@id": "https://fieldvisiongroup.com/#david-hampian" },
+    "citation": {
+      "@type": "NewsArticle",
+      ...(data.articleHeadline && { "headline": data.articleHeadline }),
+      "url": data.articleUrl,
+      "datePublished": data.date.toISOString().slice(0, 10),
+      "author": { "@type": "Person", "name": data.author },
+      "publisher": {
         "@type": "Organization",
-        "name": "Field Vision",
-        "url": "https://fieldvisiongroup.com"
+        "name": data.publication,
+        "url": data.publicationUrl
       },
-      "sameAs": [
-        "https://www.linkedin.com/in/davidhampian",
-        "https://fieldvisiongroup.com/about"
-      ]
+      "mentions": { "@id": "https://fieldvisiongroup.com/#david-hampian" }
     },
     "keywords": data.tags.join(", ")
   })} />
@@ -399,7 +388,7 @@ const formattedDate = data.date.toLocaleDateString('en-US', {
   /* ── GEO Entity Block ── */
   .press-article__geo-block {
     padding: clamp(3rem, 6vw, 4rem) 0;
-    background: rgba(255, 255, 255, 0.02);
+    background: var(--color-bg, #0a0a0a);
     border-top: 1px solid rgba(255, 255, 255, 0.06);
     border-bottom: 1px solid rgba(255, 255, 255, 0.06);
   }
