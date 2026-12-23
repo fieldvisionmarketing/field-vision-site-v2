@@ -41,6 +41,3 @@ Hogwarts Legacy drew backlash in 2023 because of Rowling's views. Hampian told F
 
 
 Hampian built and led Amazon's first audience development strategy across Prime Video, Amazon Music, Audible and Twitch. Before that he built Twitch's first integrated marketing department. Read more in the [Amazon audience development case study](/case-studies/amazon-audience-development/) and the [Twitch case study](/case-studies/twitch/), or see how Field Vision works with [entertainment companies](/industries/entertainment/).
-
-
-Read the full article on [Forbes](https://www.forbes.com/sites/tonifitzgerald/2026/12/23/will-jk-rowlings-controversies-sink-harry-potter-experts-say-no/).
