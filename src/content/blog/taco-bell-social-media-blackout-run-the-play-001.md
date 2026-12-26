@@ -37,7 +37,7 @@ The Taco Bell blackout is a masterclass in three principles: attention is a zero
 - Why the best viral campaigns aren't accidents; they're systems
 - How to sell bold creative ideas to risk-averse leadership
 
-Listen to the full episode above, or find Run The Play on YouTube.
+For more from the series, read [the strategy behind the PS5 launch](/blog/run-the-play-episode-002/).
 
 ## About Run The Play
 

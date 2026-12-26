@@ -39,7 +39,7 @@ One of the most striking moments in this conversation is Adriene's take on vulne
 - Why sharing your losses publicly can be a more powerful growth strategy than only showing wins
 - What makes building in sports and entertainment fundamentally different from other industries
 
-Listen to the full episode above, or find Run The Play on [YouTube](https://www.youtube.com/@fieldvisiongroup).
+For more from the series, read [Christina Lang's lessons on fixing a broken go-to-market process](/blog/fix-your-gtm-process-christina-lang/).
 
 ## About Run The Play
 
