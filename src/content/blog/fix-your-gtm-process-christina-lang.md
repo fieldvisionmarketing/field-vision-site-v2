@@ -50,7 +50,7 @@ Perhaps the most powerful concept in this episode is Christina's philosophy of "
 - The "micro changes" philosophy for transforming processes without triggering resistance
 - Who actually needs to be in the room, and who just needs visibility
 
-Listen to the full episode above, or find Run The Play on [YouTube](https://www.youtube.com/@fieldvisiongroup).
+For more from the series, read [how Adriene Bueno built a networking platform for sports and entertainment](/blog/arena-networking-platform-sports-entertainment-industry/).
 
 ## About Run The Play
 

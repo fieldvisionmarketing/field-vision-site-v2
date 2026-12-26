@@ -16,7 +16,7 @@ In this episode of Run The Play, Field Vision sits down with Shachar Aylon to br
 
 Shachar's transition mirrors trends we're seeing across the industry. The [compound growth system](/guides/compound-growth-system/) that builds sustainable agencies relies on understanding both the creative and business sides. Shachar shares the hard lessons from the [Maestro case study](/case-studies/maestro/) and how that experience shaped his approach to building his own shop.
 
-Watch the full episode above, or find Run The Play on YouTube. Looking for more on building sustainable businesses and creative excellence? Check out the [previous episode in our series](/blog/run-the-play-episode-002/).
+Looking for more on building sustainable businesses and creative excellence? Check out the [previous episode in our series](/blog/run-the-play-episode-002/).
 
 ## About Run The Play
 

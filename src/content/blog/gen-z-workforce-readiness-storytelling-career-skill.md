@@ -46,7 +46,7 @@ Marta and Cam also challenge the employer side of the equation. If companies exp
 - What companies can do to close the employer branding and workforce readiness gap
 - How career coaches, talent leaders, and hiring managers can better serve Gen Z candidates
 
-Listen to the full episode above, or find Run The Play on YouTube.
+For more from the series, read [how Shachar Aylon started a creative agency from scratch](/blog/run-the-play-episode-003/).
 
 ## About Run The Play
 

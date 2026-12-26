@@ -37,7 +37,7 @@ One of the most underrated elements of the PS5 launch was the brand partnership 
 - How to build a go-to-market strategy when your entire playbook gets disrupted
 - Why the PS5 remains the gold standard for entertainment product launches
 
-Listen to the full episode above, or find Run The Play on YouTube. For more on launch strategy and creative problem-solving under pressure, see the [next episode in our series](/blog/run-the-play-episode-003/).
+For more on launch strategy and creative problem-solving under pressure, see the [next episode in our series](/blog/run-the-play-episode-003/).
 
 ## About Run The Play
 
