@@ -8,10 +8,6 @@ author: "David Hampian"
 tags: ["arena", "networking", "sports business", "entrepreneurship", "startup", "podcast", "run the play"]
 ---
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;margin-bottom:2rem;">
-  <iframe src="https://www.youtube.com/embed/BVf8DzESATY" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen></iframe>
-</div>
-
 Adriene Bueno got 1,000 Arena signups in 7 days, but the real story started 8 years earlier.
 
 Before the waitlist blew up, before the platform existed, before there was even a name for it, there was a kid from a low-income Bay Area household who didn't have a single connection in the sports industry. No degree in sports management. No family in the business. Just conviction that the industry's networking problem was real, because she'd lived it.
