@@ -8,10 +8,6 @@ author: "David Hampian"
 tags: ["go-to-market", "GTM", "cross-functional", "marketing leadership", "podcast", "run the play", "twitch", "meta", "mozilla"]
 ---
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;margin-bottom:2rem;">
-  <iframe src="https://www.youtube.com/embed/IktvfqXxeeg" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen></iframe>
-</div>
-
 Your marketing teams aren't aligned, and it's killing your launches.
 
 That's the uncomfortable truth Christina Lang has seen play out at every scale, from 20-person startups to 5,000-person enterprises. In this episode of Run The Play, Christina, former VP of Global Marketing at Mozilla, with senior marketing leadership roles at Twitch and Meta, breaks down the exact go-to-market process she used to fix cross-functional chaos at some of the biggest platforms in tech. This conversation is essential for anyone building or fixing a [go-to-market strategy](/services/go-to-market/).
