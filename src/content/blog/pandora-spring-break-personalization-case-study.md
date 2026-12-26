@@ -8,10 +8,6 @@ author: "David Hampian"
 tags: ["Pandora", "personalization", "growth marketing", "reactivation", "case study", "nostalgia marketing"]
 ---
 
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;margin-bottom:2rem;">
-  <iframe src="https://www.youtube.com/embed/o4TJnZSjDtk" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allowfullscreen></iframe>
-  </div>
-
   Every January, the same thing happened at Pandora. The holiday surge would evaporate, engagement would crater, and leadership would walk into the room with the same playbook: give them a discount, offer a free month of ad-free listening, throw money at the problem.
 
   Those aren't bad ideas. Discounts and price promotions can work. But they cost money we didn't have. And worse, they tend to bring people back for a moment before they disappear again. You're renting attention instead of earning it.
