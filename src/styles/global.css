@@ -2353,7 +2353,7 @@ a.vertical-tile--link:hover { transform: translate(-2px, -2px); box-shadow: 8px 
   grid-template-rows: auto 1fr;
   border: 4px solid var(--ink);
   box-shadow: 8px 8px 0 var(--ink);
-  background: var(--paper);
+  background: var(--ink); /* same as the border, so sub-pixel gaps never show as a white line */
 }
 .cslp-slide-bar {
   grid-column: 1 / -1;
@@ -2417,6 +2417,7 @@ a.vertical-tile--link:hover { transform: translate(-2px, -2px); box-shadow: 8px 
 .cslp-loop-toggle:hover { transform: translate(-2px, -2px); box-shadow: 4px 4px 0 var(--ink); }
 .cslp-slide-body {
   padding: 24px;
+  background: var(--paper);
   border-left: 4px solid var(--ink);
   display: flex;
   flex-direction: column;
