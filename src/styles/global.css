@@ -2452,8 +2452,9 @@ a.vertical-tile--link:hover { transform: translate(-2px, -2px); box-shadow: 8px 
   margin: 0 -24px -24px;
   padding: 14px 24px;
   border-top: 4px solid var(--ink);
+  background: var(--green-lt);
   font-family: 'Archivo', sans-serif;
-  font-size: 0.7rem;
+  font-size: 0.8rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.04em;
@@ -2639,6 +2640,7 @@ a.vertical-tile--link:hover { transform: translate(-2px, -2px); box-shadow: 8px 
   color: var(--muted);
 }
 .cslp-card-footer {
+  background: var(--green-lt);
   padding: 14px 24px;
   border-top: 4px solid var(--ink);
   display: flex;
@@ -2662,15 +2664,12 @@ a.vertical-tile--link:hover { transform: translate(-2px, -2px); box-shadow: 8px 
 }
 .cslp-card-link {
   font-family: 'Archivo', sans-serif;
-  font-size: 0.7rem;
+  font-size: 0.8rem;
   font-weight: 700;
   text-transform: uppercase;
   color: var(--ink);
   letter-spacing: 0.04em;
   transition: color 0.2s;
-}
-.cslp-card:hover .cslp-card-link {
-  color: var(--green-dk);
 }
 
 /* ── CTA (offwhite bookend per R9) ── */
@@ -2723,6 +2722,8 @@ a.vertical-tile--link:hover { transform: translate(-2px, -2px); box-shadow: 8px 
   .cslp-slide-link { margin: 0 -16px -16px; padding: 14px 16px; }
   .cslp-play { left: 12px; bottom: 12px; min-height: 44px; padding: 6px 14px; }
   .cslp-loop-toggle { right: 12px; bottom: 12px; }
+  .cslp-carousel-nav { gap: 12px; }
+  .cslp-dot { width: 26px; }
   .cslp-finder { padding: 40px 0 24px; }
   .cslp-finder h2, .cslp-search { margin-left: 20px; margin-right: 26px; }
   .cslp-search input { height: 56px; font-size: 16px; padding: 0 14px; }
