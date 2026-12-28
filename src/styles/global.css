@@ -2652,7 +2652,6 @@ a.vertical-tile--link:hover { transform: translate(-2px, -2px); box-shadow: 8px 
   color: var(--muted);
 }
 .cslp-card-footer {
-  background: var(--green-lt);
   padding: 14px 24px;
   border-top: 4px solid var(--ink);
   display: flex;
@@ -2676,12 +2675,15 @@ a.vertical-tile--link:hover { transform: translate(-2px, -2px); box-shadow: 8px 
 }
 .cslp-card-link {
   font-family: 'Archivo', sans-serif;
-  font-size: 0.8rem;
+  font-size: 0.7rem;
   font-weight: 700;
   text-transform: uppercase;
   color: var(--ink);
   letter-spacing: 0.04em;
   transition: color 0.2s;
+}
+.cslp-card:hover .cslp-card-link {
+  color: var(--green-dk);
 }
 
 /* ── CTA (offwhite bookend per R9) ── */
