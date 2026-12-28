@@ -2306,54 +2306,286 @@ a.vertical-tile--link:hover { transform: translate(-2px, -2px); box-shadow: 8px 
    Rules: R1-R19 Memphis Brutalist
    ══════════════════════════════════════════════════════════════ */
 
-/* ── HERO (cream bookend per R9) ── */
+/* ── HERO + FEATURED CAROUSEL (cream bookend per R9) ── */
 .cslp-hero {
-  padding: 88px 24px 20px;
+  padding: 100px 48px 56px;
   background: var(--offwhite);
-  text-align: center;
 }
 .cslp-hero-inner {
-  max-width: 700px;
-  margin: 0 auto;
+  max-width: 1200px;
+  margin: 0 auto 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px 40px;
 }
 .cslp-hero h1 {
-  font-family: 'Anton', sans-serif;
-  font-size: clamp(2.8rem, 6vw, 4.2rem);
-  text-transform: uppercase;
+  font-size: clamp(2.6rem, 5vw, 3.8rem);
   line-height: 1;
-  color: var(--ink);
-  margin: 12px 0 0;
-}
-.cslp-hero-divider {
-  width: 60px;
-  height: 4px;
-  background: var(--ink);
-  margin: 20px auto;
+  flex-shrink: 0;
 }
 .cslp-hero-sub {
-  font-family: 'Satoshi', sans-serif;
+  font-weight: 450;
+  color: var(--muted);
+  max-width: 520px;
+}
+.cslp-carousel { max-width: 1200px; margin: 0 auto; }
+/* Native scroll-snap, so swiping works on touch and without JS.
+   The right/bottom padding leaves room for the 8px card shadow. */
+.cslp-track {
+  position: relative;
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  padding: 4px 12px 12px 4px;
+  scroll-padding-left: 4px;
+  margin-left: -4px;
+}
+.cslp-track::-webkit-scrollbar { display: none; }
+.cslp-slide {
+  position: relative;
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+  display: grid;
+  grid-template-columns: 1.45fr 1fr;
+  grid-template-rows: auto 1fr;
+  border: 4px solid var(--ink);
+  box-shadow: 8px 8px 0 var(--ink);
+  background: var(--paper);
+}
+.cslp-slide-bar {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  background: var(--ink);
+  padding: 14px 24px;
+  font-family: 'Archivo', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--green-lt);
+  transition: background 0.2s, color 0.2s;
+}
+.cslp-slide-count { color: var(--offwhite); white-space: nowrap; transition: color 0.2s; }
+.cslp-slide:has(h2 a:hover) .cslp-slide-bar,
+.cslp-slide:has(h2 a:hover) .cslp-slide-count { color: var(--ink); }
+.cslp-slide:has(h2 a:hover) .cslp-slide-bar { background: var(--green-lt); }
+.cslp-slide-media {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: var(--ink);
+  overflow: hidden;
+}
+.cslp-slide-media img,
+.cslp-slide-media video,
+.cslp-slide-media iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border: 0;
+}
+/* Trims the thin black bars baked into letterboxed clips. */
+.cslp-slide-media video { transform: scale(1.07); }
+/* Media controls sit above the full-card link. */
+.cslp-slide-media iframe { z-index: 3; }
+.cslp-play,
+.cslp-loop-toggle {
+  position: absolute;
+  z-index: 2;
+  left: 16px;
+  bottom: 16px;
+  min-height: 48px;
+  padding: 8px 18px;
+  background: var(--green-lt);
+  color: var(--ink);
+  border: 4px solid var(--ink);
+  font-family: 'Anton', sans-serif;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.cslp-loop-toggle { min-width: 48px; padding: 0; left: auto; right: 16px; }
+.cslp-play:hover,
+.cslp-loop-toggle:hover { transform: translate(-2px, -2px); box-shadow: 4px 4px 0 var(--ink); }
+.cslp-slide-body {
+  padding: 24px;
+  border-left: 4px solid var(--ink);
+  display: flex;
+  flex-direction: column;
+}
+.cslp-slide-body h2 {
+  font-size: clamp(1.35rem, 2vw, 1.75rem);
+  line-height: 1.12;
+  margin-bottom: 10px;
+}
+.cslp-slide-body h2 a::after { content: ''; position: absolute; inset: 0; z-index: 1; }
+.cslp-slide-body p {
   font-size: 0.95rem;
   font-weight: 450;
   line-height: 1.5;
   color: var(--muted);
-  max-width: 820px;
-  margin: 0 auto;
 }
+.cslp-slide-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin: auto 0 16px;
+  padding-top: 16px;
+}
+.cslp-slide-stats > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; }
+.cslp-slide-stats dd {
+  font-family: 'Anton', sans-serif;
+  font-size: clamp(1.6rem, 2.6vw, 2.3rem);
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+.cslp-slide-stats dt { font-size: 0.82rem; font-weight: 500; line-height: 1.3; color: var(--muted); }
+.cslp-slide-link {
+  margin: 0 -24px -24px;
+  padding: 14px 24px;
+  border-top: 4px solid var(--ink);
+  font-family: 'Archivo', sans-serif;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.cslp-carousel-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 16px;
+}
+.cslp-arrow {
+  width: 52px;
+  height: 52px;
+  background: var(--green-lt);
+  color: var(--ink);
+  border: 4px solid var(--ink);
+  box-shadow: 6px 6px 0 var(--ink);
+  font-family: 'Archivo', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.cslp-arrow:hover { transform: translate(-2px, -2px); box-shadow: 8px 8px 0 var(--ink); }
+.cslp-dots { display: flex; }
+.cslp-dot { width: 32px; height: 44px; padding: 0; background: none; border: 0; cursor: pointer; }
+.cslp-dot::before {
+  content: '';
+  display: block;
+  width: 16px;
+  height: 16px;
+  margin: 0 auto;
+  border: 4px solid var(--ink);
+  transition: background 0.15s;
+}
+.cslp-dot:hover::before,
+.cslp-dot[aria-current]::before { background: var(--ink); }
+
+/* ── PICKER (warm-gray bg) ── */
+.cslp-finder { background: var(--warm-gray); padding: 48px 48px 40px; }
+.cslp-finder-inner { max-width: 1200px; margin: 0 auto; }
+.cslp-finder h2,
+.cslp-list-head h2 { font-size: clamp(1.8rem, 3.4vw, 2.6rem); }
+.cslp-search { margin: 20px 0 24px; }
+.cslp-search input {
+  width: 100%;
+  height: 60px;
+  padding: 0 20px;
+  background: var(--paper);
+  color: var(--ink);
+  border: 4px solid var(--ink);
+  border-radius: 0;
+  box-shadow: 6px 6px 0 var(--ink);
+  font-family: 'Satoshi', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  -webkit-appearance: none;
+  appearance: none;
+}
+.cslp-search input::placeholder { color: var(--muted); opacity: 1; }
+.cslp-filter { display: flex; align-items: baseline; gap: 16px; margin-top: 16px; }
+.cslp-filter-label { flex: 0 0 84px; font-weight: 700; }
+.cslp-filter-row { display: flex; flex-wrap: wrap; gap: 10px; min-width: 0; }
+.cslp-chip {
+  flex-shrink: 0;
+  min-height: 44px;
+  padding: 4px 14px;
+  background: var(--paper);
+  color: var(--ink);
+  border: 4px solid var(--ink);
+  font-family: 'Archivo', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+.cslp-chip[aria-pressed='true'] { background: var(--ink); color: var(--offwhite); }
+@media (hover: hover) {
+  .cslp-chip:hover { background: var(--ink); color: var(--green-lt); }
+}
+.cslp-vh {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip-path: inset(50%); white-space: nowrap;
+}
+:is(.cslp-track, .cslp-slide-body h2 a, .cslp-play, .cslp-loop-toggle, .cslp-arrow, .cslp-dot, .cslp-search input, .cslp-chip, .cslp-clear):focus-visible {
+  outline: 4px solid var(--green-dk);
+  outline-offset: 2px;
+}
+.cslp-hero [hidden], .cslp-finder [hidden], .cslp-cards [hidden] { display: none; }
 
 /* ── CARD GRID (white bg) ── */
 .cslp-cards {
   background: var(--paper);
-  padding: 24px 48px 40px;
+  padding: 40px 48px 56px;
+  scroll-margin-top: 72px;
 }
+.cslp-list-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 44px;
+  margin-bottom: 24px;
+}
+.cslp-clear {
+  min-height: 44px;
+  background: none;
+  border: 0;
+  color: var(--ink);
+  font-family: 'Archivo', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  cursor: pointer;
+}
+.cslp-clear:hover { color: var(--green-dk); }
+.cslp-empty p { max-width: 560px; margin-bottom: 24px; font-size: 1.05rem; color: var(--muted); }
 .cslp-cards-inner {
   max-width: 1200px;
   margin: 0 auto;
 }
 .cslp-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(6, 1fr);
   gap: 24px;
 }
+/* Last-row spans are set by the page script (R18). */
+.cslp-card { grid-column: span 2; }
+.cslp-card.cslp-half { grid-column: span 3; }
+.cslp-card.cslp-full { grid-column: 1 / -1; }
 /* Dark-header clickable cards (R3, R12, R13) */
 .cslp-card {
   display: flex;
@@ -2467,8 +2699,39 @@ a.vertical-tile--link:hover { transform: translate(-2px, -2px); box-shadow: 8px 
 }
 
 /* ── LANDING RESPONSIVE ── */
+@media (max-width: 1024px) {
+  .cslp-hero { padding: 96px 32px 48px; }
+  .cslp-finder { padding: 48px 32px 40px; }
+  .cslp-cards { padding: 40px 32px 56px; }
+  .cslp-slide { grid-template-columns: 1fr; grid-template-rows: auto auto 1fr; }
+  .cslp-slide-body { border-left: 0; border-top: 4px solid var(--ink); }
+  .cslp-grid { grid-template-columns: 1fr 1fr; }
+  .cslp-card, .cslp-card.cslp-half { grid-column: auto; }
+  .cslp-card.cslp-odd { grid-column: 1 / -1; }
+}
 @media (max-width: 768px) {
-  .cslp-hero { padding: 100px 20px 16px; }
+  .cslp-hero { padding: 92px 0 32px; }
+  .cslp-hero-inner { flex-direction: column; align-items: flex-start; padding: 0 20px; margin-bottom: 16px; }
+  .cslp-hero h1 { font-size: 2.4rem; }
+  .cslp-hero-sub { font-size: 0.95rem; }
+  /* Full-bleed track with a peek of the next slide as the swipe cue. */
+  .cslp-track { gap: 20px; margin: 0; padding: 0 20px 12px; scroll-padding-left: 20px; }
+  .cslp-slide { flex-basis: calc(100% - 24px); box-shadow: 6px 6px 0 var(--ink); }
+  .cslp-slide-bar { padding: 12px 16px; font-size: 0.72rem; }
+  .cslp-slide-body { padding: 16px; }
+  .cslp-slide-body p { font-size: 0.9rem; }
+  .cslp-slide-link { margin: 0 -16px -16px; padding: 14px 16px; }
+  .cslp-play { left: 12px; bottom: 12px; min-height: 44px; padding: 6px 14px; }
+  .cslp-loop-toggle { right: 12px; bottom: 12px; }
+  .cslp-finder { padding: 40px 0 24px; }
+  .cslp-finder h2, .cslp-search { margin-left: 20px; margin-right: 26px; }
+  .cslp-search input { height: 56px; font-size: 16px; padding: 0 14px; }
+  /* Each filter group is one swipeable row, so results stay close by. */
+  .cslp-filter { display: block; }
+  .cslp-filter-label { display: block; margin: 0 20px 8px; }
+  .cslp-filter-row { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: 4px 20px; scroll-padding: 0 20px; }
+  .cslp-filter-row::-webkit-scrollbar { display: none; }
+  .cslp-cards { padding: 32px 20px 48px; }
   .cslp-grid { grid-template-columns: 1fr; }
   .cslp-card-footer { flex-direction: column; gap: 10px; align-items: flex-start; }
 }

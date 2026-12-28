@@ -2,113 +2,22 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Header from '@/components/Header.astro';
 import Footer from '@/components/Footer.astro';
+import { cases, featured, industries, skills } from '@/data/case-studies';
 
-const cases = [
-  {
-    slug: "creator-platform-win-back",
-    company: "Creator Platform",
-    title: "Content Over Cash: A Win-Back Engine for a Creator Platform",
-    desc: "A controlled test proved content beats cash credits for winning back lapsed customers, reactivating 21% at zero incentive cost.",
-    tags: ["Lifecycle & Retention", "Experimentation"],
-    icon: "🔁",
-  },
-  {
-    slug: "montreality",
-    company: "MONTREALITY",
-    title: "A Business and Sponsorship Strategy for MONTREALITY",
-    desc: "We turned a 15-year creator-led music media brand into a sponsorship business, landing its first six-figure partnership, with Adobe.",
-    tags: ["Brand Strategy", "Partnerships"],
-    icon: "🎤",
-  },
-  {
-    slug: "arena-talent",
-    company: "Arena Talent",
-    title: "Building the Subscription Growth Engine at Arena Talent",
-    desc: "We turned a beloved beta community into a self-sustaining subscription business, growing active subscriptions ~4x in 90 days with a conversion playbook, annual-first pricing, content framework, and referral program.",
-    tags: ["Growth", "Subscription"],
-    icon: "🎬",
-  },
-  {
-    slug: "streamu",
-    company: "StreamU",
-    title: "A National Launch Playbook for StreamU at the Final Four",
-    desc: "We built the content and go-to-market plan that launched an athlete-led livestreaming startup nationally at the March Madness Final Four.",
-    tags: ["Go-to-Market", "Sports & Creator"],
-    icon: "🏀",
-  },
-  {
-    slug: "amazon-audience-development",
-    company: "Amazon",
-    title: "Audience Development at Amazon",
-    desc: "Built and scaled audience development strategies across Amazon's entertainment portfolio, driving growth and acquisition at a global scale.",
-    tags: ["Growth & Acquisition", "Global"],
-    icon: "🎯"
-  },
-  {
-    slug: "twitch-sells-out",
-    company: "Amazon / Twitch",
-    title: "Pioneering Creator Commerce: Twitch Sells Out",
-    desc: "Four years before TikTok Shop, we created live creator commerce, a 36-hour QVC-style livestream that drove \$24M in incremental Prime Day revenue and 89K Prime sign-ups.",
-    tags: ["Live Commerce", "Creator Marketing"],
-    icon: "🛒"
-  },
-  {
-    slug: "maestro",
-    company: "Amazon Music",
-    title: "Launching Maestro, Amazon Entertainment's First Consumer-Facing AI Product",
-    desc: "Led the go-to-market strategy for Amazon Music's first AI-powered playlist generator, positioning the brand as the category innovator.",
-    tags: ["Product Launch", "AI"],
-    icon: "🤖"
-  },
-  {
-    slug: "twitch",
-    company: "Twitch",
-    title: "Expanding Twitch Beyond Gaming into Sports & Music",
-    desc: "Led the strategic expansion that took Twitch from a gaming-only platform into sports and music, unlocking new audiences and content verticals.",
-    tags: ["Platform Expansion", "Sports & Music"],
-    icon: "🚀"
-  },
-  {
-    slug: "thursday-night-football",
-    company: "Amazon / Twitch",
-    title: "Inventing Creator-Led Sports Broadcasting with Thursday Night Football",
-    desc: "Pioneered the creator-led broadcast model for Thursday Night Football, merging live sports with interactive streaming culture.",
-    tags: ["Creator Marketing", "Sports"],
-    icon: "🏈"
-  },
-  {
-    slug: "pandora",
-    company: "Pandora",
-    title: "Growing Pandora to Over 80 Million Monthly Active Users",
-    desc: "Led growth and lifecycle marketing that scaled Pandora's user base by 60%, building the full-funnel engine from acquisition through retention.",
-    tags: ["Growth & Lifecycle", "Global"],
-    icon: "📈"
-  },
-  {
-    slug: "hard-rock-bet",
-    company: "Hard Rock Digital",
-    title: "Launching Hard Rock Bet Across Six States",
-    desc: "Orchestrated the multi-state brand launch and growth strategy for Hard Rock's digital sports betting platform across six regulated markets.",
-    tags: ["Brand Launch", "Multi-State"],
-    icon: "🎰"
-  },
-  {
-    slug: "amazon-music-live",
-    company: "Amazon Music",
-    title: "Architecting Amazon Music's Livestream Strategy",
-    desc: "Designed and launched the livestream programming strategy that transformed Amazon Music from an audio platform into a live entertainment destination.",
-    tags: ["Growth Strategy", "Live Programming"],
-    icon: "🎬"
-  },
-  {
-    slug: "pandora-ticketfly",
-    company: "Pandora / Ticketfly",
-    title: "Connecting Listeners to Live Music at Pandora & Ticketfly",
-    desc: "Drove the audience development strategy that connected Pandora's streaming listeners to live music experiences through the Ticketfly integration.",
-    tags: ["Audience Development", "Partnerships"],
-    icon: "🎵"
-  }
+const slides = featured.map(f => {
+  const study = cases.find(c => c.slug === f.slug);
+  if (!study) throw new Error(`Featured case study "${f.slug}" is not in the cases list (src/data/case-studies.ts)`);
+  return { ...study, ...f };
+});
+
+// Only offer a filter that has at least one case study behind it.
+const groups = [
+  { key: 'industry', label: 'Industry', options: Object.entries(industries).filter(([id]) => cases.some(c => (c.industries as string[]).includes(id))) },
+  { key: 'skill', label: 'Expertise', options: Object.entries(skills).filter(([id]) => cases.some(c => (c.skills as string[]).includes(id))) },
 ];
+
+const searchText = (c: typeof cases[number]) =>
+  [c.company, c.title, c.desc, c.keywords, ...c.industries.map(i => industries[i]), ...c.skills.map(s => skills[s])].join(' ').toLowerCase();
 ---
 
 <BaseLayout
@@ -117,22 +26,101 @@ const cases = [
 >
   <Header slot="header" />
 
-  <!-- ═══ HERO (cream bookend per R9) ═══ -->
+  <!-- ═══ HERO + FEATURED CAROUSEL (cream bookend per R9) ═══ -->
   <section class="cslp-hero">
     <div class="cslp-hero-inner">
-      <span class="eyebrow">Case Studies</span>
       <h1>Our <span class="hl-green">Work</span></h1>
-      <div class="cslp-hero-divider"></div>
-      <p class="cslp-hero-sub">Real results from real engagements. Explore how we've driven growth, launched products, and built audiences for some of the biggest names in entertainment, streaming, and sports.</p>
+      <p class="cslp-hero-sub">Real results from real engagements with some of the biggest names in entertainment, streaming, and sports.</p>
+    </div>
+
+    <div class="cslp-carousel" id="cslpCarousel" role="region" aria-roledescription="carousel" aria-label="Featured case studies">
+      <div class="cslp-track" tabindex="0" aria-label="Featured case studies, scroll sideways for more">
+        {slides.map((s, i) => (
+          <article class="cslp-slide" role="group" aria-roledescription="slide" aria-label={`${i + 1} of ${slides.length}: ${s.company}`}>
+            <div class="cslp-slide-bar">
+              <span>{s.icon} {s.company}</span>
+              <span class="cslp-slide-count">{i + 1} / {slides.length}</span>
+            </div>
+            <div class="cslp-slide-media">
+              {s.loop ? (
+                <>
+                  <video src={`${s.loop}#t=2`} poster={s.image} muted loop playsinline preload="none" aria-hidden="true"></video>
+                  <button type="button" class="cslp-loop-toggle" aria-label="Pause video" hidden>❚❚</button>
+                </>
+              ) : (
+                <img src={s.image} alt={s.imageAlt ?? ''} style={s.imagePosition && `object-position:${s.imagePosition}`} width="1052" height="592" loading={i === 0 ? 'eager' : 'lazy'} decoding="async" />
+              )}
+              {s.youtube && (
+                <button type="button" class="cslp-play" data-youtube={s.youtube} data-title={s.title}>
+                  <span aria-hidden="true">▶</span> Watch the video
+                </button>
+              )}
+            </div>
+            <div class="cslp-slide-body">
+              <h2><a href={`/case-studies/${s.slug}/`}>{s.title}</a></h2>
+              <p>{s.desc}</p>
+              <dl class="cslp-slide-stats">
+                {s.stats.map(st => (
+                  <div>
+                    <dt>{st.label}</dt>
+                    <dd>{st.num}</dd>
+                  </div>
+                ))}
+              </dl>
+              <span class="cslp-slide-link" aria-hidden="true">View Case Study →</span>
+            </div>
+          </article>
+        ))}
+      </div>
+      <div class="cslp-carousel-nav" hidden>
+        <button type="button" class="cslp-arrow" data-dir="-1" aria-label="Previous case study">←</button>
+        <div class="cslp-dots">
+          {slides.map((s, i) => (
+            <button type="button" class="cslp-dot" aria-label={`Show ${s.company}: ${s.title}`} aria-current={i === 0 ? 'true' : undefined}></button>
+          ))}
+        </div>
+        <button type="button" class="cslp-arrow" data-dir="1" aria-label="Next case study">→</button>
+      </div>
     </div>
   </section>
 
-  <!-- ═══ CASE STUDY CARDS (white bg) ═══ -->
-  <section class="cslp-cards section">
+  <!-- ═══ PICKER (warm-gray bg) ═══ -->
+  <section class="cslp-finder" id="find">
+    <form class="cslp-finder-inner" id="cslpFinder" role="search" hidden>
+      <h2>Find Work <span class="hl-cream">Like Yours</span></h2>
+      <div class="cslp-search">
+        <label class="cslp-vh" for="cslpSearch">Search case studies</label>
+        <input id="cslpSearch" type="search" placeholder="Try NFL, subscriptions, or creators" autocomplete="off" enterkeyhint="search" />
+      </div>
+      {groups.map(g => (
+        <div class="cslp-filter" role="group" aria-labelledby={`cslp-${g.key}`}>
+          <span class="cslp-filter-label" id={`cslp-${g.key}`}>{g.label}</span>
+          <div class="cslp-filter-row">
+            {g.options.map(([id, label]) => (
+              <button type="button" class="cslp-chip" data-group={g.key} data-value={id} aria-pressed="false">{label}</button>
+            ))}
+          </div>
+        </div>
+      ))}
+    </form>
+  </section>
+
+  <!-- ═══ FULL LIBRARY (white bg) ═══ -->
+  <section class="cslp-cards section" id="all">
     <div class="cslp-cards-inner">
-      <div class="cslp-grid">
+      <div class="cslp-list-head">
+        <h2 id="cslpCount" aria-live="polite">All Case Studies</h2>
+        <button type="button" class="cslp-clear" id="cslpClear" hidden>Clear filters</button>
+      </div>
+      <div class="cslp-grid" id="cslpGrid">
         {cases.map(c => (
-          <a href={`/case-studies/${c.slug}/`} class="cslp-card">
+          <a
+            href={`/case-studies/${c.slug}/`}
+            class="cslp-card"
+            data-industry={c.industries.join(' ')}
+            data-skill={c.skills.join(' ')}
+            data-search={searchText(c)}
+          >
             <div class="cslp-card-header">
               <span>{c.icon} {c.company}</span>
             </div>
@@ -145,6 +133,10 @@ const cases = [
             </div>
           </a>
         ))}
+      </div>
+      <div class="cslp-empty" id="cslpEmpty" hidden>
+        <p>No case studies match that search yet. Clear the filters to see everything, or tell us what you're working on.</p>
+        <a href="/contact/" class="btn-brutal">Book a Call <span>→</span></a>
       </div>
     </div>
   </section>
@@ -160,3 +152,161 @@ const cases = [
 
   <Footer slot="footer" />
 </BaseLayout>
+
+<script>
+  // ── Carousel ──
+  const carousel = document.getElementById('cslpCarousel');
+  if (carousel) {
+    const track = carousel.querySelector<HTMLElement>('.cslp-track')!;
+    const slides = [...track.querySelectorAll<HTMLElement>('.cslp-slide')];
+    const dots = [...carousel.querySelectorAll<HTMLButtonElement>('.cslp-dot')];
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    let current = 0;
+
+    carousel.querySelector<HTMLElement>('.cslp-carousel-nav')!.hidden = slides.length < 2;
+
+    const offset = (i: number) => slides[i].offsetLeft - slides[0].offsetLeft;
+    const goTo = (i: number) => {
+      const next = (i + slides.length) % slides.length;
+      track.scrollTo({ left: offset(next), behavior: reduceMotion.matches ? 'auto' : 'smooth' });
+    };
+
+    const setCurrent = (i: number) => {
+      if (i === current) return;
+      // Stop a YouTube video that was playing on the slide being left.
+      slides[current].querySelector('iframe')?.remove();
+      current = i;
+      dots.forEach((d, n) => n === i ? d.setAttribute('aria-current', 'true') : d.removeAttribute('aria-current'));
+    };
+
+    track.addEventListener('scroll', () => {
+      const atEnd = track.scrollLeft >= track.scrollWidth - track.clientWidth - 2;
+      let nearest = 0;
+      slides.forEach((_, i) => {
+        if (Math.abs(offset(i) - track.scrollLeft) < Math.abs(offset(nearest) - track.scrollLeft)) nearest = i;
+      });
+      setCurrent(atEnd ? slides.length - 1 : nearest);
+    }, { passive: true });
+
+    carousel.querySelectorAll<HTMLButtonElement>('.cslp-arrow').forEach(b =>
+      b.addEventListener('click', () => goTo(current + Number(b.dataset.dir))));
+    dots.forEach((d, i) => d.addEventListener('click', () => goTo(i)));
+    track.addEventListener('keydown', e => {
+      if (e.target !== track || (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft')) return;
+      e.preventDefault();
+      goTo(current + (e.key === 'ArrowRight' ? 1 : -1));
+    });
+
+    // YouTube loads only after a click, so nothing is fetched from it up front.
+    carousel.querySelectorAll<HTMLButtonElement>('.cslp-play').forEach(b =>
+      b.addEventListener('click', () => {
+        const frame = document.createElement('iframe');
+        frame.src = `https://www.youtube-nocookie.com/embed/${b.dataset.youtube}?rel=0&autoplay=1&playsinline=1`;
+        frame.title = b.dataset.title ?? 'Video';
+        frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+        frame.referrerPolicy = 'strict-origin-when-cross-origin';
+        frame.allowFullscreen = true;
+        b.parentElement!.append(frame);
+        frame.focus();
+      }));
+
+    // Silent loops play only while their slide is on screen.
+    carousel.querySelectorAll<HTMLVideoElement>('.cslp-slide-media video').forEach(video => {
+      const toggle = video.parentElement!.querySelector<HTMLButtonElement>('.cslp-loop-toggle')!;
+      let paused = reduceMotion.matches;
+      const paint = () => {
+        toggle.textContent = video.paused ? '▶' : '❚❚';
+        toggle.setAttribute('aria-label', video.paused ? 'Play video' : 'Pause video');
+      };
+      toggle.hidden = false;
+      paint();
+      video.addEventListener('play', paint);
+      video.addEventListener('pause', paint);
+      toggle.addEventListener('click', () => {
+        paused = !video.paused;
+        paused ? video.pause() : video.play().catch(() => {});
+      });
+      new IntersectionObserver(entries => {
+        if (entries[entries.length - 1].isIntersecting) {
+          if (paused) video.preload = 'metadata';
+          else video.play().catch(() => {});
+        } else video.pause();
+      }, { threshold: 0.4 }).observe(video);
+    });
+  }
+
+  // ── Search + filters ──
+  const finder = document.getElementById('cslpFinder') as HTMLFormElement | null;
+  if (finder) {
+    const input = document.getElementById('cslpSearch') as HTMLInputElement;
+    const chips = [...finder.querySelectorAll<HTMLButtonElement>('.cslp-chip')];
+    const cards = [...document.querySelectorAll<HTMLElement>('#cslpGrid .cslp-card')];
+    const count = document.getElementById('cslpCount')!;
+    const clear = document.getElementById('cslpClear') as HTMLButtonElement;
+    const empty = document.getElementById('cslpEmpty')!;
+    finder.hidden = false;
+
+    const picked = (group: string) =>
+      chips.filter(c => c.dataset.group === group && c.getAttribute('aria-pressed') === 'true').map(c => c.dataset.value!);
+
+    // Any choice within a row matches; both rows and the search have to agree.
+    const matches = (card: HTMLElement, words: string[], industry: string[], skill: string[]) => {
+      const has = (values: string[], own = '') => !values.length || values.some(v => own.split(' ').includes(v));
+      return has(industry, card.dataset.industry) && has(skill, card.dataset.skill)
+        && words.every(w => ` ${card.dataset.search}`.replace(/[^a-z0-9$%+]+/g, ' ').includes(` ${w}`));
+    };
+
+    const apply = (save = true) => {
+      const words = input.value.toLowerCase().replace(/[^a-z0-9$%+]+/g, ' ').trim().split(' ').filter(Boolean)
+        .map(w => w.length > 3 ? w.replace(/s$/, '') : w); // "subscriptions" also finds "subscription"
+      const industry = picked('industry');
+      const skill = picked('skill');
+      const active = words.length + industry.length + skill.length > 0;
+      let shown = 0;
+      cards.forEach(card => {
+        card.hidden = !matches(card, words, industry, skill);
+        if (!card.hidden) shown++;
+      });
+      // R18: stretch the last row so it never leaves an orphan card.
+      const visible = cards.filter(c => !c.hidden);
+      cards.forEach(c => c.classList.remove('cslp-half', 'cslp-full', 'cslp-odd'));
+      if (shown === 1) visible[0].classList.add('cslp-full');
+      else if (shown % 3) visible.slice(shown % 3 === 1 ? -4 : -2).forEach(c => c.classList.add('cslp-half'));
+      if (shown % 2) visible[shown - 1].classList.add('cslp-odd');
+
+      const label = !active ? 'All Case Studies' : shown === 1 ? '1 Case Study' : `${shown} Case Studies`;
+      if (count.textContent !== label) count.textContent = label;
+      clear.hidden = !active;
+      empty.hidden = shown > 0;
+
+      if (!save) return;
+      const url = new URL(location.href);
+      const set = (key: string, value: string) => value ? url.searchParams.set(key, value) : url.searchParams.delete(key);
+      set('q', input.value.trim());
+      set('industry', industry.join(' '));
+      set('skill', skill.join(' '));
+      history.replaceState(null, '', url);
+    };
+
+    chips.forEach(c => c.addEventListener('click', () => {
+      c.setAttribute('aria-pressed', String(c.getAttribute('aria-pressed') !== 'true'));
+      apply();
+    }));
+    input.addEventListener('input', () => apply());
+    finder.addEventListener('submit', e => { e.preventDefault(); input.blur(); });
+    clear.addEventListener('click', () => {
+      input.value = '';
+      chips.forEach(c => c.setAttribute('aria-pressed', 'false'));
+      apply();
+      input.focus({ preventScroll: true });
+    });
+
+    // Filtered views can be shared: /case-studies/?industry=music
+    const params = new URLSearchParams(location.search);
+    input.value = params.get('q') ?? '';
+    chips.forEach(c => {
+      if ((params.get(c.dataset.group!) ?? '').split(' ').includes(c.dataset.value!)) c.setAttribute('aria-pressed', 'true');
+    });
+    apply(false);
+  }
+</script>
