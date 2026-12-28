@@ -2480,13 +2480,25 @@ a.vertical-tile--link:hover { transform: translate(-2px, -2px); box-shadow: 8px 
   transition: transform 0.15s, box-shadow 0.15s;
 }
 .cslp-arrow:hover { transform: translate(-2px, -2px); box-shadow: 8px 8px 0 var(--ink); }
+.cslp-auto {
+  width: 44px;
+  height: 44px;
+  margin-left: -8px;
+  background: none;
+  border: 0;
+  color: var(--ink);
+  font-size: 16px;
+  cursor: pointer;
+}
+.cslp-auto:hover { color: var(--green-dk); }
 .cslp-dots { display: flex; }
 .cslp-dot { width: 32px; height: 44px; padding: 0; background: none; border: 0; cursor: pointer; }
 .cslp-dot::before {
   content: '';
   display: block;
-  width: 16px;
-  height: 16px;
+  box-sizing: border-box;
+  width: 24px;
+  height: 24px;
   margin: 0 auto;
   border: 4px solid var(--ink);
   transition: background 0.15s;
@@ -2540,7 +2552,7 @@ a.vertical-tile--link:hover { transform: translate(-2px, -2px); box-shadow: 8px 
   position: absolute; width: 1px; height: 1px; overflow: hidden;
   clip-path: inset(50%); white-space: nowrap;
 }
-:is(.cslp-track, .cslp-slide-body h2 a, .cslp-play, .cslp-loop-toggle, .cslp-arrow, .cslp-dot, .cslp-search input, .cslp-chip, .cslp-clear):focus-visible {
+:is(.cslp-track, .cslp-slide-body h2 a, .cslp-play, .cslp-loop-toggle, .cslp-arrow, .cslp-auto, .cslp-dot, .cslp-search input, .cslp-chip, .cslp-clear):focus-visible {
   outline: 4px solid var(--green-dk);
   outline-offset: 2px;
 }
@@ -2722,8 +2734,10 @@ a.vertical-tile--link:hover { transform: translate(-2px, -2px); box-shadow: 8px 
   .cslp-slide-link { margin: 0 -16px -16px; padding: 14px 16px; }
   .cslp-play { left: 12px; bottom: 12px; min-height: 44px; padding: 6px 14px; }
   .cslp-loop-toggle { right: 12px; bottom: 12px; }
+  .cslp-slide-clone { margin-right: 24px; }
   .cslp-carousel-nav { gap: 12px; }
   .cslp-dot { width: 26px; }
+  .cslp-dot::before { width: 16px; height: 16px; }
   .cslp-finder { padding: 40px 0 24px; }
   .cslp-finder h2, .cslp-search { margin-left: 20px; margin-right: 26px; }
   .cslp-search input { height: 56px; font-size: 16px; padding: 0 14px; }
@@ -2735,6 +2749,9 @@ a.vertical-tile--link:hover { transform: translate(-2px, -2px); box-shadow: 8px 
   .cslp-cards { padding: 32px 20px 48px; }
   .cslp-grid { grid-template-columns: 1fr; }
   .cslp-card-footer { flex-direction: column; gap: 10px; align-items: flex-start; }
+}
+@media (max-width: 360px) {
+  .cslp-dot { width: 20px; }
 }
 
 

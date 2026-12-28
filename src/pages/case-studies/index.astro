@@ -52,7 +52,7 @@ const searchText = (c: typeof cases[number]) =>
               )}
               {s.youtube && (
                 <button type="button" class="cslp-play" data-youtube={s.youtube} data-title={s.title}>
-                  <span aria-hidden="true">▶</span> Watch the video
+                  <span aria-hidden="true">▶&#xFE0E;</span> Watch the video
                 </button>
               )}
             </div>
@@ -79,6 +79,7 @@ const searchText = (c: typeof cases[number]) =>
             <button type="button" class="cslp-dot" aria-label={`Show ${s.company}: ${s.title}`} aria-current={i === 0 ? 'true' : undefined}></button>
           ))}
         </div>
+        <button type="button" class="cslp-auto" id="cslpAuto" aria-label="Pause automatic slides">❚❚</button>
         <button type="button" class="cslp-arrow" data-dir="1" aria-label="Next case study">→</button>
       </div>
     </div>
@@ -161,14 +162,25 @@ const searchText = (c: typeof cases[number]) =>
     const slides = [...track.querySelectorAll<HTMLElement>('.cslp-slide')];
     const dots = [...carousel.querySelectorAll<HTMLButtonElement>('.cslp-dot')];
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const HOLD_MS = 5000; // how long each slide stays before the next one swipes in
     let current = 0;
 
     carousel.querySelector<HTMLElement>('.cslp-carousel-nav')!.hidden = slides.length < 2;
 
-    const offset = (i: number) => slides[i].offsetLeft - slides[0].offsetLeft;
+    // A copy of slide 1 sits after the last slide, so the loop keeps moving forward.
+    // Once it settles there, the track jumps back to the real slide 1 unseen.
+    const clone = slides[0].cloneNode(true) as HTMLElement;
+    clone.classList.add('cslp-slide-clone');
+    clone.setAttribute('aria-hidden', 'true');
+    clone.inert = true;
+    if (slides.length > 1) track.append(clone);
+    const stops = slides.length > 1 ? [...slides, clone] : slides;
+
+    const offset = (i: number) => stops[i].offsetLeft - stops[0].offsetLeft;
+    const jump = (i: number) => track.scrollTo({ left: offset(i), behavior: 'instant' });
     const goTo = (i: number) => {
-      const next = (i + slides.length) % slides.length;
-      track.scrollTo({ left: offset(next), behavior: reduceMotion.matches ? 'auto' : 'smooth' });
+      if (i < 0) { jump(slides.length); i = slides.length - 1; }
+      track.scrollTo({ left: offset(i), behavior: reduceMotion.matches ? 'instant' : 'smooth' });
     };
 
     const setCurrent = (i: number) => {
@@ -180,13 +192,54 @@ const searchText = (c: typeof cases[number]) =>
     };
 
     track.addEventListener('scroll', () => {
-      const atEnd = track.scrollLeft >= track.scrollWidth - track.clientWidth - 2;
       let nearest = 0;
-      slides.forEach((_, i) => {
+      stops.forEach((_, i) => {
         if (Math.abs(offset(i) - track.scrollLeft) < Math.abs(offset(nearest) - track.scrollLeft)) nearest = i;
       });
-      setCurrent(atEnd ? slides.length - 1 : nearest);
+      setCurrent(nearest % slides.length);
+      clearTimeout(settleTimer);
+      settleTimer = window.setTimeout(settle, 120);
+      hold(); // the 5 seconds start once the swipe is over
     }, { passive: true });
+
+    // ── Auto-advance: waits while someone is reading, watching or touching ──
+    let settleTimer = 0;
+    let holdTimer = 0;
+    let touching = false;
+    let onScreen = false;
+    let stopped = reduceMotion.matches;
+    const auto = document.getElementById('cslpAuto') as HTMLButtonElement;
+    auto.hidden = stopped;
+
+    const settle = () => {
+      if (!touching && track.scrollLeft > offset(stops.length - 1) - 4 && stops.length > slides.length) jump(0);
+    };
+    const waiting = () => touching || !onScreen || document.hidden
+      || carousel.matches(':hover') && window.matchMedia('(hover: hover)').matches
+      || !!carousel.querySelector(':focus-visible, iframe');
+    const hold = () => {
+      clearTimeout(holdTimer);
+      if (stopped || slides.length < 2) return;
+      holdTimer = window.setTimeout(() => waiting() ? hold() : goTo(current + 1), HOLD_MS);
+    };
+    auto.addEventListener('click', () => {
+      stopped = !stopped;
+      auto.textContent = stopped ? '▶\uFE0E' : '❚❚';
+      auto.setAttribute('aria-label', stopped ? 'Play automatic slides' : 'Pause automatic slides');
+      hold();
+    });
+    track.addEventListener('touchstart', () => { touching = true; }, { passive: true });
+    ['touchend', 'touchcancel'].forEach(t => track.addEventListener(t, () => {
+      touching = false;
+      settleTimer = window.setTimeout(settle, 120);
+      hold();
+    }, { passive: true }));
+    carousel.addEventListener('mouseleave', hold);
+    document.addEventListener('visibilitychange', hold);
+    new IntersectionObserver(entries => {
+      onScreen = entries[entries.length - 1].isIntersecting;
+      hold();
+    }, { threshold: 0.4 }).observe(track);
 
     carousel.querySelectorAll<HTMLButtonElement>('.cslp-arrow').forEach(b =>
       b.addEventListener('click', () => goTo(current + Number(b.dataset.dir))));
@@ -215,7 +268,7 @@ const searchText = (c: typeof cases[number]) =>
       const toggle = video.parentElement!.querySelector<HTMLButtonElement>('.cslp-loop-toggle')!;
       let paused = reduceMotion.matches;
       const paint = () => {
-        toggle.textContent = video.paused ? '▶' : '❚❚';
+        toggle.textContent = video.paused ? '▶\uFE0E' : '❚❚';
         toggle.setAttribute('aria-label', video.paused ? 'Play video' : 'Pause video');
       };
       toggle.hidden = false;
