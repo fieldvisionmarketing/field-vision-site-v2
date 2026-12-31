@@ -54,7 +54,7 @@ Once the Audit is complete, we move into design mode. The Blueprint phase is whe
 
 Blueprint has three key components:
 
-**Setting the Strategic Foundation**: the positioning, audience definition, competitive differentiation, and core messaging that everything downstream will ladder back to. We use our [SCORE® framework](/guides/score-framework) to structure this work.
+**Setting the Strategic Foundation**: the positioning, audience definition, competitive differentiation, and core messaging that everything downstream will ladder back to. We use our [SCORE® framework](/guides/score-framework/) to structure this work.
 
 **Connecting the Foundation to Outcomes and Tactics**: translating the strategy into a concrete operating model: what we'll prioritize, what we'll deprioritize, and how we'll sequence the work. We use our PACE® framework to structure the process design.
 
@@ -98,4 +98,4 @@ It's not a good fit for companies that need a freelancer to execute a specific c
 
 If you've read this and thought *"this is exactly what we need,"* that's the signal. The Audit phase is the place to start.
 
-[Book a discovery call with Field Vision to learn more about an ABCT® engagement.](/contact)
+[Book a discovery call with Field Vision to learn more about an ABCT® engagement.](/contact/)

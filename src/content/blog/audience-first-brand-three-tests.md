@@ -145,4 +145,4 @@ The people closest to the community: community managers, social leads, and endem
 
 ---
 
-**Want to know whether your marketing org can move at the speed of your audience?** [Book a strategy call](https://www.fieldvisiongroup.com/contact) and we'll run the three tests on your calendar, budget, and approval chain together. As a [fractional CMO](/services/fractional-cmo/), I help growth-stage brands build the structure that lets them show up for the moments that matter.
+**Want to know whether your marketing org can move at the speed of your audience?** [Book a strategy call](https://fieldvisiongroup.com/contact/) and we'll run the three tests on your calendar, budget, and approval chain together. As a [fractional CMO](/services/fractional-cmo/), I help growth-stage brands build the structure that lets them show up for the moments that matter.

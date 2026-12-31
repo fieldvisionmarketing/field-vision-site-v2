@@ -21,7 +21,7 @@ The SCORE® Framework is a five-step strategic marketing methodology developed b
 
 SCORE is Field Vision's Integrated Marketing Playbook, a repeatable system that turns strategic context into testable hypotheses, structured experiments, disciplined execution, and compounding learning. It replaces gut-feel marketing with a rigorous, hypothesis-driven approach that builds playbooks over time.
 
-Companies that align messaging to buyer psychology see 2.3x higher conversion rates ([Gartner, 2025](https://www.gartner.com/en/marketing)). Organizations using structured marketing frameworks report 28% faster campaign launches ([McKinsey Marketing Report, 2024](https://www.mckinsey.com/capabilities/growth-marketing-and-sales)). Yet fewer than 20% of B2C marketing teams operate with a documented, repeatable playbook ([HubSpot State of Marketing, 2025](https://www.hubspot.com/state-of-marketing)).
+Companies that align messaging to buyer psychology see 2.3x higher conversion rates ([Gartner, 2025](https://www.gartner.com/en/marketing)). Yet fewer than 20% of B2C marketing teams operate with a documented, repeatable playbook ([HubSpot State of Marketing, 2025](https://www.hubspot.com/state-of-marketing)).
 
 <div class="stats-bar">
 <div class="stat-item"><span class="stat-number">5</span><span class="stat-label">STEPS</span></div>

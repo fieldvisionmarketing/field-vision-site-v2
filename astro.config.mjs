@@ -1,8 +1,7 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import mdx from '@astrojs/mdx';
-
-const BUILD_DATE = new Date().toISOString();
+import { pageDates } from './src/lib/page-dates.mjs';
 
 // Unlisted DM-only pitch pages (src/components/PitchPage.astro). Keep out of the sitemap.
 const PRIVATE_ROUTES = ['/thetherapist+simplepractice', '/thetherapist%2Bsimplepractice', '/thetherapist+headspace', '/thetherapist%2Bheadspace', '/thetherapist+', '/thetherapist%2B', '/layers+', '/layers%2B', '/pitch/'];
@@ -41,7 +40,7 @@ export default defineConfig({
         }
         item.priority = priority;
         item.changefreq = changefreq;
-        item.lastmod = BUILD_DATE;
+        item.lastmod = pageDates(new URL(url).pathname).modified;
         return item;
       },
     }),

@@ -8,7 +8,7 @@ const allPress = (await getCollection('press'))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 
 const title = "Press & Media";
-const description = "David Hampian's expert commentary in Forbes, Quartz, the Australian Financial Review, CIM Catalyst, The CMO Wire, Covers, and more, on marketing, sports, and music.";
+const description = "David Hampian's expert commentary on marketing, sports, and music in Forbes, Quartz, the Australian Financial Review, CIM Catalyst, and more.";
 ---
 <BaseLayout title={title} description={description}>
   <Header slot="header" />
@@ -157,7 +157,7 @@ const description = "David Hampian's expert commentary in Forbes, Quartz, the Au
     "@type": "CollectionPage",
     "name": "Press & Media, Field Vision",
     "description": description,
-    "url": "https://fieldvisiongroup.com/press",
+    "url": "https://fieldvisiongroup.com/press/",
     "isPartOf": {
       "@type": "WebSite",
       "name": "Field Vision",
