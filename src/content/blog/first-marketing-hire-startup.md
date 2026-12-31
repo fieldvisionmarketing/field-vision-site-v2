@@ -5,11 +5,11 @@ description: "Most startups hire the wrong first marketer. What each funding sta
 category: "Growth Strategy"
 date: 2026-04-12
 author: "David Hampian"
-ogImage: "/blog/hero.png"
+ogImage: "/blog/first-marketing-hire-hero.jpg"
 tags: ["first marketing hire startup", "startup marketing", "hiring", "fractional cmo", "growth strategy"]
 ---
 
-<img src="/blog/hero.png" alt="Curriculum vitae and offer of employment documents stamped WRONG, surrounded by crossed-out job titles like Marketing Director and Sales Manager" class="blog-hero-image" />
+<img src="/blog/first-marketing-hire-hero.jpg" alt="Curriculum vitae and offer of employment documents stamped WRONG, surrounded by crossed-out job titles like Marketing Director and Sales Manager" class="blog-hero-image" />
 
 <div class="key-takeaway">
 <strong>Key Takeaway:</strong> The first marketing hire isn’t a title decision. It’s a stage decision. Eight out of ten startups hire a senior marketing title before they have the infrastructure to support one. Match the person to where you actually are, not where you want to be in 18 months. Pre-seed through Series A needs a builder. Series B needs a leader. Series C+ needs an executive.
@@ -25,7 +25,7 @@ Then reality sets in. Six months later, that person is drowning. Not because the
 
 There’s no team to manage. No analytics infrastructure to pull insights from. No brand guidelines, no positioning doc, no product marketing org feeding them competitive intel. The playbook they ran at their last company requires 15 people and a seven-figure budget. They have neither.
 
-I’ve watched this movie play out dozens of times across my career, from leading teams at Amazon and Twitch to now working as a [fractional CMO with startups](https://www.fieldvisiongroup.com/services/fractional-cmo). The ending is always the same: mutual frustration, a quiet departure, and a founder who’s now six months behind and $150K lighter.
+I’ve watched this movie play out dozens of times across my career, from leading teams at Amazon and Twitch to now working as a [fractional CMO with startups](https://fieldvisiongroup.com/services/fractional-cmo/). The ending is always the same: mutual frustration, a quiet departure, and a founder who’s now six months behind and $150K lighter.
 
 The problem was never the person. It was the match.
 
@@ -37,7 +37,7 @@ A Series A startup has none of that. Zero.
 
 The skills that make someone excellent at a large company are completely different from what an early startup needs. Cross-functional coordination, stakeholder management, budget optimization, vendor negotiations, team building across multiple disciplines: these are critical capabilities at scale. But at a startup with twelve employees and $2M in the bank, they’re irrelevant.
 
-<img src="/blog/expensive.png" alt="Burning cash fanned out next to a curriculum vitae and empty planner, the cost of hiring the wrong first marketer" style="max-width:100%; border-radius:0; margin:2rem 0;" />
+<img src="/blog/first-marketing-hire-cost.jpg" alt="Burning cash fanned out next to a curriculum vitae and empty planner, the cost of hiring the wrong first marketer" style="max-width:100%; border-radius:0; margin:2rem 0;" />
 
 What an early startup actually needs is someone who can go from zero to one. Someone who can write the copy, build the landing page, set up the ad campaign, analyze the data, and iterate, all before lunch. Someone who’s comfortable operating without a playbook because they’re the one writing it.
 
@@ -53,7 +53,7 @@ At this stage, the founder *is* the marketing department. Full stop. Nobody know
 
 If you absolutely need help, hire one generalist, someone who can write, run ads, build landing pages, and look at a spreadsheet without flinching. Not a strategist. A doer. Budget: $0-$80K salary.
 
-<img src="/blog/seed%20series%20a.png" alt="Founder wearing stacked Design, Sales, and Marketing hats while working on a laptop, surrounded by landing page wireframes, funnel sketches, and sticky notes" style="max-width:100%; border-radius:0; margin:2rem 0;" />
+<img src="/blog/first-marketing-hire-seed-series-a.jpg" alt="Founder wearing stacked Design, Sales, and Marketing hats while working on a laptop, surrounded by landing page wireframes, funnel sketches, and sticky notes" style="max-width:100%; border-radius:0; margin:2rem 0;" />
 
 ### Series A: Hire a Builder, Not a Strategist
 
@@ -72,7 +72,7 @@ When they are met, a Head of Marketing or VP makes sense. This person builds the
 
 Now you need someone who can build and manage a department, own a P&L, interface with the board, and drive the company’s growth narrative. This is where the big-company hire makes sense: someone who’s operated at scale, managed large teams, and knows how to translate marketing investment into predictable revenue. They’ve been through the fire at a company with real infrastructure and they know how to build that infrastructure from the mid-stage up. Budget: $200K-$300K+.
 
-<img src="/blog/series%20b%20c.png" alt="Scrappy marketing builder: hard hat on a laptop showing a marketing dashboard, surrounded by ad campaign metrics, duct tape, a rocket sketch, and sticky notes reading Launch, Optimize, Scale" style="max-width:100%; border-radius:0; margin:2rem 0;" />
+<img src="/blog/first-marketing-hire-series-b-c.jpg" alt="Scrappy marketing builder: hard hat on a laptop showing a marketing dashboard, surrounded by ad campaign metrics, duct tape, a rocket sketch, and sticky notes reading Launch, Optimize, Scale" style="max-width:100%; border-radius:0; margin:2rem 0;" />
 
 <table>
 <thead>
@@ -88,13 +88,13 @@ Now you need someone who can build and manage a department, own a P&L, interface
 
 ## The Fractional Alternative
 
-There’s a gap between “we need strategic marketing leadership” and “we are ready for a full-time executive.” That gap is exactly where the [fractional CMO model](https://www.fieldvisiongroup.com/services/fractional-cmo) lives.
+There’s a gap between “we need strategic marketing leadership” and “we are ready for a full-time executive.” That gap is exactly where the [fractional CMO model](https://fieldvisiongroup.com/services/fractional-cmo/) lives.
 
 A fractional CMO gives you the strategic brain at Series A or B without the full-time executive commitment. They’ve seen the playbook work at scale, at companies like Amazon, Twitch, Pandora, and they know how to adapt it to your stage. They’re not theorizing about what might work. They’re pattern-matching from dozens of engagements and hundreds of go-to-market launches.
 
-The key: a fractional CMO works *alongside* your builder, not instead of them. The fractional brings the strategic architecture, what we call the [SCORE® Framework](https://www.fieldvisiongroup.com/blog/the-score-framework), while your builder executes against it. Strategy without execution is a whiteboard exercise. Execution without strategy is random acts of marketing. You need both, and the fractional model lets you afford both at the stage where it matters most.
+The key: a fractional CMO works *alongside* your builder, not instead of them. The fractional brings the strategic architecture, what we call the [SCORE® Framework](https://fieldvisiongroup.com/blog/the-score-framework/), while your builder executes against it. Strategy without execution is a whiteboard exercise. Execution without strategy is random acts of marketing. You need both, and the fractional model lets you afford both at the stage where it matters most.
 
-When we embed with a startup through the [ABCT® Framework](https://www.fieldvisiongroup.com/blog/the-abct-framework), Audit, Blueprint, Construct, Transfer, the explicit goal is to build the system, prove it works, and hand it off. The best fractional engagements end with the fractional CMO helping hire their own replacement.
+When we embed with a startup through the [ABCT® Framework](https://fieldvisiongroup.com/blog/the-abct-framework/), Audit, Blueprint, Construct, Transfer, the explicit goal is to build the system, prove it works, and hand it off. The best fractional engagements end with the fractional CMO helping hire their own replacement.
 
 ## The One Interview Question That Reveals Everything
 
@@ -116,13 +116,13 @@ At Series A, you need the builder. At Series C, you need the scaler. Hire the wr
 
 The first marketing hire isn’t a title decision. It’s a stage decision. Match the person to where you actually are, not where your pitch deck says you’ll be in 18 months, not where your board wants you to signal you are, not where your ego says you should be.
 
-Pre-seed through Series A: get a builder and, if you need strategic direction, pair them with a [fractional CMO](https://www.fieldvisiongroup.com/services/fractional-cmo). Series B with confirmed PMF: hire a leader who can do both strategy and execution. Series C and beyond: bring in the executive.
+Pre-seed through Series A: get a builder and, if you need strategic direction, pair them with a [fractional CMO](https://fieldvisiongroup.com/services/fractional-cmo/). Series B with confirmed PMF: hire a leader who can do both strategy and execution. Series C and beyond: bring in the executive.
 
 Get the sequence right and marketing becomes a growth engine. Get it wrong and you’ll cycle through hires, burn cash, and convince yourself that “marketing doesn’t work for us.” It does. You just had the wrong person for the stage.
 
 ---
 
-*If you’re a founder trying to figure out your first marketing hire, [I’m happy to talk it through](https://www.fieldvisiongroup.com/contact). No pitch, just perspective.*
+*If you’re a founder trying to figure out your first marketing hire, [I’m happy to talk it through](https://fieldvisiongroup.com/contact/). No pitch, just perspective.*
 
 ## Frequently Asked Questions
 

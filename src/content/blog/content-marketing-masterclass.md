@@ -12,7 +12,7 @@ Content marketing strategy is the systematic use of content to drive measurable 
 
 In this talk, I break down the content-as-growth framework I built across Pandora, Twitch, and Amazon Music, the same approach that now drives how Field Vision helps clients build [content systems that compound](/guides/compound-growth-system/).
 
-B2C companies that treat content as a system rather than a series of deliverables generate 3x more leads per dollar spent ([Demand Gen Report, 2024](https://www.demandgenreport.com/resources/research/)). Yet 65% of B2C marketers say their content strategy lacks a clear connection to revenue ([Content Marketing Institute, 2025](https://contentmarketinginstitute.com/research/)). The gap between content that exists and content that drives growth is almost always a systems problem, not a creativity problem.
+B2C companies that treat content as a system rather than a series of deliverables generate 3x more leads per dollar spent ([Demand Gen Report, 2024](https://www.demandgenreport.com/resources/research/)). Yet 65% of B2C marketers say their content strategy lacks a clear connection to revenue ([Content Marketing Institute, 2025](https://contentmarketinginstitute.com/research)). The gap between content that exists and content that drives growth is almost always a systems problem, not a creativity problem.
 
 ## Why Most Content Strategies Don't Drive Growth
 

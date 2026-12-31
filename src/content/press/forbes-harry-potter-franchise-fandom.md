@@ -33,7 +33,7 @@ Hogwarts Legacy drew backlash in 2023 because of Rowling's views. Hampian told F
 ## The Numbers Behind the Example
 
 
-- **Sales**: Warner Bros. Games reported [more than 12 million units and $850 million in global sales](https://www.businesswire.com/news/home/20230223005895/en) in the first two weeks, the biggest launch in the company's history.
+- **Sales**: Warner Bros. Games reported [more than 12 million units and $850 million in global sales](https://www.businesswire.com/news/home/20230223005895/en/Hogwarts-Legacy-Is-Biggest-Global-Launch-Ever-for-Warner-Bros.-Games) in the first two weeks, the biggest launch in the company's history.
 - **Live viewership**: The same announcement put the game's peak at 1.28 million concurrent viewers on Twitch, a record for a single-player game on the platform.
 
 

@@ -10,7 +10,7 @@ tags: ["content strategy", "marketing calendar", "reactive content", "growth str
 
 A marketing calendar alternative is any system that replaces rigid, pre-planned content schedules with responsive, insight-driven content operations. 82% of marketers say their content calendar is outdated before the quarter even ends. The problem isn't discipline. It's that the marketing calendar as a concept was built for a world that no longer exists.
 
-When I ran marketing teams at Pandora, Twitch, and Amazon, I watched talented marketers spend more time maintaining calendars than creating impactful content. The calendar became the strategy, and that's exactly backward. Research shows that agile marketing teams are 252% more likely to report success than teams using traditional planning approaches ([AgileSherpas, 2024](https://www.agilesherpas.com/state-of-agile-marketing)).
+When I ran marketing teams at Pandora, Twitch, and Amazon, I watched talented marketers spend more time maintaining calendars than creating impactful content. The calendar became the strategy, and that's exactly backward.
 
 ## Why Traditional Marketing Calendars Fail
 

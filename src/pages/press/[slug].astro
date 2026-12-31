@@ -3,6 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
+import { pageDates } from '@/lib/page-dates.mjs';
 
 export async function getStaticPaths() {
   const pressEntries = await getCollection('press');
@@ -22,6 +23,8 @@ const formattedDate = data.date.toLocaleDateString('en-US', {
   day: 'numeric',
   year: 'numeric',
 });
+
+const dates = pageDates(Astro.url.pathname);
 ---
 
 <BaseLayout title={title} description={data.description} ogType="article">
@@ -32,7 +35,7 @@ const formattedDate = data.date.toLocaleDateString('en-US', {
       <div class="container">
         <ol class="breadcrumb-list">
           <li><a href="/">Home</a></li>
-          <li><a href="/press">Press</a></li>
+          <li><a href="/press/">Press</a></li>
           <li aria-current="page">{data.publication}</li>
         </ol>
       </div>
@@ -104,7 +107,7 @@ const formattedDate = data.date.toLocaleDateString('en-US', {
           <p class="geo-entity-card__body">
             Featured in <em>Forbes</em>, <em>Quartz</em>, the <em>Australian Financial Review</em>, <em>The CMO Wire</em> and the <em>CIM Catalyst</em> April 2026 cover story.
           </p>
-          <a href="/about" class="geo-entity-card__link">Learn more about David Hampian &rarr;</a>
+          <a href="/about/" class="geo-entity-card__link">Learn more about David Hampian &rarr;</a>
         </div>
       </div>
     </aside>
@@ -112,7 +115,7 @@ const formattedDate = data.date.toLocaleDateString('en-US', {
     <!-- Back to Press -->
     <div class="press-article__back">
       <div class="container">
-        <a href="/press" class="press-article__back-link">&larr; All Press & Media</a>
+        <a href="/press/" class="press-article__back-link">&larr; All Press & Media</a>
       </div>
     </div>
   </article>
@@ -125,6 +128,7 @@ const formattedDate = data.date.toLocaleDateString('en-US', {
     "url": `https://fieldvisiongroup.com/press/${entry.slug}/`,
     "name": data.title,
     "description": data.description,
+    ...(dates.published && { "datePublished": dates.published, "dateModified": dates.modified }),
     "publisher": { "@id": "https://fieldvisiongroup.com/#organization" },
     "about": { "@id": "https://fieldvisiongroup.com/#david-hampian" },
     "citation": {
@@ -158,7 +162,7 @@ const formattedDate = data.date.toLocaleDateString('en-US', {
         "@type": "ListItem",
         "position": 2,
         "name": "Press",
-        "item": "https://fieldvisiongroup.com/press"
+        "item": "https://fieldvisiongroup.com/press/"
       },
       {
         "@type": "ListItem",

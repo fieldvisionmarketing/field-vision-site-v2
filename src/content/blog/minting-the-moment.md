@@ -5,13 +5,13 @@ description: "Topps broke LeBron's Sixers move on a $12 card and sold 100,000 in
 category: "Growth Strategy"
 date: 2026-07-29
 author: "David Hampian"
-ogImage: "https://substack-post-media.s3.amazonaws.com/public/images/c07ef8f5-cebe-4cb9-9ce1-9fe372ec1d6c_2816x1504.png"
+ogImage: "/blog/minting-the-moment-hero.jpg"
 tags: ["fandom", "sports collectibles", "trading cards", "LeBron James", "Topps", "minting the moment", "creator economy", "brand strategy"]
 schemaJson: |
   {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What does Minting the Moment mean?","acceptedAnswer":{"@type":"Answer","text":"Minting the Moment is a fandom marketing concept from David Hampian of Field Vision: you make a physical object at the exact instant a feeling peaks, and let as many people as possible hold it. Not a drop scheduled for next month, and not an offseason commemorative set. The totem is minted live, the moment the news is news and the tribe is buzzing. Topps did it by turning LeBron James's signing into a card fans could hold before the press conference even started."}},{"@type":"Question","name":"Why did 100,000 people buy a LeBron trading card that isn't rare or valuable?","acceptedAnswer":{"@type":"Answer","text":"Because they were not buying an investment or the news. They were buying a totem. Drawing on sociologist Emile Durkheim, fandom runs on totems (a physical object that makes an invisible feeling real) and collective effervescence (the electric charge of a crowd feeling the same thing at once). After events like Fanatics Fest and the World Cup Final, millions of fans were carrying that charge with nowhere to send it. A $12 card gave them something to hold: proof they were there and that they cared."}},{"@type":"Question","name":"What can brands learn from the Topps LeBron card?","acceptedAnswer":{"@type":"Answer","text":"Stop chasing attention, because attention is everywhere and worth nothing. Instead, give the tribe something physical to hold at the peak of the feeling, and you convert attention into fandom. Topps also layered the model well: 100,000 shared $12 totems for the congregation, plus a single one-of-one signed card as the sacred object on the altar."}}]}]}
 ---
 
-<img src="https://substack-post-media.s3.amazonaws.com/public/images/c07ef8f5-cebe-4cb9-9ce1-9fe372ec1d6c_2816x1504.png" alt="Minting the Moment: how Topps and LeBron broke the biggest story in sports on a $12 trading card" class="blog-hero-image" />
+<img src="/blog/minting-the-moment-hero.jpg" alt="Minting the Moment: how Topps and LeBron broke the biggest story in sports on a $12 trading card" class="blog-hero-image" />
 
 I have a piece of cardboard from 1996 that I will never, ever throw away.
 
@@ -169,6 +169,6 @@ Stop chasing attention. Attention is everywhere, and it's worth nothing. Give th
 
 ---
 
-**Building something fans want to hold onto?** [Book a strategy call](https://www.fieldvisiongroup.com/contact) and we'll map where your brand can mint the moment. Prefer the original? [Read it on Substack](https://hampian.substack.com/p/minting-the-moment) and subscribe for the next one.
+**Building something fans want to hold onto?** [Book a strategy call](https://fieldvisiongroup.com/contact/) and we'll map where your brand can mint the moment. Prefer the original? [Read it on Substack](https://hampian.substack.com/p/minting-the-moment) and subscribe for the next one.
 
 <iframe src="https://hampian.substack.com/embed" width="100%" height="150" style="border:1px solid #b9a98f; border-radius:8px; background:#f9efdc; margin:1rem 0;" frameborder="0" scrolling="no" title="Subscribe to David Hampian on Substack"></iframe>

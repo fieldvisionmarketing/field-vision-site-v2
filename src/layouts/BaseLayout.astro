@@ -1,6 +1,7 @@
 ---
 import Analytics from '@/components/Analytics.astro';
 import CookieConsent from '@/components/CookieConsent.astro';
+import { pageDates } from '@/lib/page-dates.mjs';
 
 interface Props {
   title: string;
@@ -26,7 +27,11 @@ const {
 
 const siteName = 'Field Vision';
 const siteUrl = 'https://fieldvisiongroup.com';
-const fullTitle = title === siteName ? title : `${title} | ${siteName}`;
+// Search results cut titles at about 70 characters, so long ones drop their
+// trailing "| Field Vision" (and "| David Hampian") parts.
+const titleParts = title === siteName ? [title] : [...title.split(' | '), siteName];
+while (titleParts.length > 1 && titleParts.join(' | ').length > 70) titleParts.pop();
+const fullTitle = titleParts.join(' | ');
 
 // Share image (og:image / twitter:image). Always emitted as an absolute URL.
 // Field Vision cards are rendered by scripts/og/render.mjs at 1200x630.
@@ -34,6 +39,21 @@ const defaultOgImage = `${siteUrl}/og-default.jpg`;
 const defaultOgImageAlt = 'Field Vision: Growth Without Guesswork. Fractional CMO and go-to-market strategy for fandom brands in music, sports, and gaming.';
 const ogImage = ogImageProp ? new URL(ogImageProp, siteUrl).href : defaultOgImage;
 const ogImageAlt = ogImageAltProp ?? (ogImage === defaultOgImage ? defaultOgImageAlt : fullTitle);
+
+// Case studies and framework guides are articles. Blog posts add their own schema.
+const { published, modified } = pageDates(Astro.url.pathname);
+const articleSchema = /^\/(case-studies|guides)\/[^/]+\/?$/.test(Astro.url.pathname) && {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": title,
+  "description": description,
+  "image": ogImage,
+  "author": { "@type": "Person", "@id": `${siteUrl}/#david-hampian`, "name": "David Hampian", "url": `${siteUrl}/about/` },
+  "publisher": { "@type": "Organization", "@id": `${siteUrl}/#organization`, "name": "Field Vision Group", "url": siteUrl },
+  ...(published && { "datePublished": published }),
+  ...(modified && { "dateModified": modified }),
+  "mainEntityOfPage": { "@type": "WebPage", "@id": canonicalURL },
+};
 const ogImageIsCard = /^https:\/\/fieldvisiongroup\.com\/og[-\/]/.test(ogImage);
 ---
 
@@ -66,6 +86,7 @@ const ogImageIsCard = /^https:\/\/fieldvisiongroup\.com\/og[-\/]/.test(ogImage);
     <>
       <meta property="article:author" content="Field Vision" />
       {publishDate && <meta property="article:published_time" content={publishDate} />}
+      {modified && <meta property="article:modified_time" content={modified} />}
     </>
   )}
 
@@ -90,6 +111,8 @@ const ogImageIsCard = /^https:\/\/fieldvisiongroup\.com\/og[-\/]/.test(ogImage);
   <style is:global>
     @import '@/styles/global.css';
   </style>
+
+  {articleSchema && <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />}
 
   <!-- Schema.org: Organization + LocalBusiness -->
   <script type="application/ld+json" set:html={JSON.stringify({

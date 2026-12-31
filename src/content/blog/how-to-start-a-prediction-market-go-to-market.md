@@ -29,7 +29,7 @@ Here's the category in two data points.
 
 **The spike.** During the first half of the 2026 World Cup, Kalshi and Polymarket took 73.5% of new installs among the major sportsbook and prediction market apps tracked by Apptopia. Kalshi alone took 42.3% ([DeFi Rate](https://defirate.com/news/kalshi-polymarket-three-quarters-betting-app-downloads-during-world-cup-surge/)).
 
-**The drop.** Kalshi's weekly sports volume peaked near $9 billion in the week ending July 5. By the week ending July 19, the week of the final, it was down to about $4 billion. Polymarket fell nearly 70% over the same stretch ([The Block](https://www.theblock.co/amp/post/408965/kalshi-polymarket-open-interest-falls-20-as-world-cup-frenzy-winds-down)).
+**The drop.** Kalshi's weekly sports volume peaked near $9 billion in the week ending July 5. By the week ending July 19, the week of the final, it was down to about $4 billion. Polymarket fell nearly 70% over the same stretch ([The Block](https://www.theblock.co/news/markets/2026-07-20-kalshi-polymarket-open-interest-falls-20-as-world-cup-frenzy-winds-down-408965)).
 
 Real talk: that's the entire go-to-market problem. Spikes are easy when the world is watching. Habits are hard. A new prediction market that plans for the spike and ignores the day after is building a seasonal business by accident.
 
@@ -37,7 +37,7 @@ Real talk: that's the entire go-to-market problem. Spikes are easy when the worl
 
 Prediction markets can cover anything: sports, politics, the economy, culture, weather. That's the appeal, and it's also the trap.
 
-Sports made up about 80% of volume on both Kalshi and Polymarket during the World Cup, per [The Block](https://www.theblock.co/amp/post/408965/kalshi-polymarket-open-interest-falls-20-as-world-cup-frenzy-winds-down). If you launch as "trade on anything," you're competing with two giants on their home field.
+Sports made up about 80% of volume on both Kalshi and Polymarket during the World Cup, per [The Block](https://www.theblock.co/news/markets/2026-07-20-kalshi-polymarket-open-interest-falls-20-as-world-cup-frenzy-winds-down-408965). If you launch as "trade on anything," you're competing with two giants on their home field.
 
 Pick an audience you can own. A sport, a community, a type of question, a region. Then write one sentence explaining why someone in that audience should use you instead of the app already on their phone. If you can't write that sentence, no amount of ad spend will fix it.
 
@@ -78,7 +78,7 @@ Fans wanted to watch with their people and have a stake in the moment. A predict
 
 Creators are the fastest channel in this category. They're also where it has gone most publicly wrong.
 
-In June 2026, The Wall Street Journal reported that Polymarket paid creators to film staged bets. The Journal reviewed 1,105 videos from 10 creators. Across 118 of them, creators celebrated about $900,000 in winnings that never happened, some filmed on a lookalike site. The clips drew more than 140 million views ([The Block](https://www.theblock.co/post/405471/polymarket-paid-creators-to-stage-fake-winning-bets-on-dummy-sites-wsj)).
+In June 2026, The Wall Street Journal reported that Polymarket paid creators to film staged bets. The Journal reviewed 1,105 videos from 10 creators. Across 118 of them, creators celebrated about $900,000 in winnings that never happened, some filmed on a lookalike site. The clips drew more than 140 million views ([The Block](https://www.theblock.co/news/ecosystems/2026-06-21-polymarket-paid-creators-to-stage-fake-winning-bets-on-dummy-sites-wsj-405471)).
 
 Creator marketing works when the audience trusts the creator and the experience is real. At Twitch Sells Out, 29 creators sold more than 100 products live and drove $24 million in Prime Day sales, because creators featured products they actually used ([case study](/case-studies/twitch-sells-out/)).
 

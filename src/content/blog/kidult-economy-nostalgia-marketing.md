@@ -113,4 +113,4 @@ Nostalgia reaches people while their emotional guard is down and their attachmen
 
 ---
 
-**Building a brand that fans actually want to carry with them?** [Book a strategy call](https://www.fieldvisiongroup.com/contact) and we'll map where fandom turns into growth for your business.
+**Building a brand that fans actually want to carry with them?** [Book a strategy call](https://fieldvisiongroup.com/contact/) and we'll map where fandom turns into growth for your business.

@@ -7,6 +7,12 @@
 /blog/pandora-growth-lessons-content-apps/      /blog/pandora-growth-lessons-consumer-apps/       301
 
 
+# === Oversized blog images replaced with smaller JPGs (Dec 2026) ===
+/blog/hero.png                 /blog/first-marketing-hire-hero.jpg            301
+/blog/expensive.png            /blog/first-marketing-hire-cost.jpg            301
+/blog/seed%20series%20a.png    /blog/first-marketing-hire-seed-series-a.jpg   301
+/blog/series%20b%20c.png       /blog/first-marketing-hire-series-b-c.jpg      301
+
 # === Lead magnet page renamed (/work-with-me -> /founders-offer) ===
 /work-with-me                         /founders-offer/           301
 /work-with-me/                        /founders-offer/           301

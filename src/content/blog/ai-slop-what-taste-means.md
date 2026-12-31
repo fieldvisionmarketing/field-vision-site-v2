@@ -113,4 +113,4 @@ Because AI-generated content lacks a point of view and any sense of stakes, it r
 
 ---
 
-**Handing more of your marketing to AI and want a human's judgment on your brand voice?** [Book a strategy call](https://www.fieldvisiongroup.com/contact) and we will pressure-test where taste belongs in your growth engine. Not sure a full-time hire is the move yet? Here is [what a fractional CMO actually does](https://fieldvisiongroup.com/blog/what-is-a-fractional-cmo/).
+**Handing more of your marketing to AI and want a human's judgment on your brand voice?** [Book a strategy call](https://fieldvisiongroup.com/contact/) and we will pressure-test where taste belongs in your growth engine. Not sure a full-time hire is the move yet? Here is [what a fractional CMO actually does](https://fieldvisiongroup.com/blog/what-is-a-fractional-cmo/).

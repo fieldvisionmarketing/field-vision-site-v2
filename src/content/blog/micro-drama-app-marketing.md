@@ -38,7 +38,7 @@ Here's where the category stands in late 2026:
 | In-app revenue, Q1 2026 | About $750M, up 20% year over year | [Sensor Tower](https://sensortower.com/blog/state-of-short-drama-apps-2026-report) |
 | Revenue outside China, 2026 | $3.6B expected | [MPA via Screen Daily](https://www.screendaily.com/news/microdrama-revenue-outside-china-to-hit-36bn-in-2026-says-report/5219165.article) |
 | Daily time spent per user | 25 minutes globally, up 85% since January 2025 | [Sensor Tower](https://sensortower.com/blog/state-of-short-drama-apps-2026-report) |
-| Installs from paid channels | More than 60% | [AppsFlyer via Advanced Television](https://advanced-television.com/2026/03/31/data-short-drama-one-of-fastest-growing-subscription-apps) |
+| Installs from paid channels | More than 60% | [AppsFlyer via Advanced Television](https://www.advanced-television.com/2026/03/31/data-short-drama-one-of-fastest-growing-subscription-apps) |
 
 Two things jump out. Downloads grew 140% while in-app revenue grew 20%. And the leaders are losing ground: according to [Apptopia](https://apptopia.com/en/insights/microdrama-apps-scaling-not-hurting-netflix/), ReelShort's share of US category daily active users fell from roughly 34% to 21% in the first half of 2026, and DramaBox's fell from about 27% to 19%. Challengers like DramaReels, NetShort, and ShortMax took the share.
 

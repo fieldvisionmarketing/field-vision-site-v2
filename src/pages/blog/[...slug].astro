@@ -6,6 +6,7 @@ import Footer from '@/components/Footer.astro';
 import ReadingProgress from '@/components/ReadingProgress.astro';
 import AuthorByline from '@/components/AuthorByline.astro';
 import AuthorBio from '@/components/AuthorBio.astro';
+import { pageDates } from '@/lib/page-dates.mjs';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog', ({ data }) => !data.draft);
@@ -22,6 +23,19 @@ const rawBody = post.body || '';
 const readingTime = rawBody ? Math.ceil(rawBody.split(/\s+/).length / 200) : 5;
 
 const siteUrl = 'https://fieldvisiongroup.com';
+
+const dateModified = [post.data.date.toISOString(), post.data.updated?.toISOString(), pageDates(Astro.url.pathname).modified]
+  .filter(Boolean).sort().at(-1);
+
+// Keep the dateModified inside a post's own schemaJson in step with the page.
+let extraSchema = post.data.schemaJson;
+if (extraSchema) {
+  const parsed = JSON.parse(extraSchema);
+  for (const node of parsed['@graph'] ?? [parsed]) {
+    if (node['@type'] === 'BlogPosting' || node['@type'] === 'Article') node.dateModified = dateModified;
+  }
+  extraSchema = JSON.stringify(parsed);
+}
 
 const articleSchema = {
   "@context": "https://schema.org",
@@ -42,7 +56,7 @@ const articleSchema = {
     "url": siteUrl
   },
   "datePublished": post.data.date.toISOString(),
-  ...(post.data.updated && { "dateModified": post.data.updated.toISOString() }),
+  "dateModified": dateModified,
   "mainEntityOfPage": {
     "@type": "WebPage",
     "@id": `${siteUrl}/blog/${post.id.replace(/\.md$/, '')}/`
@@ -63,8 +77,8 @@ const articleSchema = {
 
   <Fragment slot="head">
     <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
-    {post.data.schemaJson && (
-      <script type="application/ld+json" set:html={post.data.schemaJson} />
+    {extraSchema && (
+      <script type="application/ld+json" set:html={extraSchema} />
     )}
   </Fragment>
 

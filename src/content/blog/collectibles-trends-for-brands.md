@@ -36,7 +36,7 @@ Here are the numbers I'd put on one slide:
 | US collectible toy sales, same period | Up 56% | [Circana](https://www.circana.com/post/led-by-collectibles-fandoms-and-adult-consumers-u-s-toy-market-sales-are-up-20-circana-reports) |
 | Pokémon cards sold on Whatnot in September | More than 10 million, a monthly record | [Yahoo Sports](https://sports.yahoo.com/collectibles/article/whatnots-consumer-trends-report-more-than-100m-sports-cards-have-already-sold-in-2026-024916521.html) |
 | Most expensive trading card ever sold | $16.492 million, a Pikachu Illustrator | [eBay](https://www.ebayinc.com/stories/news/ebay-reveals-the-collectibles-that-defined-2026/) |
-| Pop Mart sales, third quarter | Down 45% to 50% | [Seoul Economic Daily](https://en.sedaily.com/finance/2026/10/29/pop-mart-sales-halve-as-labubu-craze-cools) |
+| Pop Mart sales, third quarter | Down 45% to 50% | [Seoul Economic Daily](https://en.sedaily.com/business/2026/10/29/pop-mart-sales-halve-as-labubu-craze-cools) |
 
 The category is growing. Individual crazes inside it are burning out fast. Both things are true, and your plan has to work for both.
 
@@ -52,7 +52,7 @@ I saw this up close at Fanatics Fest in New York. The first 500 people through t
 
 Pop Mart is the lesson of the year. Its third-quarter sales in the Americas fell 70% to 75%, after jumping more than 1,200% a year earlier.
 
-The [reporting on why](https://en.sedaily.com/finance/2026/10/29/pop-mart-sales-halve-as-labubu-craze-cools) points to two things. Bigger production runs eased the scarcity that had been propping up resale prices. And Bernstein analysts noted that US demand leaned heavily on Labubu alone, while Pop Mart's other characters had bigger followings in China. China's sales fell too, but by 25% to 30%.
+The [reporting on why](https://en.sedaily.com/business/2026/10/29/pop-mart-sales-halve-as-labubu-craze-cools) points to two things. Bigger production runs eased the scarcity that had been propping up resale prices. And Bernstein analysts noted that US demand leaned heavily on Labubu alone, while Pop Mart's other characters had bigger followings in China. China's sales fell too, but by 25% to 30%.
 
 My read: where people loved a whole world of characters, the drop was softer. Where they were chasing one hot item, there wasn't much to land on.
 
