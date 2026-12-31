@@ -1,0 +1,59 @@
+---
+/* Homepage "Led by David Hampian" section: captioned headshot + press kit pitch.
+   Puts David's photo and name together on the homepage so search engines and
+   AI assistants can match the right face to Field Vision. Uses the same image
+   file as the Person schema in BaseLayout. Bio copy is the press kit elevator
+   pitch, verbatim: change both together. Informational, so no hover (R11). */
+---
+
+<section class="meet-david section">
+  <div class="meet-david-inner reveal">
+    <figure class="meet-david-photo">
+      <img src="/headshot-david-hampian.jpg" alt="David Hampian, fractional CMO and founder of Field Vision" width="645" height="800" loading="lazy" />
+      <figcaption>David Hampian, founder and fractional CMO of Field Vision</figcaption>
+    </figure>
+    <div class="meet-david-text">
+      <h2 class="section-title">Led by David <span class="hl-cream">Hampian</span></h2>
+      <p>David Hampian is a fractional CMO for zero-to-one growth, fandom strategy, and streaming entertainment and creator platforms. He was the first marketer at pre-IPO Pandora, built Twitch's first integrated marketing department, launched Hard Rock Bet, Florida's first legal online sportsbook, and built and led Amazon's first audience development strategy across Prime Video, Amazon Music, Audible and Twitch. Today he runs Field Vision.</p>
+      <a href="/about/" rel="author" class="btn-brutal">Meet David <span>→</span></a>
+    </div>
+  </div>
+</section>
+
+<style>
+  .meet-david { background: var(--paper); }
+  .meet-david-inner {
+    max-width: 1080px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 360px 1fr;
+    gap: 64px;
+    align-items: center;
+  }
+  .meet-david-photo {
+    margin: 0;
+    border: 4px solid var(--ink);
+    box-shadow: 8px 8px 0 var(--ink);
+  }
+  .meet-david-photo img { display: block; width: 100%; height: auto; }
+  .meet-david-photo figcaption {
+    background: var(--offwhite);
+    border-top: 4px solid var(--ink);
+    padding: 14px 24px;
+    font-family: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--ink);
+  }
+  .meet-david-text p {
+    font-size: 18px;
+    line-height: 1.65;
+    color: var(--muted);
+    margin: 24px 0 32px;
+  }
+  @media (max-width: 900px) {
+    .meet-david-inner { grid-template-columns: 1fr; gap: 40px; }
+    .meet-david-photo { max-width: 360px; }
+  }
+</style>
